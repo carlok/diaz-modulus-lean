@@ -136,8 +136,8 @@ lemma map_ops {F : Type*} [Field F] {ι₀ : Type} [Fintype ι₀] [DecidableEq 
       + σ (c k) • LinearMap.id : Module.End ℂ (MvPolynomial ι₀ ℂ))).prod (MvPolynomial.map σ P)
   | 0, _, _, P => by simp
   | r + 1, c1, c, P => by
-    rw [List.ofFn_succ, List.ofFn_succ, List.prod_cons, List.prod_cons, Module.End.mul_apply,
-      Module.End.mul_apply, ← map_ops σ r (fun k => c1 k.succ) (fun k => c k.succ) P]
+    rw [List.ofFn_succ, List.ofFn_succ, List.prod_cons, List.prod_cons, mul_apply_eq_comp,
+      mul_apply_eq_comp, ← map_ops σ r (fun k => c1 k.succ) (fun k => c k.succ) P]
     simp [MvPolynomial.smul_eq_C_mul, MvPolynomial.pderiv_map]
 
 lemma map_eval' {F : Type*} [Field F] {ι₀ : Type} (σ : F →+* ℂ) (p : ι₀ → F)

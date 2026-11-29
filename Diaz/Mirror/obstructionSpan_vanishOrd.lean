@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `DiazModulus.obstructionSpan_vanishOrd`.
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.obstructionSpan_vanishOrd__68a4a118.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 import Mathlib
 import Diaz.Multiplicity
@@ -45,12 +48,12 @@ theorem hmePoint_add {A₀ A₁ B₁ : Type*} [Fintype B₁] (u : B₁ → A₀ 
 theorem obstructionSpan_vanishOrd_torusDerivList_cons {A₀ A₁ : Type*} (w : (A₀ → ℂ) × (A₁ → ℂ)) (l : List ((A₀ → ℂ) × (A₁ → ℂ)))
     (f : MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ) :
     torusDerivList (w :: l) f = torusDeriv w (torusDerivList l f) := by
-  simp [torusDerivList, Module.End.mul_apply]
+  simp [torusDerivList, mul_apply_eq_comp]
 
 theorem torusDerivList_append {A₀ A₁ : Type*} (l' l : List ((A₀ → ℂ) × (A₁ → ℂ)))
     (f : MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ) :
     torusDerivList (l' ++ l) f = torusDerivList l' (torusDerivList l f) := by
-  simp [torusDerivList, List.map_append, List.prod_append, Module.End.mul_apply]
+  simp [torusDerivList, List.map_append, List.prod_append, mul_apply_eq_comp]
 
 theorem torusDerivList_torusTransl {A₀ A₁ : Type*} (l : List ((A₀ → ℂ) × (A₁ → ℂ)))
     (g : TorusGroup ℂ A₀ A₁) (f : MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ) :

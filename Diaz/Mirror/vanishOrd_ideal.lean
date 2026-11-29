@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `DiazModulus.vanishOrd_ideal`.
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.vanishOrd_ideal__e5651f14.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 import Mathlib
 import Diaz.Multiplicity
@@ -29,12 +32,12 @@ open MvPolynomial
 theorem vanishOrd_ideal_torusDerivList_cons {K A₀ A₁ : Type*} [Field K] (w : (A₀ → K) × (A₁ → K))
     (l : List ((A₀ → K) × (A₁ → K))) (f : MvPolynomial (A₀ ⊕ (A₁ × Bool)) K) :
     torusDerivList (w :: l) f = torusDeriv w (torusDerivList l f) := by
-  simp [torusDerivList, List.map_cons, List.prod_cons, Module.End.mul_apply]
+  simp [torusDerivList, List.map_cons, List.prod_cons, mul_apply_eq_comp]
 
 theorem torusDerivList_concat {K A₀ A₁ : Type*} [Field K] (w : (A₀ → K) × (A₁ → K))
     (l : List ((A₀ → K) × (A₁ → K))) (f : MvPolynomial (A₀ ⊕ (A₁ × Bool)) K) :
     torusDerivList (l ++ [w]) f = torusDerivList l (torusDeriv w f) := by
-  simp [torusDerivList, List.map_append, List.prod_append, Module.End.mul_apply]
+  simp [torusDerivList, List.map_append, List.prod_append, mul_apply_eq_comp]
 
 theorem mul_mem_aux {K A₀ A₁ : Type*} [Field K] (J : Ideal (MvPolynomial (A₀ ⊕ (A₁ × Bool)) K))
     (W : Submodule K ((A₀ → K) × (A₁ → K))) (n : ℕ) :
@@ -45,13 +48,13 @@ theorem mul_mem_aux {K A₀ A₁ : Type*} [Field K] (J : Ideal (MvPolynomial (A�
     have hl0 : l = [] := List.eq_nil_of_length_eq_zero (by omega)
     subst hl0
     have := hQ [] le_rfl (by simp)
-    simp only [torusDerivList_nil, Module.End.one_apply] at this ⊢
+    simp only [torusDerivList_nil, one_apply_eq_self] at this ⊢
     exact J.mul_mem_left r this
   | succ n ih =>
     intro Q hQ r l hl hW
     rcases l.eq_nil_or_concat with rfl | ⟨L, b, rfl⟩
     · have := hQ [] (Nat.zero_le _) (by simp)
-      simp only [torusDerivList_nil, Module.End.one_apply] at this ⊢
+      simp only [torusDerivList_nil, one_apply_eq_self] at this ⊢
       exact J.mul_mem_left r this
     · have hb : b ∈ W := hW b (by simp)
       have hLW : ∀ w ∈ L, w ∈ W := fun w hw => hW w (by simp [hw])

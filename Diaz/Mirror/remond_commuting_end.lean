@@ -129,7 +129,7 @@ theorem not_comm (F : Submodule ℂ E) (hF : F ≠ ⊤) (a : End ℂ E) (ha : �
   obtain ⟨x, rfl⟩ := Submodule.mkQ_surjective F q
   refine ⟨psi F (χ.smulRight ⟨y, hy⟩), LinearMap.mem_range_self _ _, fun hab => ?_⟩
   have := LinearMap.congr_fun hab x
-  rw [Module.End.mul_apply, Module.End.mul_apply, psi_apply, psi_apply,
+  rw [mul_apply_eq_comp, mul_apply_eq_comp, psi_apply, psi_apply,
     (Submodule.Quotient.mk_eq_zero F).2 (ha x)] at this
   simp at this
   exact this.elim (fun h0 => hχ (by simpa using h0)) hay
@@ -178,7 +178,7 @@ theorem remond_commuting_end_main : ∀ n : ℕ, ∀ (E : Type u) [AddCommGroup 
   have stab : ∀ b : End ℂ E, m * b = b * m → ∀ x ∈ F, b x ∈ F := by
     intro b hb x hx
     rw [Module.End.mem_eigenspace_iff] at hx ⊢
-    rw [← Module.End.mul_apply, hb, Module.End.mul_apply, hx, map_smul]
+    rw [← mul_apply_eq_comp, hb, mul_apply_eq_comp, hx, map_smul]
   have hV : ∀ b ∈ V, ∀ x ∈ F, b x ∈ F := fun b hb => stab b (h m hmU b hb)
   have hU : ∀ a ∈ U, ∀ x ∈ F, a x ∈ F := fun a ha => hV a (hUV ha)
   have hfg := Submodule.finrank_quotient_add_finrank F
@@ -191,15 +191,15 @@ theorem remond_commuting_end_main : ∀ n : ℕ, ∀ (E : Type u) [AddCommGroup 
     (LinearMap.range (resU V F hV)) (by
       rintro _ ⟨a, rfl⟩ _ ⟨b, rfl⟩
       ext x
-      simp only [Module.End.mul_apply, resU_apply]
+      simp only [mul_apply_eq_comp, resU_apply]
       exact LinearMap.congr_fun (h a a.2 b b.2) x)
   have ih2 := ih (finrank ℂ (E ⧸ F)) (by omega) (E ⧸ F) rfl (LinearMap.range (quoU U F hU))
     (LinearMap.range (quoU V F hV)) (by
       rintro _ ⟨a, rfl⟩ _ ⟨b, rfl⟩
       ext x
-      simp only [LinearMap.coe_comp, Function.comp_apply, Submodule.mkQ_apply, Module.End.mul_apply,
+      simp only [LinearMap.coe_comp, Function.comp_apply, Submodule.mkQ_apply, mul_apply_eq_comp,
         quoU_apply]
-      rw [← Module.End.mul_apply, h a a.2 b b.2, Module.End.mul_apply])
+      rw [← mul_apply_eq_comp, h a a.2 b b.2, mul_apply_eq_comp])
   have hv1 : finrank ℂ (LinearMap.range (resU V F hV)) ≤ finrank ℂ F * finrank ℂ F :=
     (Submodule.finrank_le _).trans (Module.finrank_linearMap ℂ ℂ F F).le
   have hK : finrank ℂ (LinearMap.range (psi F)) ≤ finrank ℂ (E ⧸ F) * finrank ℂ F :=

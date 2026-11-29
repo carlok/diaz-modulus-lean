@@ -106,9 +106,9 @@ theorem torusDerivList_rename_mul [Fintype A₀] [DecidableEq A₀] (L : List ((
   | nil => simp [torusDerivList]
   | cons w L ih =>
     have : torusDerivList (w :: L) (rename Sum.inl Q * F) = torusDeriv w (torusDerivList L (rename Sum.inl Q * F)) := by
-      simp [torusDerivList, Module.End.mul_apply]
+      simp [torusDerivList, mul_apply_eq_comp]
     rw [this, ih, torusDeriv_rename_mul w _ F (μ w) (hF w)]
-    simp [Module.End.mul_apply]
+    simp [mul_apply_eq_comp]
 
 theorem eval_YZ [Fintype A₁] (y : A₁ → Kˣ) (x : A₀ → K) (s : A₁ → ℕ) (D₁ : ℕ) :
     eval (torusPoint x y) (∏ i, (X (Sum.inr (i, true)) ^ (s i - D₁) * X (Sum.inr (i, false)) ^ (D₁ - s i) :

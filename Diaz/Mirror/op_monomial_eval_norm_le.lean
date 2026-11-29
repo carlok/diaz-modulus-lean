@@ -66,7 +66,7 @@ lemma op_monomial_eval_norm_le_key {ι₀ ι₁ κ₀ : Type} [Fintype ι₀] [F
   | succ r ih =>
     intro κ s
     rw [List.ofFn_succ', List.concat_eq_append, List.prod_append, List.prod_singleton,
-      Module.End.mul_apply]
+      mul_apply_eq_comp]
     set M := (List.ofFn fun k : Fin r =>
             ((∑ h, (w (κ (Fin.castSucc k))).1 h • (MvPolynomial.pderiv h).toLinearMap
               + (∑ i, (w (κ (Fin.castSucc k))).2 i * t i) • LinearMap.id :

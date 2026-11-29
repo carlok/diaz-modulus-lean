@@ -118,7 +118,7 @@ theorem derivation_pow_mul_mem_main (D : Fin n → Derivation R S S) (J : Ideal 
     intro P α hlen
     rw [List.length_append, List.length_singleton] at hlen
     have hDl : Dl D (l ++ [k]) (P * Qp Q α) = Dl D l (D k (P * Qp Q α)) := by
-      simp [Dl, List.map_append, List.prod_append, Module.End.mul_apply]
+      simp [Dl, List.map_append, List.prod_append, mul_apply_eq_comp]
     have hexp : D k (P * Qp Q α) = D k P * Qp Q α +
         ∑ j, ((α j : S) * D k (Q j) * P) * Qp Q (Function.update α j (α j - 1)) := by
       rw [Derivation.leibniz, deriv_Qp, smul_eq_mul, smul_eq_mul, mul_sum, add_comm]

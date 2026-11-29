@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `DiazModulus.eval_torusDerivList_eq_zero`.
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.eval_torusDerivList_eq_zero__54b14969.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 import Mathlib
 import Diaz.Multiplicity
@@ -47,7 +50,7 @@ theorem torusDeriv_zero : torusDeriv (0 : (A₀ → K) × (A₁ → K)) = 0 := b
 theorem torusDerivList_cons (w : (A₀ → K) × (A₁ → K)) (l : List ((A₀ → K) × (A₁ → K)))
     (f : MvPolynomial (A₀ ⊕ (A₁ × Bool)) K) :
     torusDerivList (w :: l) f = torusDeriv w (torusDerivList l f) := by
-  simp [torusDerivList, Module.End.mul_apply]
+  simp [torusDerivList, mul_apply_eq_comp]
 
 /-- `V_n`, the span of the `D_{wₑ ∘ k} P` with `k : Fin n → B₀`. -/
 noncomputable def Vn {B₀ : Type*} (wₑ : B₀ → (A₀ → K) × (A₁ → K)) (P : MvPolynomial (A₀ ⊕ (A₁ × Bool)) K)
@@ -67,8 +70,8 @@ theorem torusDeriv_mem_Vn {B₀ : Type*} (wₑ : B₀ → (A₀ → K) × (A₁ 
       simp only [Derivation.coeFn_coe, List.ofFn_succ, Fin.cons_zero, Fin.cons_succ, torusDerivList_cons]
     exact hle hQ
   | zero => simp [torusDeriv_zero]
-  | add w w' _ _ h h' => rw [torusDeriv_add, Derivation.add_apply]; exact Submodule.add_mem _ h h'
-  | smul c w _ h => rw [torusDeriv_smul, Derivation.smul_apply]; exact Submodule.smul_mem _ c h
+  | add w w' _ _ h h' => rw [torusDeriv_add, _root_.add_apply]; exact Submodule.add_mem _ h h'
+  | smul c w _ h => rw [torusDeriv_smul, _root_.smul_apply]; exact Submodule.smul_mem _ c h
 
 theorem torusDerivList_mem_Vn {B₀ : Type*} (wₑ : B₀ → (A₀ → K) × (A₁ → K))
     (P : MvPolynomial (A₀ ⊕ (A₁ × Bool)) K) (l : List ((A₀ → K) × (A₁ → K)))

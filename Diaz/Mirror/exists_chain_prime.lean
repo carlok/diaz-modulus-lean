@@ -79,7 +79,7 @@ theorem exists_chain_prime {A₀ A₁ B₁ : Type*} [Fintype A₀] [Fintype A₁
   obtain ⟨hJeq, hJprime, hJht⟩ := torusVanishing_univ (A₀ := A₀) (A₁ := A₁)
   have hP0mem : P ∈ descI P W u a M₀ M₁ 0 := by
     have := exists_chain_prime_gen_mem P W u a M₀ M₁ 0 0 (by simp) [] (by simp) (by simp)
-    rwa [hmePoint_zero, torusDerivList_nil, Module.End.one_apply,
+    rwa [hmePoint_zero, torusDerivList_nil, one_apply_eq_self,
       (torusTransl_algEquiv (1 : TorusGroup ℂ A₀ A₁)).2.2] at this
   -- lower bound at `k = 0`
   have h0 : (Fintype.card A₁ : ℕ∞) + 1 ≤ (descI P W u a M₀ M₁ 0).height := by

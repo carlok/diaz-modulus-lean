@@ -129,7 +129,7 @@ lemma iteratedFDeriv_expMono_eq_op_key (tc : ι₁ → ℂ) (p : (ι₀ → ℂ)
         = G tc (Op tc (m (Fin.last r)) f) := by
       rw [← fderiv_G_apply]; rfl
     rw [h3, ih, List.ofFn_succ', List.concat_eq_append, List.prod_append, List.prod_singleton,
-      Module.End.mul_apply]
+      mul_apply_eq_comp]
     rfl
 
 end C14_A6

@@ -168,7 +168,7 @@ lemma poly_inv (hb : IsIntegral ℤ b) (hbH : NumberField.house b ≤ H₀) (τ 
   have hS : 0 ≤ S := Nat.cast_nonneg _
   induction l with
   | nil =>
-    simp only [List.prod_nil, Module.End.one_apply, List.length_nil, pow_zero, prod_X_pow_eq,
+    simp only [List.prod_nil, one_apply_eq_self, List.length_nil, pow_zero, prod_X_pow_eq,
       MvPolynomial.coeff_monomial]
     refine ⟨fun ν => ?_, fun ν hν h => ?_⟩
     · split_ifs
@@ -182,7 +182,7 @@ lemma poly_inv (hb : IsIntegral ℤ b) (hbH : NumberField.house b ≤ H₀) (τ 
     obtain ⟨ihQ, ihS⟩ := ih fun o ho => hl o (List.mem_cons_of_mem _ ho)
     set B := ((Fintype.card ι₀ + 1 : ℝ) * (S + T + 1)) ^ l.length
     have hB : 0 ≤ B := by positivity
-    simp only [List.prod_cons, Module.End.mul_apply, List.length_cons]
+    simp only [List.prod_cons, mul_apply_eq_comp, List.length_cons]
     refine ⟨fun ν => ?_, fun ν hν => ?_⟩
     · rw [op_coeff]
       have hterm : ∀ h, op_entry_denom_house_Q b H₀ ((l.prod (∏ h, MvPolynomial.X h ^ τ h)).coeff
