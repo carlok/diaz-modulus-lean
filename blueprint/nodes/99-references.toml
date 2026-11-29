@@ -181,7 +181,7 @@ key = "Wal88"
 label = "Wal88"
 text = '''M.~Waldschmidt, On the transcendence methods of Gel'fond and Schneider in several variables, in \emph{New Advances in Transcendence Theory} (Durham, 1986), Cambridge University Press, 1988, 375--398.'''
 
-# The four below are cited only by Chapter 14 (round R21a, research/RF_BUNDLE_CHECK.md); they are taken from the
+# The four below were added for Chapter 14 (round R21a, research/RF_BUNDLE_CHECK.md); they are taken from the
 # sources themselves (research/L1_CANDIDATES.md), not from a page. Reid's page range in the Park City volume was not
 # verified, so it is omitted.
 
@@ -204,6 +204,20 @@ text = '''A.~Couvreur and G.~Zémor, Freiman's $3k-4$ theorem for function field
 key = "BCZ18"
 label = "BCZ18"
 text = '''C.~Bachoc, A.~Couvreur and G.~Zémor, Towards a function field version of Freiman's theorem, \emph{Algebraic Combinatorics} 1 (2018), 501--521; arXiv:1709.00087.'''
+
+# The two below are the scroll sources checked for Theorems F and NF on 2026-11-29 (prove2me research,
+# ch14-palomar/SCROLL_CHECK.md). EH87 was read in full in the scan on the author's page. Eis05 was read only in the
+# author's public 2002 draft, so it is cited by section; the section layout matches the printed contents.
+
+[[reference]]
+key = "EH87"
+label = "EH87"
+text = '''D.~Eisenbud and J.~Harris, On varieties of minimal degree (a centennial account), in \emph{Algebraic Geometry, Bowdoin, 1985}, Proc. Sympos. Pure Math.~46, Part~1, AMS, 1987, 3--13.'''
+
+[[reference]]
+key = "Eis05"
+label = "Eis05"
+text = '''D.~Eisenbud, \emph{The Geometry of Syzygies}, Graduate Texts in Mathematics 229, Springer, 2005; Chapter~6 read in the author's 2002 draft.'''
 
 [[reference]]
 key = "Phi86"
