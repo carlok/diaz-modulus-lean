@@ -12,8 +12,8 @@ their sources, so every change made to it can be read and re-checked.
 
 ```bash
 ./fetch_upstream.sh upstream          # sparse clone of the fork at the pinned commit
-python3 assemble.py upstream out.lean # out.lean is byte-identical to the archived submission
-cmp out.lean ../../archive/prove2me/Schanuel.gelfond_schneider__129e4463.lean.txt
+python3 assemble.py upstream out.lean.txt # byte-identical to the archived submission
+cmp out.lean.txt ../../archive/prove2me/Schanuel.gelfond_schneider__129e4463.lean.txt
 ```
 
 ## What `assemble.py` changes
@@ -37,13 +37,13 @@ The fork runs Lean v4.29.0-rc2; the platform runs Lean v4.33.1 with Mathlib `0df
   implicitly, a tactic block at column 0, and `simp` and `ac_rfl` steps that no longer close. The
   patch list is the full record. Some entries match nothing on this revision; the script prints
   those counts instead of failing on them.
-- **Bridge.** `bridge.lean` passes from their `α ^ β` statement (principal branch) to the
+- **Bridge.** `bridge.lean.in` passes from their `α ^ β` statement (principal branch) to the
   platform's logarithmic form, for any non-zero logarithm `l` of an algebraic number.
 
 `#print axioms` on the result gives `[propext, Classical.choice, Quot.sound]`.
 
 The submission's header comment repeats one clause eight times, an artifact of an earlier version
-of this script. `header.lean` keeps it, so that the rebuild matches what was accepted. The mirror
+of this script. `header.lean.in` keeps it, so that the rebuild matches what was accepted. The mirror
 module has it once.
 
 ## From the submission to the mirror (Mathlib v4.34.0)

@@ -142,7 +142,7 @@ for o,n in MAIN_PATCHES:
     c=m.count(o)
     if c!=1: print('PATCH matched',c,'times:',o.strip()[:70])
     m=m.replace(o,n)
-hdr=open(os.path.join(HERE, 'header.lean')).read()
+hdr=open(os.path.join(HERE, 'header.lean.in')).read()
 # The fork declares `house` as an `abbrev`; here it is a `def`. Making it reducible for this file
 # lets `positivity` and `simp` see the norm underneath, as they did in the fork.
 REDUCIBLE="""open Lean Meta Qq Mathlib.Meta.Positivity in
@@ -158,7 +158,7 @@ meta def evalGSHouse : PositivityExt where eval {u α} _ pα? e :=
   | _, _, _ => throwError "not NumberField.house"
 """
 out=hdr+'\n'+REDUCIBLE+'\n'+sec+'\n\n'+a+'\n\n'+m+'\n'
-BRIDGE = open(os.path.join(HERE, 'bridge.lean')).read().split('\n',2)[2]
+BRIDGE = open(os.path.join(HERE, 'bridge.lean.in')).read().split('\n',2)[2]
 SOLUTION = """
 /-- `Schanuel.gelfond_schneider`: for a non-zero logarithm `l` of an algebraic number and an
 algebraic irrational `b`, `exp (b * l)` is transcendental. Karatarakis's theorem above is the

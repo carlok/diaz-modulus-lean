@@ -4,14 +4,25 @@
 
 Dependencies come from Lean's own printed proof terms, not from matching
 text in the sources -- an earlier text-matching version produced six
-false edges and missed ten real ones.  Run:
+false edges and missed ten real ones.  Run, after `lake build Diaz`:
 
-    lean scripts/dump_prints.lean > /tmp/prints.txt     # (with LEAN_PATH set)
+    python3 scripts/depgraph.py
+
+It writes the probe `dump_prints.lean` (`import Diaz` and one `#print` per
+declaration) to a temporary directory, runs it with `lake env lean`, and reads
+the printed terms.  The probe is not a module, and must not be one: a
+non-module file imports the library at its private level, so `#print` shows
+the proofs, which a module importer would not see.  It is not kept in the
+repository, where every `.lean` file is a module (v2).  To run the steps by
+hand:
+
+    python3 scripts/depgraph.py --dump /tmp/dump_prints.lean
+    lake env lean /tmp/dump_prints.lean > /tmp/prints.txt
     python3 scripts/depgraph.py /tmp/prints.txt
 
 Nothing produced here is hand-maintained.  Edit the Lean, then rerun.
 """
-import re, sys, pathlib
+import re, subprocess, sys, pathlib, tempfile
 
 FILES = ["Axioms", "Closure", "Model", "Exponential", "Transfer", "Rigidity",
          "Instantiation", "Nodes"]
@@ -103,22 +114,32 @@ def transitive_reduction(deps):
 
 
 
-def write_dump(order):
+def write_dump(order, path):
     """Emit the Lean file that produces the printed terms.
 
     Written by the same reader that consumes them, so the two cannot
     drift -- they did once, leaving `#print Diaz.has` from a word in a
     docstring and breaking the pipeline."""
-    pathlib.Path("scripts/dump_prints.lean").write_text(
+    pathlib.Path(path).write_text(
         "import Diaz\nset_option pp.fullNames true\n" +
         "\n".join(f"#print Diaz.{n}" for n in order) + "\n")
 
 
-def main(printfile):
+def main(printfile=None):
     info, order = read_sources()
-    write_dump(order)
     names = set(info)
-    raw, seen = read_deps(printfile, names)
+    if printfile is None:
+        with tempfile.TemporaryDirectory() as tmp:
+            probe = pathlib.Path(tmp) / "dump_prints.lean"
+            write_dump(order, probe)
+            r = subprocess.run(["lake", "env", "lean", str(probe)], capture_output=True, text=True)
+            if r.returncode != 0:  # e.g. a name that no longer exists; reported below as missing
+                print(f"warning: lake env lean exited with {r.returncode}", file=sys.stderr)
+            printfile = pathlib.Path(tmp) / "prints.txt"
+            printfile.write_text(r.stdout)
+            raw, seen = read_deps(printfile, names)
+    else:
+        raw, seen = read_deps(printfile, names)
     missing = names - seen
     if missing:
         print(f"warning: no printed term for {sorted(missing)}", file=sys.stderr)
@@ -185,4 +206,7 @@ def main(printfile):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "/tmp/prints.txt")
+    if sys.argv[1:2] == ["--dump"]:
+        write_dump(read_sources()[1], sys.argv[2])
+    else:
+        main(sys.argv[1] if len(sys.argv) > 1 else None)

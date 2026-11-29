@@ -1,13 +1,16 @@
 /-
 Axiom audit of the headline results: the theorems `README.md` presents under
 "The classical theorems", "What is proved", "Four exponentials in transcendence
-degree one" and "What is assumed", and the Palomar surface in `Solution.lean`.
+degree one" and "What is assumed", and the two theorems of `Diaz/Palomar.lean`.
 
 `scripts/check_axioms.py` runs this file and fails unless every theorem below
-depends on `propext`, `Classical.choice` and `Quot.sound` only.
+depends on `propext`, `Classical.choice` and `Quot.sound` only. It is a module, like
+every `.lean` file of the repository; `#print axioms` reads the axioms of imported
+theorems across module boundaries.
 -/
+module
+
 import Diaz
-import Solution
 
 -- The classical theorems (README table); the five already listed further down
 -- (`hermite_lindemann`, `four_exponentials_trdeg_one`, Baker, the Cartesian
@@ -40,12 +43,8 @@ import Solution
 #print axioms Diaz.diaz_of_exp_not_real_irrational_angle_period_aligned_norm_rat_mult
 #print axioms Diaz.no_first_order_arithmetic_operator
 #print axioms Diaz.kronecker_factorisation
-#print axioms DiazRigidity.conj_eq_rho_div
-#print axioms DiazRigidity.eqOn_hull
-#print axioms DiazRigidity.conj_comm
-#print axioms DiazRigidity.exists_algHom_of_transcendental
-#print axioms DiazRigidity.no_vanishing_coeff_matrix
-#print axioms DiazRigidity.coeff_indistinguishable
+#print axioms Diaz.exists_algHom_of_transcendental
+#print axioms Diaz.coeff_indistinguishable
 -- 2026-10-02: Baker's theorem by Schneider–Lang (E12), Diaz's (Qr2) in transcendence degree one (R2),
 -- and the unconditional forms of the nodes that had carried Baker as a hypothesis (R3)
 #print axioms Transcendence.baker_linear_forms_in_logarithms
