@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `Transcendence.exists_monic_integral_model_presentation`
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.exists_monic_integral_model_presentation__7878bb56.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 import Mathlib
 import Diaz.Mirror.exists_monic_integral_model
@@ -76,7 +79,7 @@ lemma exists_monic_integral_model_presentation_exists_int_scaled (p : ℚ[X]) :
     ∃ b : ℤ, b ≠ 0 ∧ ∃ q : ℤ[X], q.map (Int.castRingHom ℚ) = C (b : ℚ) * p := by
   obtain ⟨b, hb, h⟩ := IsLocalization.integerNormalization_spec (nonZeroDivisors ℤ) p
   refine ⟨b, nonZeroDivisors.ne_zero hb, IsLocalization.integerNormalization (nonZeroDivisors ℤ) p,
-    Polynomial.ext fun i => ?_⟩
+    AddMonoidAlgebra.ext (Finsupp.ext fun i => ?_)⟩
   simpa [coeff_map, coeff_C_mul, algebraMap_int_eq] using congrArg (fun q => q.coeff i) h
 
 lemma evH_C (ω ω₁ : ℂ) (q : ℤ[X]) :
