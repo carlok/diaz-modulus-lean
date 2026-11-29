@@ -309,8 +309,8 @@ is checked against the cited page.
 \section{Formalization}
 
 The development is Lean~4 with Mathlib; sources at
-\url{https://github.com/carlok/diaz-modulus-lean}. The advertised statements are
-in \texttt{Challenge.lean}, with proofs in \texttt{Solution.lean}.
+\url{https://github.com/carlok/diaz-modulus-lean}. Each statement below is in
+the module the table names.
 
 \begin{center}
 \begin{tabular}{lll}
@@ -330,11 +330,10 @@ $H(u,r)$ & \texttt{Hmat} & \texttt{Diaz.Rigidity}\\
 \end{center}
 
 Running \verb|#print axioms| on each of these lists only \texttt{propext},
-\texttt{Classical.choice} and \texttt{Quot.sound}. The wider repository also
-contains two imported transcendence statements declared as axioms,
-\texttt{hermite\_lindemann} and \texttt{exists\_ringHom\_of\_transcendental},
-used for results outside the list above. No statement in the table depends on
-either.
+\texttt{Classical.choice} and \texttt{Quot.sound}. The repository once declared
+two transcendence statements as axioms, \texttt{hermite\_lindemann} and
+\texttt{exists\_ringHom\_of\_transcendental}, for results outside the list
+above; both have since been proved, and the repository declares no axiom.
 
 \begin{thebibliography}{9}
 
