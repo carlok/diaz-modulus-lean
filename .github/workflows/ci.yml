@@ -40,6 +40,19 @@ jobs:
             abort "LICENSE is not detected exactly as Apache-2.0" unless identifiers == ["Apache-2.0"]
           ' "$RUNNER_TEMP/license.json"
 
+  sources:
+    name: Check Lean sources
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Module headers and the 10,000-line cap on every Lean file
+        # scripts/check-lean-sources.py is the extracts' copy of Palomar's
+        # source rule: every `.lean` file (not under .git or .lake) starts
+        # with `module` and has at most 10,000 lines; no `.lean` symlinks.
+        run: python3 scripts/check-lean-sources.py
+
   submission-link:
     name: Check where the README sends a submitter
     runs-on: ubuntu-latest

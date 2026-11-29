@@ -62,6 +62,7 @@ The [Palomar registry](https://palomar-registry.org/) requires every `.lean`
 file of a submitted repository to use the Lean module system. This library is
 a module library: every `.lean` file starts with `module`, and the verbatim
 platform submissions under `archive/` are stored as `.lean.txt`.
+`scripts/check-lean-sources.py` checks the rule in CI.
 
 The two registered entries stay in their extract repositories:
 
