@@ -59,9 +59,11 @@ Lean 4.36.0, Mathlib v4.36.0.
 ## Palomar
 
 The [Palomar registry](https://palomar-registry.org/) requires every `.lean`
-file of a submitted repository to use the Lean module system. This repository
-does not (its archive keeps the platform submissions verbatim), so Palomar
-entries are made from small extracts that point back here:
+file of a submitted repository to use the Lean module system. This library is
+a module library: every `.lean` file starts with `module`, and the verbatim
+platform submissions under `archive/` are stored as `.lean.txt`.
+
+The two registered entries stay in their extract repositories:
 
 - **The six exponentials theorem** (Lang 1966, Ramachandra 1968):
   [carlok/six-exponentials-lean](https://github.com/carlok/six-exponentials-lean),
@@ -77,38 +79,10 @@ entries are made from small extracts that point back here:
   [PALOMAR-2026-11-28-000054](https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000054&version=1)
   (version 1, at commit `0c87279`).
 
-The files below are an earlier submission surface, kept for reference; they
-predate the module-system rule and are not submittable as they stand.
-
-| File | Purpose |
-| --- | --- |
-| `Challenge.lean` | The advertised statement surface, one deliberate `sorry` per theorem |
-| `Solution.lean` | The proved counterparts, delegating to `Diaz` |
-| `comparator.json` | The declarations Comparator compares |
-| `formalization.yaml` | Project metadata to the mathlib-initiative standard |
-| `tex/diaz-modulus.tex` | The earlier note, on the model and the negative result: the informal account of exactly these statements |
-| `LICENSE` | Apache-2.0 |
-
-The compared surface is the **axiom-free core**: `conj_eq_rho_div`,
-`eqOn_hull`, `conj_comm`, `exists_algHom_of_transcendental`,
-`no_vanishing_coeff_matrix`, `coeff_indistinguishable`, with the definitions
-`hull` and `Hmat`. `#print axioms` on each lists only `propext`,
-`Classical.choice` and `Quot.sound`.
-
-Two differences from the development described above, both deliberate:
-
-- The existence theorem is proved on `K⟮u⟯`, **not** on all of `ℂ`. Mathlib's
-  `RatFunc.algEquivOfTranscendental` gives it without the Steinitz axiom, and
-  nothing in the compared surface evaluates the map outside the hull.
-- `hermite_lindemann` and `exists_ringHom_of_transcendental`, once imported as
-  axioms, are now proved in `Diaz/Axioms.lean` and used elsewhere in the development. **No
-  compared declaration depends on either.**
+An earlier submission surface in this repository (`Challenge.lean`,
+`Solution.lean`, `comparator.json`, `formalization.yaml`) predated the
+module-system rule and was never submitted; it was removed with the module
+conversion and remains in the git history.
 
 Submissions to Palomar go to <https://submit.palomar-registry.org/> and are made
-by a responsible author or maintainer. Local verification:
-
-```bash
-lake build                                          # Diaz, Challenge, Solution
-ruby scripts/validate-formalization.rb formalization.yaml
-./scripts/verify-comparator.sh                      # Linux only: the toolchain's lake comparator sandboxes with bubblewrap
-```
+by a responsible author or maintainer.
