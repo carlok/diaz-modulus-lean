@@ -312,7 +312,8 @@ matrix `(A B; C 0)` with `A` regular: `PMQ` has that shape for some invertible `
 
 Milestones 211–213 of the Prove2Me mission are the three propositions; the step joined by import. The 4 modules have
 628 lines in `Diaz/Mirror/`. The other implications of Prop. 12.13, Cor. 12.14, Prop. 12.6, Prop. 12.2 and the
-Remark of p. 424 are formalised in the next section; Prop. 12.5 is not.
+Remark of p. 424 are formalised in the next section, and Prop. 12.5 in "Fischler 2001: Th. 5.1, and DALAG
+Prop. 12.5 with its matrix form" below.
 
 **Printed proofs completed while formalising.** The two corrections of the previous section now have formal
 versions: the inductive step of Prop. 12.7 takes `V₁` as a `K`-subspace, built from `P·V`, and the implication
@@ -379,8 +380,9 @@ independent over `k`, the `xᵢ` are algebraically independent over `k`.
   not appear. From (iv) ⇒ (iii) ⇒ (ii) of Prop. 12.13 and `dalag_prop_12_2_ii`.
 
 Milestones 214–220 of the Prove2Me mission are the seven results marked milestone; the other nine joined by import.
-The 16 modules have 1,342 lines in `Diaz/Mirror/`. Not formalised from §12.1: Lemma 12.3 as stated, Prop. 12.4,
-Prop. 12.5 with the second proof of Prop. 12.2, and the boxed consequence of Property (A B; C 0) on p. 427,
+The 16 modules have 1,342 lines in `Diaz/Mirror/`. Prop. 12.5 and its matrix form are formalised in "Fischler 2001:
+Th. 5.1, and DALAG Prop. 12.5 with its matrix form" below. Not formalised from §12.1: Lemma 12.3 as stated,
+Prop. 12.4, the second proof of Prop. 12.2, and the boxed consequence of Property (A B; C 0) on p. 427,
 `r ≥ r_str/2`.
 
 **Printed proofs completed while formalising.** The Remark of p. 424 carries Property (A B; C 0) along an
@@ -551,13 +553,72 @@ algebraic groups, are not formalised.
 
 Milestones 229–234 of the Prove2Me mission are Cor. 6.5 (1), Th. 2.3, Th. 5.3, Th. 2.1 and the pencil forms of
 Th. 4.2 and Th. 4.1; the other five nodes joined by import. The 11 modules have 983 lines in `Diaz/Mirror/`.
-Not formalised from Fischler 2001: Th. 5.1; Th. 5.4; Prop. 5.7, which assumes the Algebraic Independence Conjecture;
-the conditional reductions Cor. 6.3 (2) and Cor. 6.5 (2); and the printed statements of Props. 3.1 and 3.2 and
-Ths. 4.1 and 4.2, on algebraic groups.
+Th. 5.1 is formalised in the next section, which lists what is not.
 
 **Printed proofs met while formalising.** No error was found in the printed statements formalised here or in the
 printed proofs followed, and [`ERRATA.md`](../ERRATA.md) has no entry for them. A step is left implicit in Th. 2.1.
 Fischler derives Th. 2.1 from Roy's Th. 4 and points to Roy's proof of Cor. 1 (p. 38), which applies Th. 4 at one
 minimiser and gives only `r₁/d₁ ≤ r/d`. The strict inequality needs Th. 4 at the zero subspace as well; Roy states
 Th. 4 for every minimiser (p. 34), so the step is available, and the formal proof takes it.
+
+### Fischler 2001: Th. 5.1, and DALAG Prop. 12.5 with its matrix form
+
+Four nodes of 29 November 2026, formal proofs of classical results with no hypothesis: Fischler's Th. 5.1, and, from
+DALAG §12.1, Prop. 12.5 in two forms and its matrix form, on which the second proof of Prop. 12.2 rests. As in the
+previous sections, Fischler's `ℒ` is `ℒ̃` here, only his complex case is formalised, and hyperplanes are vector
+hyperplanes (p. 169).
+
+- `DiazModulus.fischler_theorem_5_1` (milestone) — Th. 5.1 (p. 179), in the setting of §5.1: if `m, k ≥ 2`,
+  `(k, m) ≠ (2, 2)` and every coefficient `P_s` of `P = (λ₁X₁ + ⋯ + λ_mX_m)ᵏ` lies in `ℒ̃`, then `Σ_s Ψ_s P_s = 0`
+  for some non-zero homogeneous polynomial `Ψ` of degree `k` with algebraic coefficients `Ψ_s`. In `Symᵏ(ℂᵐ)`, read
+  as the space of forms of degree `k` with the monomials as a basis defined over Q̄ (pp. 170, 184), that is
+  Conjecture 2 for the cone `𝒱(k, m)` over the Veronese variety, with a vector hyperplane where Conjecture 2 asks
+  for an affine one, so it is slightly stronger than printed. The print also excludes `(k, m) = (3, 2)`, which the
+  method of §4 needs and the theorem does not (below); Fischler indicates (p. 179) that §6 gives a more precise
+  result as soon as `(k, m) ≠ (2, 2)`, and the proof goes that way. From `fischler_linear_pow_prod_mem` and
+  `fischler_power_span_finrank` (above), with no orbit theory and without Th. 1.1 or Th. 6.2 (2) in their printed
+  forms: the bound gives `Σ gᵢλᵢ = 0` with algebraic `gᵢ`, not all zero, so the derivation `Σ gᵢ ∂/∂Xᵢ` kills `P`,
+  and one coefficient of that identity is `Ψ`. It is the twin of `fischler_theorem_5_3` (previous section) for the
+  Veronese cone.
+- `DiazModulus.dalag_prop_12_5_card` (milestone) — DALAG Prop. 12.5 (p. 423), Proposition 3 of D. Roy (1990) as
+  DALAG cites it, for a field `k` with more than `rank θ` elements: if `U` is finite-dimensional, `T` is a subspace
+  of the space of `k`-linear maps `U → V` and `θ ∈ T` has maximal rank in `T`, then `ξ(ker θ) ⊆ Im θ` for every
+  `ξ ∈ T`. The field may be infinite, or finite with more than `rank θ` elements; the printed statement assumes it
+  infinite. The printed hypothesis that `V` is finite-dimensional is dropped: the proof does not use it. The printed
+  proof treats each `(r + 1)`-minor of `(θ + aξ)(u₁), …, (θ + aξ)(u_r), ξ(u)` as a polynomial in `a` that vanishes
+  on `k^×`, and gives this bound once one notes that its coefficient of `a^r` is the same minor of
+  `ξ(u₁), …, ξ(u_r), ξ(u)`, zero because `ξ` has rank at most `r = rank θ`: the degree is then at most `r − 1`. The
+  formal proof is that argument, on the pencil `cθ + ξ`, `c ∈ k`, where `det(c·1 + K)` is monic of degree `r` in
+  `c`. The bound cannot be lowered (below).
+- `DiazModulus.dalag_prop_12_5` (milestone) — DALAG Prop. 12.5 as printed, for an infinite field, again without the
+  hypothesis that `V` is finite-dimensional. From `dalag_prop_12_5_card`: an infinite field has more than `rank θ`
+  elements.
+- `DiazModulus.dalag_prop_12_5_matrix` (milestone) — the matrix form of Prop. 12.5 (pp. 423–424), which p. 423 calls
+  the main point and on which the second proof of Prop. 12.2 (p. 424) rests: if `N` has maximal rank in a subspace
+  `T` of the `s × t` matrices over `k`, `k` has more than `rank N` elements and invertible `P`, `Q` give
+  `PNQ = (I_r 0; 0 0)`, then for every `M ∈ T` the entries of `PMQ` with both indices greater than `r` vanish:
+  `PMQ = (A B; C 0)` with `A` of size `r × r`. The block sizes are the corrected ones of
+  [`ERRATA.md`](../ERRATA.md), C12. The hypothesis on `PNQ` is the conclusion of `matrix_exists_rank_normal_form`
+  and the conclusion is the zero-block clause of `dalag_prop_12_2` (both above), so the three compose. From
+  `dalag_prop_12_5_card`, reading the matrices as linear maps `kᵗ → kˢ`.
+
+Milestones 235–238 of the Prove2Me mission are the four nodes. The 4 modules have 376 lines in
+`Diaz/Mirror/`. Not formalised from Fischler 2001: Th. 5.4; Prop. 5.7, which assumes the Algebraic Independence
+Conjecture; the conditional reductions Cor. 6.3 (2) and Cor. 6.5 (2); and the printed statements of Props. 3.1 and
+3.2 and Ths. 4.1 and 4.2, on algebraic groups. The second proof of DALAG Prop. 12.2 (p. 424) is not formalised: for
+an infinite field it would restate `dalag_prop_12_2`, which holds for every field by the first proof, and its main
+step is `dalag_prop_12_5_matrix`.
+
+**Printed statements and proofs met while formalising.** No error was found in the printed statements formalised
+here or in the printed proofs followed, and [`ERRATA.md`](../ERRATA.md) has no entry for them; its item C12, a slip
+in the reduction before Prop. 12.5, now names `dalag_prop_12_5_matrix` as its formal version. Two printed hypotheses
+go further than the proofs need. In Th. 5.1 the exclusion of `(k, m) = (3, 2)` is that of the method of §4: there
+the cone has dimension `r = 2` in `Sym³(ℂ²)`, of dimension `d = 4`, the group `GL₂` has dimension `l = 4`, and the
+suitability condition (3) of p. 172, `r < dl/(d + l)`, fails by equality; the theorem holds at `(3, 2)` all the
+same, as Fischler indicates and `fischler_theorem_5_1` shows. In Prop. 12.5, "`k` infinite" can be weakened to "`k`
+has more than `rank θ` elements", and no further. DALAG's Exercise 12.14 (É. Reyssat, p. 444) asks to show that the
+hypothesis that `k` is infinite cannot be removed, and over a finite field `F_q`, with `r = q`, the maps
+`θ = diag(1, …, 1, 0)` and `ξ = diag(λ₁, …, λ_q, 1)` of `F_q^{q+1}`, where `λ₁, …, λ_q` are the elements of `F_q`,
+do that: `θ` has maximal rank `q` in the span of `θ` and `ξ`, while `ξ(ker θ) ⊄ Im θ`. The example is checked by
+hand and is not formalised.
 

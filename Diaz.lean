@@ -24,3 +24,4 @@ import Diaz.StrongSixExponentials
 import Diaz.HilbertSide
 import Diaz.Multiplicity
 import Diaz.RoyUnconditional
+import Diaz.FourExponentialsSingular

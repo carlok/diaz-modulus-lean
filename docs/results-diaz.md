@@ -383,8 +383,9 @@ Syzygies*, Ch. 6, were not read. The 17 modules have 2,805 lines in `Diaz/Mirror
 ### The Matrix Coefficient Conjecture sees nothing homogeneous either
 
 - `Transcendence.singular_matrix_subspace_annihilating_pair` — Roy's lemma (Dasgupta–Kakde II,
-  Thm 2.2; a stronger form is Waldschmidt's book, Prop. 12.5): over an infinite field, a linear space of
-  singular `n × n` matrices has non-zero `v, w` with `wᵀAv = 0` for all its elements.
+  Thm 2.2; a stronger form is Waldschmidt's book, Prop. 12.5, formalised as `DiazModulus.dalag_prop_12_5`): over an
+  infinite field, a linear space of singular `n × n` matrices has non-zero `v, w` with `wᵀAv = 0` for all its
+  elements.
 - `DiazModulus.generic_no_homogeneous_relation` — for `u` and `π` algebraically independent with `|u|²`
   algebraic, no non-zero homogeneous polynomial over `Q̄` vanishes at `(u, ū, iπ)` (an instance of the
   book's Prop. 12.13).

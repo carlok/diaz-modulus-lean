@@ -333,3 +333,8 @@ import Solution
 #print axioms Diaz.fischler_theorem_2_1
 #print axioms Diaz.fischler_prop_3_1_pencil
 #print axioms Diaz.fischler_theorem_4_1_pencil
+#print axioms Diaz.fischler_theorem_5_1
+#print axioms Diaz.dalag_prop_12_5_card
+#print axioms Diaz.dalag_prop_12_5
+#print axioms Diaz.dalag_prop_12_5_matrix
+#print axioms Diaz.four_exponentials_trdeg_one_of_singular

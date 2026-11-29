@@ -12,7 +12,7 @@ Two tiers.
 - **Library** — `Diaz/`: results ported to compile against this repository's pinned
   Mathlib, checked by CI. This checklist tracks it.
 
-As of the latest archived submission (2026-11-21): **729** of 729
+As of the latest archived submission (2026-11-29): **733** of 733
 Proved nodes are in the library. Of the rest, **0** marked high
 priority, **0** normal, **0** low (folklore,
 scaffolding, or an elementary case), **0** skipped as defective.
@@ -253,6 +253,9 @@ write-ups of the Open `FourExp.*` nodes, which accepted reductions import, are k
 | `DiazModulus.dalag_prop_12_2_ii` | yes | `Diaz/Mirror/dalag_prop_12_2_ii.lean` | done |  |
 | `DiazModulus.dalag_prop_12_2_split` | yes | `Diaz/Mirror/dalag_prop_12_2_split.lean` | done |  |
 | `DiazModulus.dalag_prop_12_2_step` | yes | `Diaz/Mirror/dalag_prop_12_2_step.lean` | done |  |
+| `DiazModulus.dalag_prop_12_5` | yes | `Diaz/Mirror/dalag_prop_12_5.lean` | done |  |
+| `DiazModulus.dalag_prop_12_5_card` | yes | `Diaz/Mirror/dalag_prop_12_5_card.lean` | done |  |
+| `DiazModulus.dalag_prop_12_5_matrix` | yes | `Diaz/Mirror/dalag_prop_12_5_matrix.lean` | done |  |
 | `DiazModulus.dalag_prop_12_6` | yes | `Diaz/Mirror/dalag_prop_12_6.lean` | done |  |
 | `DiazModulus.dalag_prop_12_7` | yes | `Diaz/Mirror/dalag_prop_12_7.lean` | done |  |
 | `DiazModulus.dalag_prop_12_7_step` | yes | `Diaz/Mirror/dalag_prop_12_7_step.lean` | done |  |
@@ -351,6 +354,7 @@ write-ups of the Open `FourExp.*` nodes, which accepted reductions import, are k
 | `DiazModulus.fischler_theorem_2_3` | yes | `Diaz/Mirror/fischler_theorem_2_3.lean` | done |  |
 | `DiazModulus.fischler_theorem_4_1_pencil` | yes | `Diaz/Mirror/fischler_theorem_4_1_pencil.lean` | done |  |
 | `DiazModulus.fischler_theorem_4_2_pencil` | yes | `Diaz/Mirror/fischler_theorem_4_2_pencil.lean` | done |  |
+| `DiazModulus.fischler_theorem_5_1` | yes | `Diaz/Mirror/fischler_theorem_5_1.lean` | done |  |
 | `DiazModulus.fischler_theorem_5_3` | yes | `Diaz/Mirror/fischler_theorem_5_3.lean` | done |  |
 | `DiazModulus.fischler_theorem_6_2_two` | yes | `Diaz/Mirror/fischler_theorem_6_2_two.lean` | done |  |
 | `DiazModulus.fischler_theorem_6_4_one` | yes | `Diaz/Mirror/fischler_theorem_6_4_one.lean` | done |  |

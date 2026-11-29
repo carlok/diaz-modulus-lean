@@ -40,7 +40,7 @@
 \title{The Diaz modulus conjecture: a machine-checked spine\\
 \large and the shape of its obstruction}
 \author{Carlo Perassi}
-\date{September 2026\\[2pt]\small Version 1.48, 22 November 2026}
+\date{September 2026\\[2pt]\small Version 1.49, 29 November 2026}
 
 \begin{document}
 \maketitle
@@ -356,9 +356,46 @@ $d<\operatorname{rank}M_{\alpha}+k$ for some $\alpha$, then $x$ lies in a hyperp
 are the printed ones, through Theorem~2.1 and Roy's Corollary~1. That these forms are the right reading of the printed
 statements rests on the dictionary above (suitability gives the three linear hypotheses, and a dense orbit is where
 $\operatorname{rank}M_{\alpha}=d$), which is argued and not machine-checked. These are routine formalisations of
-classical results in a linear form. Not formalised from~\cite{fischler-2001}: the printed statements of
-Propositions~3.1 and~3.2 and Theorems~4.1 and~4.2, about algebraic groups; Theorems~5.1 and~5.4; Proposition~5.7; and
-the conditional reductions Corollary~6.3\,(2) and Corollary~6.5\,(2).
+classical results in a linear form.
+
+Since version 1.49 Theorem~5.1 of~\cite{fischler-2001} is machine-checked as well, with no hypothesis, again with
+$\aLogs$ for Fischler's $\mathcal{L}$, with a vector hyperplane where his Conjecture~2 asks for an affine one, and
+without the printed exclusion of $(k,m)=(3,2)$: if $m,k\geq2$, $(k,m)\neq(2,2)$ and
+$P=(\lambda_{1}X_{1}+\dots+\lambda_{m}X_{m})^{k}$ has all its coefficients $P_{s}$ in $\aLogs$, then
+$\sum_{s}\Psi_{s}P_{s}=0$ for some non-zero homogeneous polynomial $\Psi$ of degree $k$ with algebraic coefficients
+$\Psi_{s}$. So $P$, a point of the cone over the Veronese variety in the space of forms of degree $k$, lies in a
+vector hyperplane defined over $\Alg$ in the basis of the monomials. The printed proof goes through the orbit results
+of~\S4, whose suitability condition~\cite[p.~172]{fischler-2001} fails at $(3,2)$; Fischler
+notes~\cite[p.~179]{fischler-2001} that~\S6 gives a more precise result as soon as $(k,m)\neq(2,2)$, and the formal
+proof goes that way. Every product of $k$ of the $\lambda_{i}$ lies in $\aLogs$, and the bound behind Theorems~6.2
+and~6.4, used for Theorem~5.3 above, gives a relation $\sum_{i}g_{i}\lambda_{i}=0$ with algebraic $g_{i}$, not all
+zero; the derivation $\sum_{i}g_{i}\,\partial/\partial X_{i}$ then kills $P$, and one coefficient of that identity
+is $\Psi$. This is a routine formalisation of a classical result. Not formalised from~\cite{fischler-2001}: the
+printed statements of Propositions~3.1 and~3.2 and Theorems~4.1 and~4.2, about algebraic groups; Theorem~5.4;
+Proposition~5.7; and the conditional reductions Corollary~6.3\,(2) and Corollary~6.5\,(2).
+
+Since version 1.49 Proposition~12.5 of~\cite{waldschmidt-book}, which~\cite[p.~423]{waldschmidt-book} credits to
+D.~Roy, and its matrix form are machine-checked as well, with no hypothesis. Let $k$ be a field, $U$ a
+finite-dimensional $k$-vector space, $V$ a $k$-vector space and $T$ a space of $k$-linear maps $U\to V$, and let
+$\theta\in T$ have maximal rank in~$T$; then $\xi(\ker\theta)\subseteq\operatorname{Im}\theta$ for every $\xi\in T$.
+The printed statement asks for $k$ infinite and $V$ finite-dimensional. The formal one drops the second hypothesis,
+which the proof does not use, and holds whenever $k$ has more than $\operatorname{rank}\theta$ elements; the printed
+statement follows. The printed proof gives that bound: the $(r+1)$-minors that it treats as polynomials in~$a$,
+vanishing on~$k^{\times}$, have degree at most $r-1$, since their coefficient of $a^{r}$ is a minor of~$\xi$, which
+has rank at most $r=\operatorname{rank}\theta$. No fewer elements suffice. \cite[Exercise~12.14]{waldschmidt-book},
+by \'E.~Reyssat, asks to show that the hypothesis that $k$ is infinite cannot be removed, and over a finite field
+$\mathbb{F}_{q}$ the maps $\theta=\operatorname{diag}(1,\dots,1,0)$ and
+$\xi=\operatorname{diag}(\lambda_{1},\dots,\lambda_{q},1)$ of $\mathbb{F}_{q}^{q+1}$, where
+$\lambda_{1},\dots,\lambda_{q}$ are the elements of $\mathbb{F}_{q}$, do that: $\theta$ has maximal rank $q$ in the
+span of $\theta$ and $\xi$, while $\xi(\ker\theta)\not\subseteq\operatorname{Im}\theta$. This example is checked by
+hand and is not machine-checked. The matrix form is the step on which the second proof of
+Proposition~12.2~\cite[p.~424]{waldschmidt-book} rests: if $N$ has maximal rank in a space $T$ of $s\times t$
+matrices over a field with more than $\operatorname{rank}N$ elements, and
+$PNQ=\left(\begin{smallmatrix}I_{r}&0\\0&0\end{smallmatrix}\right)$ with $P$ and $Q$ invertible, then for every
+$M\in T$ the entries of $PMQ$ with both indices greater than $r$ vanish, a zero block with the sizes of the
+correction~(C12) of Remark~\ref{rem:printed-corrections}. That second proof, for an infinite field, is not
+machine-checked; Proposition~12.2 is, for every field, by its first proof. These are routine formalisations of
+classical results.
 
 \begin{remark}[Printed statements corrected while formalising]\label{rem:printed-corrections}
 Formalising the results above met the points below. The file \texttt{ERRATA.md} of the mirrored project gives each
@@ -510,7 +547,8 @@ $E=k$ and $\operatorname{diag}(1,0)$.
 \item[(C12)] Before~\cite[Proposition~12.5]{waldschmidt-book} (p.~423) the claim to be proved is reduced to
 ``$M_{i}\cdot x\in k^{r}\times\{0\}^{n-r}$ for $x\in\{0\}^{r}\times k^{n-r}$''. Here $n$ is the number of variables;
 for the $d\times\ell$ matrices $M_{i}$, the spaces $k^{r}\times\{0\}^{d-r}$ and $\{0\}^{r}\times k^{\ell-r}$ are
-meant. The conclusion is correct.
+meant. The conclusion is correct, and it is machine-checked in this form, with a zero block of size
+$(d-r)\times(\ell-r)$, for every field with more than $r$ elements; so is Proposition~12.5.
 \item[(C13)] In the proof of~\cite[Lemma~12.11]{waldschmidt-book} (p.~428) the matrices
 $(X_{0}I_{d},\dots,X_{S}I_{d})$ and $(M_{0};\dots;M_{S})$ are called ``the $d\times dS$ matrix'' and ``the
 $dS\times\ell$ matrix''; they have $S+1$ blocks, so their sizes are $d\times d(S+1)$ and $d(S+1)\times\ell$. The
@@ -1566,8 +1604,9 @@ Kakde~\cite[Conjectures~1.2 and~2.3]{dasgupta-kakde}, which at $n=2$ is equivale
 exponentials conjecture: every singular $n\times n$ matrix $M$ with entries in $\Q u+\Q\bar u+\Q i\pi$
 has non-zero $v,w\in\Q^{n}$ with $\langle w,Mv\rangle=0$, and the same holds over $\Alg$. The proof
 combines Roy's lemma on spaces of singular matrices~\cite[Theorem~2.2]{dasgupta-kakde}, of which
-\cite[Proposition~12.5]{waldschmidt-book} is a stronger form, with the absence of homogeneous
-relations of every degree at $(u,\bar u,i\pi)$, an instance of~\cite[Proposition~12.13]{waldschmidt-book}.
+\cite[Proposition~12.5]{waldschmidt-book} is a stronger form (machine-checked since version 1.49), with the
+absence of homogeneous relations of every degree at $(u,\bar u,i\pi)$, an instance
+of~\cite[Proposition~12.13]{waldschmidt-book}.
 All three steps are machine-checked. Waldschmidt's book also records the conjecture that its property
 $\left(\begin{smallmatrix}A&B\\C&0\end{smallmatrix}\right)$ holds for
 $(\Q,\C,\Logs)$~\cite[\S12.4.1]{waldschmidt-book}; for square matrices that property implies the
@@ -2840,7 +2879,7 @@ self-contained Lean project at
 which builds from source in one command, depends on no platform, and assumes nothing beyond Lean's
 own three axioms. Where the two differ in naming, the project keeps the platform's spelling.
 
-This is version 1.48 of the note; version 1.0 of 21 September 2026 is the first stable release.
+This is version 1.49 of the note; version 1.0 of 21 September 2026 is the first stable release.
 Version 1.6 follows a reading of the published work of Diaz, Roy, Waldschmidt and Dasgupta--Kakde,
 and corrects attributions throughout: several results below are classical or special cases of
 theirs, and each is attributed in the text. Version 1.7 adds rows for the results of that reading that are
@@ -2994,6 +3033,11 @@ found in the sources read: two referees, independent Claude agents, re-examined 
 Remarks~\ref{rem:laurent-hulls-credit} and~\ref{rem:rational-hulls-credit} and the classification of
 Remark~\ref{rem:involution-converse}, and judged each routine, so none is claimed to need a non-routine idea. No
 result changed.
+Version 1.49 adds, on 29 November 2026, Theorem~5.1 of~\cite{fischler-2001}, for $(k,m)\neq(2,2)$ and with a vector
+hyperplane, and Proposition~12.5 of~\cite{waldschmidt-book}, as printed and for a field with more than
+$\operatorname{rank}\theta$ elements, with its matrix form, all machine-checked with no hypothesis
+(Section~\ref{sec:setting}); item~(C12) of Remark~\ref{rem:printed-corrections} now says what is machine-checked.
+The mirrored project then held all 733 proved results of the development.
 
 The 1973--74 theorem's row stands for a development rather than a single proof: the criterion of
 Waldschmidt 1971, the zero count for exponential polynomials, the construction of 1973 with its

@@ -700,8 +700,12 @@ Mᵢ(ker N) ⊂ Im N.
 Im N = k^r × {0}^{d−r}; n is the number of variables X₁, …, Xₙ. The conclusion Mᵢ(ker N) ⊂ Im N, and
 Proposition 12.5, are correct.
 
-**Already corrected in print.** Not in the sources consulted. **Formal version.** Not affected: `dalag_prop_12_2`
-follows the first proof, which does not use Proposition 12.5; Proposition 12.5 is not formalised.
+**Already corrected in print.** Not in the sources consulted. **Formal version.** `dalag_prop_12_5_matrix`, in the
+corrected form: if N has maximal rank in a space T of d × ℓ matrices and PNQ = (I_r 0; 0 0), every PMQ with M ∈ T
+has a zero lower right block of size (d − r) × (ℓ − r); it assumes that k has more than rank N elements, in place of
+"k infinite". Proposition 12.5 is `dalag_prop_12_5`, without the hypothesis that 𝒱 is finite-dimensional, and
+`dalag_prop_12_5_card` for a field with more than rank θ elements. `dalag_prop_12_2` follows the first proof, which
+does not use Proposition 12.5.
 
 ### C13. [DALAG] proof of Lemma 12.11, p. 428 — slip: "the d × dS matrix" and "the dS × ℓ matrix"
 

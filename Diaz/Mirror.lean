@@ -688,3 +688,7 @@ import Diaz.Mirror.fischler_theorem_4_2_pencil
 import Diaz.Mirror.fischler_theorem_2_1
 import Diaz.Mirror.fischler_prop_3_1_pencil
 import Diaz.Mirror.fischler_theorem_4_1_pencil
+import Diaz.Mirror.dalag_prop_12_5_card
+import Diaz.Mirror.fischler_theorem_5_1
+import Diaz.Mirror.dalag_prop_12_5
+import Diaz.Mirror.dalag_prop_12_5_matrix

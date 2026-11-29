@@ -9940,5 +9940,53 @@
   "bytes": 5515,
   "imports_children": true,
   "redacted_comments": false
+ },
+ {
+  "theorem_name": "DiazModulus.dalag_prop_12_5",
+  "theorem_id": "20979cde-6380-5877-abcf-b083db49c319",
+  "submission_id": "4fe34abe-7cae-4955-9ce3-3d0998b0dfc0",
+  "status": "ACCEPTED",
+  "submitted_by": "carlok",
+  "created_at": "2026-11-29T15:21:38.581134+00:00",
+  "file": "DiazModulus.dalag_prop_12_5__4fe34abe.lean",
+  "bytes": 1375,
+  "imports_children": true,
+  "redacted_comments": false
+ },
+ {
+  "theorem_name": "DiazModulus.dalag_prop_12_5_matrix",
+  "theorem_id": "ba68040d-f59c-5321-bc85-dd2534b71518",
+  "submission_id": "123ee2eb-2c3b-4ff5-807b-8b53126963bd",
+  "status": "ACCEPTED",
+  "submitted_by": "carlok",
+  "created_at": "2026-11-29T15:21:41.229673+00:00",
+  "file": "DiazModulus.dalag_prop_12_5_matrix__123ee2eb.lean",
+  "bytes": 3652,
+  "imports_children": true,
+  "redacted_comments": false
+ },
+ {
+  "theorem_name": "DiazModulus.dalag_prop_12_5_card",
+  "theorem_id": "5fc260c6-8fb5-56dd-9f30-a450e7139b41",
+  "submission_id": "e60364d7-c45b-4dea-8849-854584d1a1cd",
+  "status": "ACCEPTED",
+  "submitted_by": "carlok",
+  "created_at": "2026-11-29T15:31:13.74981+00:00",
+  "file": "DiazModulus.dalag_prop_12_5_card__e60364d7.lean",
+  "bytes": 6760,
+  "imports_children": false,
+  "redacted_comments": false
+ },
+ {
+  "theorem_name": "DiazModulus.fischler_theorem_5_1",
+  "theorem_id": "7d27ec85-f298-5d27-80ca-a7c2a7805894",
+  "submission_id": "c7df332a-a3d3-45e0-8bec-daae8b6d1a07",
+  "status": "ACCEPTED",
+  "submitted_by": "carlok",
+  "created_at": "2026-11-29T15:21:44.055407+00:00",
+  "file": "DiazModulus.fischler_theorem_5_1__c7df332a.lean",
+  "bytes": 5050,
+  "imports_children": true,
+  "redacted_comments": false
  }
 ]

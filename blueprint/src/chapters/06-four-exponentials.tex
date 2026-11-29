@@ -550,7 +550,7 @@ Let $l_{11},l_{12},l_{21},l_{22}$ be non-zero logarithms of algebraic numbers wi
 \[ l_{11}l_{22}=l_{12}l_{21},\qquad\trdeg_{\Q}\Q(l_{11},l_{12},l_{21},l_{22})\le1. \]
 Then the two rows, or the two columns, of $\begin{pmatrix}l_{11}&l_{12}\\ l_{21}&l_{22}\end{pmatrix}$ are linearly dependent over $\Q$. Equivalently, if $x_1,x_2$ and $y_1,y_2$ are pairs of complex numbers linearly independent over $\Q$ and the four products $x_iy_j$ are logarithms of algebraic numbers, then $\trdeg_{\Q}\Q(x_1,x_2,y_1,y_2)\ge2$.
 
-{\small\emph{Source:} Waldschmidt \cite[Cor.~4]{W73} and Brownawell \cite[Cor.~7]{Bro74}; stated in this form as \cite[Theorem 1]{RW95}.}
+{\small\emph{Source:} Waldschmidt \cite[Cor.~4]{W73} and Brownawell \cite[Cor.~7]{Bro74}; stated in this form as \cite[Theorem 1]{RW95}. The hypothesis that the four logarithms are non-zero can be dropped: if one of them vanishes, $l_{11}l_{22}=l_{12}l_{21}$ forces a zero row or a zero column, and the conclusion holds with the coefficients $(1,0)$ or $(0,1)$. The library states this form as \texttt{Diaz.four\_exponentials\_trdeg\_one\_of\_singular} (not a platform node).}
 \end{theorem}
 
 \begin{proof}
