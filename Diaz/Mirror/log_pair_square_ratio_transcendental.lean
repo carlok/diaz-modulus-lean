@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.log_pair_square_ratio_transcendental__18295c95.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.geometric_triple_not_logs
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.geometric_triple_not_logs
+
+@[expose] public section
 
 namespace Diaz
 

@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/FourExp.construction_core_1973__fb3c0f91.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.trdeg_one_presentation
-import Diaz.Mirror.auxiliary_function_alg
-import Diaz.Mirror.extrapolation
-import Diaz.Mirror.norm_to_polynomial_alg
+module
+
+public import Mathlib
+public import Diaz.Mirror.trdeg_one_presentation
+public import Diaz.Mirror.auxiliary_function_alg
+public import Diaz.Mirror.extrapolation
+public import Diaz.Mirror.norm_to_polynomial_alg
+
+public section
 
 namespace Diaz
 

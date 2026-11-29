@@ -5,15 +5,19 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.logAlg_adjoin_circle_point_theorem_D__d7dcb1ea.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.mem_logAlg_adjoin_circle_point_iff
-import Diaz.Mirror.logAlg_adjoin_circle_point_baker_linear_forms
-import Diaz.Mirror.logAlg_adjoin_circle_point_hermite_lindemann_gelfond_schneider
-import Diaz.Mirror.logAlg_adjoin_circle_point_six_exponentials
-import Diaz.Mirror.logAlg_adjoin_circle_point_four_exponentials_trdeg_one
-import Diaz.Mirror.logAlgTilde_adjoin_circle_point_no_two_by_three_configuration
-import Diaz.Mirror.logAlg_conj_stable
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.mem_logAlg_adjoin_circle_point_iff
+public import Diaz.Mirror.logAlg_adjoin_circle_point_baker_linear_forms
+public import Diaz.Mirror.logAlg_adjoin_circle_point_hermite_lindemann_gelfond_schneider
+public import Diaz.Mirror.logAlg_adjoin_circle_point_six_exponentials
+public import Diaz.Mirror.logAlg_adjoin_circle_point_four_exponentials_trdeg_one
+public import Diaz.Mirror.logAlgTilde_adjoin_circle_point_no_two_by_three_configuration
+public import Diaz.Mirror.logAlg_conj_stable
+
+public section
 
 namespace Diaz
 

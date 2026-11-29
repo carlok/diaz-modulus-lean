@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.roy_theorem_four_exists__37e1ad4f.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.roy_theorem_four
-import Diaz.Mirror.multiplicityEstimateElem
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.roy_theorem_four
+public import Diaz.Mirror.multiplicityEstimateElem
+
+public section
 
 namespace Diaz
 

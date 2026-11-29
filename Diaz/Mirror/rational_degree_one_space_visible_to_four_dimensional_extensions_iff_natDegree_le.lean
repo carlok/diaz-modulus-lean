@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.rational_degree_one_space_visible_to_four_dimensional_extensions_iff_natDegree_le__3f5a5786.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.degree_one_space_visible_to_four_dimensional_extensions_iff_cubic_over_quadratic
-import Diaz.Mirror.coprime_fraction_cubic_over_quadratic_iff_natDegree_le
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.degree_one_space_visible_to_four_dimensional_extensions_iff_cubic_over_quadratic
+public import Diaz.Mirror.coprime_fraction_cubic_over_quadratic_iff_natDegree_le
+
+public section
 
 namespace Diaz
 

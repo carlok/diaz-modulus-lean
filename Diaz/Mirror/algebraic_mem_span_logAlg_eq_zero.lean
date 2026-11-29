@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.algebraic_mem_span_logAlg_eq_zero__ca2ff379.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.baker_linear_forms_in_logarithms
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.baker_linear_forms_in_logarithms
+
+public section
 
 namespace Diaz
 

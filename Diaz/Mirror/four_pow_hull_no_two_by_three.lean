@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.four_pow_hull_no_two_by_three__3bd558fe.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.laurent_hull_config_iff
-import Diaz.Mirror.two_sumset_iff_difference_count
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.laurent_hull_config_iff
+public import Diaz.Mirror.two_sumset_iff_difference_count
+
+@[expose] public section
 
 namespace Diaz
 

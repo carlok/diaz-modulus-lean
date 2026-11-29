@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.invisible_two_orbit_space_pole_pencil__c3d465bf.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.binary_quadratic_dvd_of_coprime_mul_eq
-import Diaz.Mirror.quadratic_space_mem_iff_numerator
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.binary_quadratic_dvd_of_coprime_mul_eq
+public import Diaz.Mirror.quadratic_space_mem_iff_numerator
+
+public section
 
 namespace Diaz
 

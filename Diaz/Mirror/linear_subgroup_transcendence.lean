@@ -5,13 +5,17 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.linear_subgroup_transcendence__f2cf282b.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.MultiplicityEstimate
-import Diaz.Mirror.interp_kernel
-import Diaz.Mirror.obstruction_1123
-import Diaz.Mirror.params_1122_eventually
-import Diaz.Mirror.params_exponents
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.MultiplicityEstimate
+public import Diaz.Mirror.interp_kernel
+public import Diaz.Mirror.obstruction_1123
+public import Diaz.Mirror.params_1122_eventually
+public import Diaz.Mirror.params_exponents
+
+public section
 
 namespace Diaz
 

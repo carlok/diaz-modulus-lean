@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.dalag_prop_11_19_rat__f48473cc.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.roy_rat_theorem_four
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.roy_rat_theorem_four
+
+public section
 
 namespace Diaz
 

@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.role_cor_6_3__6ba9fa8e.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.variations_theorem_2_11
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.variations_theorem_2_11
+
+public section
 
 namespace Diaz
 

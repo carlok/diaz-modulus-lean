@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.dalag_cor_12_23__4c8dd2e9.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.dalag_cor_12_22
-import Diaz.Mirror.baker_rat_add_logAlg_free
-import Diaz.Mirror.matrix_rank_map_field
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.dalag_cor_12_22
+public import Diaz.Mirror.baker_rat_add_logAlg_free
+public import Diaz.Mirror.matrix_rank_map_field
+
+public section
 
 namespace Diaz
 

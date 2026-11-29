@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.pi_sq_transcendental_of_real_gamma__5d673930.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
+module
+
+public import Mathlib
+public import Diaz.Platform
+
+public section
 
 namespace Diaz
 

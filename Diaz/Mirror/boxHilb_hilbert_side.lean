@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.boxHilb_hilbert_side__d560f242.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.HilbertBox
-import Diaz.Mirror.boxHilb_le_of_height
-import Diaz.Mirror.boxHilb_mono
-import Diaz.Mirror.le_of_forall_mul_pow_le
+module
+
+public import Mathlib
+public import Diaz.HilbertBox
+public import Diaz.Mirror.boxHilb_le_of_height
+public import Diaz.Mirror.boxHilb_mono
+public import Diaz.Mirror.le_of_forall_mul_pow_le
+
+public section
 
 namespace Diaz
 

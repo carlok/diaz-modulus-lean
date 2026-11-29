@@ -8,11 +8,15 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.multiplicityEstimateElem
-import Diaz.Mirror.roy_rat_slope_bound
-import Diaz.Mirror.roy_rat_adapted_basis
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.multiplicityEstimateElem
+public import Diaz.Mirror.roy_rat_slope_bound
+public import Diaz.Mirror.roy_rat_adapted_basis
+
+@[expose] public section
 
 namespace Diaz
 

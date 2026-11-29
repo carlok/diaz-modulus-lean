@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.no_first_order_arithmetic_operator
-import Diaz.Mirror.candidate_qbar_independent_one_u_conj
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.no_first_order_arithmetic_operator
+public import Diaz.Mirror.candidate_qbar_independent_one_u_conj
+
+public section
 
 namespace Diaz
 

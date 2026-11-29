@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.HilbertBox
-import Diaz.Mirror.height_le_length_of_mem_associatedPrimes
-import Diaz.Mirror.exists_isWeaklyRegular_vanishing
+module
+
+public import Mathlib
+public import Diaz.HilbertBox
+public import Diaz.Mirror.height_le_length_of_mem_associatedPrimes
+public import Diaz.Mirror.exists_isWeaklyRegular_vanishing
+
+public section
 
 namespace Diaz
 

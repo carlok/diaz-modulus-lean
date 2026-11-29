@@ -5,12 +5,16 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.le_height_obstruction__df29e4e3.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Multiplicity
-import Diaz.Mirror.exists_le_translate_of_le_torusVanishing
-import Diaz.Mirror.ringKrullDim_quotient_sectionIdeal_le
-import Diaz.Mirror.card_le_height_add_of_ringKrullDim_quotient_le
-import Diaz.Mirror.torusTransl_algEquiv
+module
+
+public import Mathlib
+public import Diaz.Multiplicity
+public import Diaz.Mirror.exists_le_translate_of_le_torusVanishing
+public import Diaz.Mirror.ringKrullDim_quotient_sectionIdeal_le
+public import Diaz.Mirror.card_le_height_add_of_ringKrullDim_quotient_le
+public import Diaz.Mirror.torusTransl_algEquiv
+
+public section
 
 namespace Diaz
 

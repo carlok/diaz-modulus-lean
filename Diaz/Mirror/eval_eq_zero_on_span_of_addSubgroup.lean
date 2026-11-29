@@ -5,7 +5,11 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.eval_eq_zero_on_span_of_addSubgroup__8709e61b.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+public section
 
 namespace Diaz
 

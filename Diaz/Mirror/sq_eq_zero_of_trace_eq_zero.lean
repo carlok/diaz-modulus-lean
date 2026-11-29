@@ -5,7 +5,11 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Diaz.sq_eq_zero_of_trace_eq_zero__5479a461.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+public section
 
 namespace Diaz
 

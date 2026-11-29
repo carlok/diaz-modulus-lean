@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.SXDefs
-import Diaz.Mirror.exists_denom_house_monomial_le
-import Diaz.Mirror.siegel_entrywise
+module
+
+public import Mathlib
+public import Diaz.SXDefs
+public import Diaz.Mirror.exists_denom_house_monomial_le
+public import Diaz.Mirror.siegel_entrywise
+
+public section
 
 namespace SX
 

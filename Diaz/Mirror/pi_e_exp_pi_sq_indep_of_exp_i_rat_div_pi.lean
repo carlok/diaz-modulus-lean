@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.pi_e_exp_pi_sq_indep_of_exp_i_rat_div_pi__4dd183ea.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
-import Diaz.Mirror.pi_sq_transcendental
-import Diaz.Mirror.pi_transcendental
+module
+
+public import Mathlib
+public import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
+public import Diaz.Mirror.pi_sq_transcendental
+public import Diaz.Mirror.pi_transcendental
+
+@[expose] public section
 
 namespace Diaz
 

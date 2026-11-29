@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/SX.descent_step__bec25c95.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.SXDefs
-import Diaz.Mirror.expPoly_grid_estimate
-import Diaz.Mirror.exists_denom_house_monomial_le
-import Diaz.Mirror.liouville_house
+module
+
+public import Mathlib
+public import Diaz.SXDefs
+public import Diaz.Mirror.expPoly_grid_estimate
+public import Diaz.Mirror.exists_denom_house_monomial_le
+public import Diaz.Mirror.liouville_house
+
+public section
 
 namespace SX
 

@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.candidate_im_mem_pi_rat_of_weak_schanuel__34ed427a.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.HermiteLindemann
-import Diaz.Mirror.diaz_on_axes_of_hermite_lindemann
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.diaz_on_axes_of_hermite_lindemann
+
+public section
 
 namespace Diaz
 

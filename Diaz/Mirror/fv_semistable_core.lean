@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.fv_semistable_core__37cbea8f.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.fv_dot_orthogonal
-import Diaz.Mirror.fv_gram_zero_block
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.fv_dot_orthogonal
+public import Diaz.Mirror.fv_gram_zero_block
+
+public section
 
 namespace Diaz
 

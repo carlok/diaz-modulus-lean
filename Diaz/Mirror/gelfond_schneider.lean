@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Schanuel.gelfond_schneider__697da0e9.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.common_field
-import Diaz.Mirror.main_estimate
+module
+
+public import Mathlib
+public import Diaz.Mirror.common_field
+public import Diaz.Mirror.main_estimate
+
+public section
 
 namespace GelfondSchneider
 

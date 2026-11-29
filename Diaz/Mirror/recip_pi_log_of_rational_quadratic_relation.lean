@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.recip_pi_log_of_rational_quadratic_relation__9c1f719e.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.four_exponentials_trdeg_one
-import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.four_exponentials_trdeg_one
+public import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
+
+public section
 
 namespace Diaz
 

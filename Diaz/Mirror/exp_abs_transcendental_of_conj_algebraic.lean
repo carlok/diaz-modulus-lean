@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.exp_abs_transcendental_of_conj_algebraic__5f4b5ead.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.exp_abs_transcendental_of_isAlgebraic_adjoin
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.exp_abs_transcendental_of_isAlgebraic_adjoin
+
+public section
 
 namespace Diaz
 

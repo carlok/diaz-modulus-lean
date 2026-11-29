@@ -5,7 +5,11 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.circle_vanishing_ideal__5321761f.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 namespace Transcendence
 

@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.exp_two_pi_I_mul_transcendental_of_normSq_rat__fe002d5f.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.log_pair_algebraicIndependent_of_mul_eq_rat_pi_sq
-import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
+module
+
+public import Mathlib
+public import Diaz.Mirror.log_pair_algebraicIndependent_of_mul_eq_rat_pi_sq
+public import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
+
+@[expose] public section
 
 namespace Diaz
 

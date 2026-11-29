@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.matrix_exists_rank_normal_form
-import Diaz.Mirror.dalag_prop_12_2_det
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.matrix_exists_rank_normal_form
+public import Diaz.Mirror.dalag_prop_12_2_det
+
+public section
 
 namespace Diaz
 

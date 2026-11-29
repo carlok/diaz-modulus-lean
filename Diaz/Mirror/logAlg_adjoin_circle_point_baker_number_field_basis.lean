@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.logAlg_adjoin_circle_point_baker_number_field_basis__6d56a811.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.mem_logAlg_adjoin_circle_point_iff
-import Diaz.Mirror.transcendental_add_mul_add_mul_conj
-import Diaz.Mirror.baker_number_field_basis
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.mem_logAlg_adjoin_circle_point_iff
+public import Diaz.Mirror.transcendental_add_mul_add_mul_conj
+public import Diaz.Mirror.baker_number_field_basis
+
+public section
 
 namespace Diaz
 

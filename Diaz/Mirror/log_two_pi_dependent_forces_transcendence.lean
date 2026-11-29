@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.log_two_pi_dependent_forces_transcendence__9e671dc6.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.log_pair_square_ratio_transcendental
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.log_pair_square_ratio_transcendental
+
+public section
 
 namespace Diaz
 

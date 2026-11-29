@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.sse_relRank_generic__7bcb44d6.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.sse_independence_facts
-import Diaz.Mirror.rank_le_of_injOn_lattice
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.sse_independence_facts
+public import Diaz.Mirror.rank_le_of_injOn_lattice
+
+@[expose] public section
 
 namespace Diaz
 

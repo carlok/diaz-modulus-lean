@@ -8,12 +8,16 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.logAlg_adjoin_circle_point_trdeg_le_one_trichotomy
-import Diaz.Mirror.four_exponentials_trdeg_one
-import Diaz.Mirror.four_exp_barrier_of_no_quadratic_relation
-import Diaz.Mirror.quadratic_coeffs_eq_zero_of_transcendental
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.logAlg_adjoin_circle_point_trdeg_le_one_trichotomy
+public import Diaz.Mirror.four_exponentials_trdeg_one
+public import Diaz.Mirror.four_exp_barrier_of_no_quadratic_relation
+public import Diaz.Mirror.quadratic_coeffs_eq_zero_of_transcendental
+
+public section
 
 namespace Diaz
 

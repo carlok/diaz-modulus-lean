@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.log_pair_algebraicIndependent_of_mul_eq_rat_pi_sq__9edec8e3.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.four_exponentials_trdeg_one
-import Diaz.HermiteLindemann
-import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.four_exponentials_trdeg_one
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
+
+@[expose] public section
 
 namespace Diaz
 

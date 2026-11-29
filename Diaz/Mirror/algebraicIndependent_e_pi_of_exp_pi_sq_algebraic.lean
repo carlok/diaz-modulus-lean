@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.algebraicIndependent_e_pi_of_exp_pi_sq_algebraic__e65df4a7.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.pi_transcendental
-import Diaz.Mirror.isAlgebraic_adjoin_of_not_algebraicIndependent_pair
-import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
-import Diaz.Mirror.two_algebraically_independent_of_exp_column
+module
+
+public import Mathlib
+public import Diaz.Mirror.pi_transcendental
+public import Diaz.Mirror.isAlgebraic_adjoin_of_not_algebraicIndependent_pair
+public import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
+public import Diaz.Mirror.two_algebraically_independent_of_exp_column
+
+@[expose] public section
 
 namespace Diaz
 

@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.cartesian_schwarz__9c80718e.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.coord_hermite_step
+module
+
+public import Mathlib
+public import Diaz.Mirror.coord_hermite_step
+
+public section
 
 namespace Transcendence
 

@@ -8,12 +8,16 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.HilbertBox
-import Diaz.Mirror.restrictSupport_block_filtration
-import Diaz.Mirror.torus_reduce_mem_restrictSupport
-import Diaz.Mirror.torus_reduced_inf_eq_bot
-import Diaz.Mirror.boxHilb_add_finrank_inf
+module
+
+public import Mathlib
+public import Diaz.HilbertBox
+public import Diaz.Mirror.restrictSupport_block_filtration
+public import Diaz.Mirror.torus_reduce_mem_restrictSupport
+public import Diaz.Mirror.torus_reduced_inf_eq_bot
+public import Diaz.Mirror.boxHilb_add_finrank_inf
+
+@[expose] public section
 
 namespace Diaz
 

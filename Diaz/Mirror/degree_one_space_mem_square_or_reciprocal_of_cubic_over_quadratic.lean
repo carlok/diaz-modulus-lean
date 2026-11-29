@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.degree_one_space_mem_square_or_reciprocal_of_cubic_over_quadratic__2dc9a83f.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
+module
+
+public import Mathlib
+public import Diaz.Platform
+
+public section
 
 namespace Diaz
 

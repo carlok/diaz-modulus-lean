@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.fv_theorem_2_1_general__d2bc170a.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.fv_theorem_2_1
-import Diaz.Mirror.fv_finite_approx
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.fv_theorem_2_1
+public import Diaz.Mirror.fv_finite_approx
+
+public section
 
 namespace Diaz
 

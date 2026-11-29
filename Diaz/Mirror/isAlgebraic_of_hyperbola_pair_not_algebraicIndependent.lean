@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.isAlgebraic_of_hyperbola_pair_not_algebraicIndependent__29e88ab9.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.transcendental_add_mul_add_mul_conj
-import Diaz.Mirror.isAlgebraic_adjoin_of_not_algebraicIndependent_pair
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.transcendental_add_mul_add_mul_conj
+public import Diaz.Mirror.isAlgebraic_adjoin_of_not_algebraicIndependent_pair
+
+public section
 
 namespace Diaz
 

@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.pi_sq_transcendental__21abc5e3.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.pi_transcendental
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.pi_transcendental
+
+public section
 
 namespace Diaz
 

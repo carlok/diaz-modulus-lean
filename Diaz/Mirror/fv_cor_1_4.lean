@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.fv_cor_1_4__a0ac2632.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.fv_theorem_1_2
-import Diaz.Mirror.baker_columns_qbar_independent
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.fv_theorem_1_2
+public import Diaz.Mirror.baker_columns_qbar_independent
+
+public section
 
 namespace Diaz
 

@@ -5,7 +5,11 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.le_of_forall_mul_pow_le__06a381fd.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+public section
 
 namespace Diaz
 

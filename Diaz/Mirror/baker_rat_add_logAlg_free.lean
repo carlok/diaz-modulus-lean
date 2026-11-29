@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.baker_rat_add_logAlg_free__a4e96816.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.baker_linear_forms_in_logarithms
-import Diaz.Mirror.logAlg_exists_rat_basis
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.baker_linear_forms_in_logarithms
+public import Diaz.Mirror.logAlg_exists_rat_basis
+
+public section
 
 namespace Diaz
 

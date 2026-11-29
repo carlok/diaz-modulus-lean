@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.sharp_four_and_strong_five_exponentials_of_strong_four__1414f4b9.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.HermiteLindemann
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.HermiteLindemann
+
+public section
 
 namespace Diaz
 

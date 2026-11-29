@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.generic_no_strong_six_exp_configuration__3b512588.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.qbar_dependent_of_det_linear_forms
-import Diaz.Mirror.generic_quadratic_relation_is_norm
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.qbar_dependent_of_det_linear_forms
+public import Diaz.Mirror.generic_quadratic_relation_is_norm
+
+public section
 
 namespace Diaz
 

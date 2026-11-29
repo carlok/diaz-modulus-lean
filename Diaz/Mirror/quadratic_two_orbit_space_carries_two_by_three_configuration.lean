@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.quadratic_two_orbit_space_carries_two_by_three_configuration__a6833cce.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
+module
+
+public import Mathlib
+public import Diaz.Platform
+
+public section
 
 namespace Diaz
 

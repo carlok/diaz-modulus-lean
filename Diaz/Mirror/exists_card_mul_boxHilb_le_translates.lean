@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.exists_card_mul_boxHilb_le_translates__5e058417.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.HilbertBox
-import Diaz.Mirror.sum_boxHilb_le_boxHilb_iInf
-import Diaz.Mirror.boxHilb_map_algEquiv
+module
+
+public import Mathlib
+public import Diaz.HilbertBox
+public import Diaz.Mirror.sum_boxHilb_le_boxHilb_iInf
+public import Diaz.Mirror.boxHilb_map_algEquiv
+
+public section
 
 namespace Diaz
 

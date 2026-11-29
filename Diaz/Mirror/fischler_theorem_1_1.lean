@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.fischler_theorem_1_1__af0e358d.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.fischler_linear_pow_prod_mem
-import Diaz.Mirror.fischler_power_span_finrank
-import Diaz.Mirror.fischler_rational_hull
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.fischler_linear_pow_prod_mem
+public import Diaz.Mirror.fischler_power_span_finrank
+public import Diaz.Mirror.fischler_rational_hull
+
+public section
 
 namespace Diaz
 

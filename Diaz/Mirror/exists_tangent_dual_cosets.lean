@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.exists_tangent_dual_cosets__7c53a158.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Multiplicity
-import Diaz.Mirror.torusDeriv_torusTransl
-import Diaz.Mirror.restrictSupport_block_filtration
+module
+
+public import Mathlib
+public import Diaz.Multiplicity
+public import Diaz.Mirror.torusDeriv_torusTransl
+public import Diaz.Mirror.restrictSupport_block_filtration
+
+public section
 
 namespace Diaz
 

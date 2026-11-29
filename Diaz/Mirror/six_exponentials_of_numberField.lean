@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/SX.six_exponentials_of_numberField__e54a15db.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.exists_aux_expSum
-import Diaz.Mirror.descent_step
-import Diaz.Mirror.eq_zero_of_expSum_vanishes
+module
+
+public import Mathlib
+public import Diaz.Mirror.exists_aux_expSum
+public import Diaz.Mirror.descent_step
+public import Diaz.Mirror.eq_zero_of_expSum_vanishes
+
+public section
 
 namespace SX
 

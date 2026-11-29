@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.diaz_iff_single_relation_of_weak_schanuel__d3660277.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.candidate_im_mem_pi_rat_of_weak_schanuel
-import Diaz.Quantisation
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.candidate_im_mem_pi_rat_of_weak_schanuel
+public import Diaz.Quantisation
+
+public section
 
 namespace Diaz
 

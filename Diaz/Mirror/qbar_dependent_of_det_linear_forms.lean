@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.qbar_dependent_of_det_linear_forms__8409a01b.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.det_zero_linear_forms_rank_one_field
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.det_zero_linear_forms_rank_one_field
+
+public section
 
 namespace Diaz
 

@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.taylor_coeff_forms__327284d9.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.polydisc_cauchy
+module
+
+public import Mathlib
+public import Diaz.Mirror.polydisc_cauchy
+
+@[expose] public section
 
 namespace Transcendence
 

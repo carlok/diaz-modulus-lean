@@ -5,14 +5,18 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.rational_space_two_by_three_configuration_iff__eb24d270.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.degree_two_configuration_normal_form
-import Diaz.Mirror.quadratic_two_orbit_space_carries_two_by_three_configuration
-import Diaz.Mirror.quadratic_cyclic_space_carries_two_by_three_configuration
-import Diaz.Mirror.rational_space_configuration_coprime_ratio
-import Diaz.Mirror.mobius_ratio_configuration_u_multiplier_triple
-import Diaz.Mirror.two_by_three_configuration_ratio_degree_le_two
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.degree_two_configuration_normal_form
+public import Diaz.Mirror.quadratic_two_orbit_space_carries_two_by_three_configuration
+public import Diaz.Mirror.quadratic_cyclic_space_carries_two_by_three_configuration
+public import Diaz.Mirror.rational_space_configuration_coprime_ratio
+public import Diaz.Mirror.mobius_ratio_configuration_u_multiplier_triple
+public import Diaz.Mirror.two_by_three_configuration_ratio_degree_le_two
+
+public section
 
 namespace Diaz
 

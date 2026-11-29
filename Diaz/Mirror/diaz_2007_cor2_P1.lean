@@ -5,7 +5,11 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Diaz.diaz_2007_cor2_P1__e13b75b0.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+public section
 
 namespace Diaz
 

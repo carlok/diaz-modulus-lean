@@ -5,17 +5,21 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.hlow_le_boxHilb__9462cdb5.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Multiplicity
-import Diaz.Mirror.exists_tangent_dual
-import Diaz.Mirror.exists_tangent_dual_cosets
-import Diaz.Mirror.wustholz_le_boxHilb
-import Diaz.Mirror.le_boxHilb_torusVanishing_subgroup
-import Diaz.Mirror.exists_card_mul_boxHilb_le_translates
-import Diaz.Mirror.boxHilb_anti
-import Diaz.Mirror.box_ray_lower_bound
-import Diaz.Mirror.restrictSupport_block_filtration
-import Diaz.Mirror.torusTransl_algEquiv
+module
+
+public import Mathlib
+public import Diaz.Multiplicity
+public import Diaz.Mirror.exists_tangent_dual
+public import Diaz.Mirror.exists_tangent_dual_cosets
+public import Diaz.Mirror.wustholz_le_boxHilb
+public import Diaz.Mirror.le_boxHilb_torusVanishing_subgroup
+public import Diaz.Mirror.exists_card_mul_boxHilb_le_translates
+public import Diaz.Mirror.boxHilb_anti
+public import Diaz.Mirror.box_ray_lower_bound
+public import Diaz.Mirror.restrictSupport_block_filtration
+public import Diaz.Mirror.torusTransl_algEquiv
+
+public section
 
 namespace Diaz
 

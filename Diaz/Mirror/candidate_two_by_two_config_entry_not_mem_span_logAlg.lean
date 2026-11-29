@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.candidate_two_by_two_config_entry_not_mem_span_logAlg__d0ef61c8.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.circle_point_config_constant_matrix_det_ne_zero
-import Diaz.Mirror.algebraic_mem_span_logAlg_eq_zero
-import Diaz.Mirror.logAlg_conj_stable
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.circle_point_config_constant_matrix_det_ne_zero
+public import Diaz.Mirror.algebraic_mem_span_logAlg_eq_zero
+public import Diaz.Mirror.logAlg_conj_stable
+
+public section
 
 namespace Diaz
 

@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/GelfondSchneider.deriv_upper__d6ebdcf3.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.expPoly_grid_estimate
+module
+
+public import Mathlib
+public import Diaz.Mirror.expPoly_grid_estimate
+
+public section
 
 namespace GelfondSchneider
 

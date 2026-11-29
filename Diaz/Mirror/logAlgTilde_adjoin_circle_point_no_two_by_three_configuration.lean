@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.logAlgTilde_adjoin_circle_point_no_two_by_three_configuration__75c75d53.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.rank_one_config_inverse_adjoin
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.rank_one_config_inverse_adjoin
+
+public section
 
 namespace Diaz
 

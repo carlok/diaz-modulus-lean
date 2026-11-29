@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.log_ratio_multipliers__2ed14ab9.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.six_exponentials
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.six_exponentials
+
+@[expose] public section
 
 namespace Diaz
 

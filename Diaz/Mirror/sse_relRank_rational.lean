@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.sse_relRank_rational__fbee4469.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.sse_independence_facts
-import Diaz.Mirror.intMatrix_ker_facts
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.sse_independence_facts
+public import Diaz.Mirror.intMatrix_ker_facts
+
+@[expose] public section
 
 namespace Diaz
 

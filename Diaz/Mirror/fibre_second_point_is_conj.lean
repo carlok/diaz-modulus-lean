@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Diaz.fibre_second_point_is_conj__287dc84f.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.period_plane_classification
+module
+
+public import Mathlib
+public import Diaz.Mirror.period_plane_classification
+
+public section
 
 namespace Diaz
 

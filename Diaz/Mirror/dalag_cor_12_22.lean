@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.dalag_cor_12_22__c42c8ac5.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.roy_rank_bound
-import Diaz.Mirror.matrix_rank_le_of_zero_block
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.roy_rank_bound
+public import Diaz.Mirror.matrix_rank_le_of_zero_block
+
+public section
 
 namespace Diaz
 

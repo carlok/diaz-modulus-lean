@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.candidate_conj_product_rational__f181d390.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.gelfond_schneider
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.gelfond_schneider
+
+@[expose] public section
 
 namespace Diaz
 

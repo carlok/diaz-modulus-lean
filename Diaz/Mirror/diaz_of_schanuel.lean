@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.diaz_of_schanuel__9f52c1d5.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.conj_eq_norm_sq_div
-import Diaz.Mirror.logAlg_conj_stable
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.conj_eq_norm_sq_div
+public import Diaz.Mirror.logAlg_conj_stable
+
+public section
 
 namespace Diaz
 

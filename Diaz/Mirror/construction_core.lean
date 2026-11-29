@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/FourExp.construction_core__875b50c3.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.four_exponentials_trdeg_one
+module
+
+public import Mathlib
+public import Diaz.Mirror.four_exponentials_trdeg_one
+
+public section
 
 namespace Diaz
 

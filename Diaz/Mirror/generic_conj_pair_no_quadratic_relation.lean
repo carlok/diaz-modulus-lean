@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.generic_conj_pair_no_quadratic_relation__74406b6d.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
+module
+
+public import Mathlib
+public import Diaz.Platform
+
+@[expose] public section
 
 namespace Diaz
 

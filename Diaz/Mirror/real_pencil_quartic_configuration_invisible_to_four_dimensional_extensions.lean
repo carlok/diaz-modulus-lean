@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.real_pencil_quartic_configuration_invisible_to_four_dimensional_extensions__e99e997a.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.conj_stable_real_pencil_space_carries_two_by_three_configuration
-import Diaz.Mirror.real_pencil_quartic_space_excludes_squares_and_reciprocals
-import Diaz.Mirror.circle_point_extension_two_by_three_configuration_iff
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.conj_stable_real_pencil_space_carries_two_by_three_configuration
+public import Diaz.Mirror.real_pencil_quartic_space_excludes_squares_and_reciprocals
+public import Diaz.Mirror.circle_point_extension_two_by_three_configuration_iff
+
+public section
 
 namespace Diaz
 

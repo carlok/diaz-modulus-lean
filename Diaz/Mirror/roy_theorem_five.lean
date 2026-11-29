@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.roy_theorem_five__6f429a5b.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.roy_theorem_four_exists
-import Diaz.Mirror.roy_hull_transport
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.roy_theorem_four_exists
+public import Diaz.Mirror.roy_hull_transport
+
+public section
 
 namespace Diaz
 

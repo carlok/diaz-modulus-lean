@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.dalag_lemma_12_9__8c4eb7ae.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.dalag_lemma_12_9_dehomog
-import Diaz.Mirror.dalag_lemma_12_8_linear
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.dalag_lemma_12_9_dehomog
+public import Diaz.Mirror.dalag_lemma_12_8_linear
+
+public section
 
 namespace Diaz
 

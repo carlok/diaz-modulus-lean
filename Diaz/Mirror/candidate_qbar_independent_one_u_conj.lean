@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.candidate_qbar_independent_one_u_conj__f645cc1c.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.HermiteLindemann
-import Diaz.Mirror.baker_linear_forms_in_logarithms
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.baker_linear_forms_in_logarithms
+
+@[expose] public section
 
 namespace Diaz
 

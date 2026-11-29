@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.torsion_rational_modulus_unique__90a6d908.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.nongeneric_rational_modulus_orbit
+module
+
+public import Mathlib
+public import Diaz.Mirror.nongeneric_rational_modulus_orbit
+
+@[expose] public section
 
 namespace Diaz
 

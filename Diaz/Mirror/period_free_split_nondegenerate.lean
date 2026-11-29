@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.period_free_split_nondegenerate__afdf1f9e.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.pi_transcendental
-import Diaz.Mirror.quadratic_coeffs_eq_zero_of_transcendental
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.pi_transcendental
+public import Diaz.Mirror.quadratic_coeffs_eq_zero_of_transcendental
+
+@[expose] public section
 
 namespace Diaz
 

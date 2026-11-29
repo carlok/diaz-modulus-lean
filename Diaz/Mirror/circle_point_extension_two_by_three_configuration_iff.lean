@@ -8,11 +8,15 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.two_by_three_configuration_forces_progression
-import Diaz.Mirror.circle_hull_progression_contains_square_or_reciprocal
-import Diaz.Mirror.circle_point_extension_carries_two_by_three_configuration
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.two_by_three_configuration_forces_progression
+public import Diaz.Mirror.circle_hull_progression_contains_square_or_reciprocal
+public import Diaz.Mirror.circle_point_extension_carries_two_by_three_configuration
+
+public section
 
 namespace Diaz
 

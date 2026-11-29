@@ -5,17 +5,21 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.invisible_two_orbit_space_configuration_ratio_mobius__3173f0ec.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.invisible_two_orbit_space_u_multiplier_space_eq
-import Diaz.Mirror.u_multiplier_space_le_span_no_degree_one_no_visible_element
-import Diaz.Mirror.scalar_quadratic_space_visible_element_mem
-import Diaz.Mirror.degree_two_configuration_pencil_normal_form
-import Diaz.Mirror.configuration_ratio_quadratic_of_not_degree_one
-import Diaz.Mirror.invisible_two_orbit_space_pole_pencil
-import Diaz.Mirror.quadratic_space_mem_iff_numerator
-import Diaz.Mirror.binary_quadratic_dvd_of_coprime_mul_eq
-import Diaz.Mirror.coprime_pencil_mobius
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.invisible_two_orbit_space_u_multiplier_space_eq
+public import Diaz.Mirror.u_multiplier_space_le_span_no_degree_one_no_visible_element
+public import Diaz.Mirror.scalar_quadratic_space_visible_element_mem
+public import Diaz.Mirror.degree_two_configuration_pencil_normal_form
+public import Diaz.Mirror.configuration_ratio_quadratic_of_not_degree_one
+public import Diaz.Mirror.invisible_two_orbit_space_pole_pencil
+public import Diaz.Mirror.quadratic_space_mem_iff_numerator
+public import Diaz.Mirror.binary_quadratic_dvd_of_coprime_mul_eq
+public import Diaz.Mirror.coprime_pencil_mobius
+
+public section
 
 namespace Diaz
 

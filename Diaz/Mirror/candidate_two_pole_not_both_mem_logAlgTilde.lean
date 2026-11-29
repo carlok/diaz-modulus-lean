@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.candidate_two_pole_not_both_mem_logAlgTilde__e1f6d784.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.circle_point_two_pole_extension_carries_two_by_three_configuration
-import Diaz.HermiteLindemann
-import Diaz.Mirror.logAlg_conj_stable
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.circle_point_two_pole_extension_carries_two_by_three_configuration
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.logAlg_conj_stable
+
+public section
 
 namespace Diaz
 

@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.exp_monomials_deriv_lattice__6e4a9e1b.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.exp_monomial_derivs
+module
+
+public import Mathlib
+public import Diaz.Mirror.exp_monomial_derivs
+
+public section
 
 namespace Transcendence
 

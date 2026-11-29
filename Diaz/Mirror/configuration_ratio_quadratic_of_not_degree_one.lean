@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.configuration_ratio_quadratic_of_not_degree_one__22b31611.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.rational_space_configuration_coprime_ratio
-import Diaz.Mirror.two_by_three_configuration_ratio_degree_le_two
-import Diaz.Mirror.mobius_ratio_configuration_u_multiplier_triple
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.rational_space_configuration_coprime_ratio
+public import Diaz.Mirror.two_by_three_configuration_ratio_degree_le_two
+public import Diaz.Mirror.mobius_ratio_configuration_u_multiplier_triple
+
+public section
 
 namespace Diaz
 

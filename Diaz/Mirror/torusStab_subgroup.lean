@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.torusStab_subgroup__224cdfef.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Multiplicity
-import Diaz.Mirror.torusVanishing_torusZero
-import Diaz.Mirror.torusTransl_algEquiv
+module
+
+public import Mathlib
+public import Diaz.Multiplicity
+public import Diaz.Mirror.torusVanishing_torusZero
+public import Diaz.Mirror.torusTransl_algEquiv
+
+public section
 
 namespace Diaz
 

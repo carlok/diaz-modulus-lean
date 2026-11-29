@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.aligned_norm_free_no_rational_log_matrix__fcbba6fb.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.aligned_norm_free_no_quadratic_relation
-import Diaz.Mirror.four_exp_barrier_of_no_quadratic_relation
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.aligned_norm_free_no_quadratic_relation
+public import Diaz.Mirror.four_exp_barrier_of_no_quadratic_relation
+
+public section
 
 namespace Diaz
 

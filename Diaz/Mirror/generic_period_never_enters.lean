@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.det_zero_linear_forms_rank_one_field
-import Diaz.Mirror.generic_quadratic_relation_is_norm
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.det_zero_linear_forms_rank_one_field
+public import Diaz.Mirror.generic_quadratic_relation_is_norm
+
+public section
 
 namespace Diaz
 

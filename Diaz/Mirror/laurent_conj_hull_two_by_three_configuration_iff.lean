@@ -5,14 +5,18 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.laurent_conj_hull_two_by_three_configuration_iff__78dba4e0.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.laurent_involution_space_carries_two_by_three_configuration
-import Diaz.Mirror.laurent_real_pencil_normal_form_carries_two_by_three_configuration
-import Diaz.Mirror.laurent_conj_hull_with_polynomial_part_configuration_class
-import Diaz.Mirror.laurent_conj_hull_finrank_le_four_no_two_by_three_configuration
-import Diaz.Mirror.laurent_conj_hull_without_polynomial_part_configuration_classes
-import Diaz.Mirror.polynomial_hull_two_by_three_configuration_iff
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.laurent_involution_space_carries_two_by_three_configuration
+public import Diaz.Mirror.laurent_real_pencil_normal_form_carries_two_by_three_configuration
+public import Diaz.Mirror.laurent_conj_hull_with_polynomial_part_configuration_class
+public import Diaz.Mirror.laurent_conj_hull_finrank_le_four_no_two_by_three_configuration
+public import Diaz.Mirror.laurent_conj_hull_without_polynomial_part_configuration_classes
+public import Diaz.Mirror.polynomial_hull_two_by_three_configuration_iff
+
+public section
 
 namespace Diaz
 

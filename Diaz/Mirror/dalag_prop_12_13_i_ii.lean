@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.dalag_prop_12_13_i_ii__8986b57c.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.dalag_prop_12_13_i_ii_span
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.dalag_prop_12_13_i_ii_span
+
+public section
 
 namespace Diaz
 

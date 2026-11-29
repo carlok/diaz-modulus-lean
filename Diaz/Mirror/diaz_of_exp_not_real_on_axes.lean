@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.diaz_of_exp_not_real_on_axes__809f9205.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.diaz_on_axes_of_hermite_lindemann
-import Diaz.HermiteLindemann
+module
+
+public import Mathlib
+public import Diaz.Mirror.diaz_on_axes_of_hermite_lindemann
+public import Diaz.HermiteLindemann
+
+public section
 
 namespace Diaz
 

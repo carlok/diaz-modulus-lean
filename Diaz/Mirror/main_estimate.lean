@@ -5,14 +5,18 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/GelfondSchneider.main_estimate__44a1b4ed.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.aux_coeffs
-import Diaz.Mirror.deriv_identity
-import Diaz.Mirror.expSum_first_nonvanishing
-import Diaz.Mirror.rho_denominator
-import Diaz.Mirror.rho_house_le
-import Diaz.Mirror.deriv_upper
-import Diaz.Mirror.liouville_house
+module
+
+public import Mathlib
+public import Diaz.Mirror.aux_coeffs
+public import Diaz.Mirror.deriv_identity
+public import Diaz.Mirror.expSum_first_nonvanishing
+public import Diaz.Mirror.rho_denominator
+public import Diaz.Mirror.rho_house_le
+public import Diaz.Mirror.deriv_upper
+public import Diaz.Mirror.liouville_house
+
+public section
 
 namespace GelfondSchneider
 

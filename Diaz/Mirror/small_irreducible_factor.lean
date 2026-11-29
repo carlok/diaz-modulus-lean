@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/FourExp.small_irreducible_factor__5b3d2c39.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.exists_irreducible_factor_cofactor_bound
+module
+
+public import Mathlib
+public import Diaz.Mirror.exists_irreducible_factor_cofactor_bound
+
+public section
 
 namespace Diaz
 

@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.logAlg_adjoin_circle_point_hermite_lindemann_gelfond_schneider__ab327c5d.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.logAlg_adjoin_circle_point_baker_linear_forms
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.logAlg_adjoin_circle_point_baker_linear_forms
+
+public section
 
 namespace Diaz
 

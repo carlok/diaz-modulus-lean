@@ -5,12 +5,16 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.logAlg_adjoin_circle_point_trdeg_le_one_hyperbola_case__37fbad37.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.mem_logAlg_adjoin_circle_point_iff
-import Diaz.Mirror.isAlgebraic_of_hyperbola_pair_not_algebraicIndependent
-import Diaz.Mirror.logAlg_adjoin_circle_point_trdeg_le_one_logAlg_part_eq_zero
-import Diaz.HermiteLindemann
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.mem_logAlg_adjoin_circle_point_iff
+public import Diaz.Mirror.isAlgebraic_of_hyperbola_pair_not_algebraicIndependent
+public import Diaz.Mirror.logAlg_adjoin_circle_point_trdeg_le_one_logAlg_part_eq_zero
+public import Diaz.HermiteLindemann
+
+public section
 
 namespace Diaz
 

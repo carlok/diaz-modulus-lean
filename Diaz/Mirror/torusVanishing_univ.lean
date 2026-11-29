@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Multiplicity
-import Diaz.Mirror.isPrime_iInf_ker_eval_of_analytic
-import Diaz.Mirror.le_height_torusVanishing
+module
+
+public import Mathlib
+public import Diaz.Multiplicity
+public import Diaz.Mirror.isPrime_iInf_ker_eval_of_analytic
+public import Diaz.Mirror.le_height_torusVanishing
+
+@[expose] public section
 
 namespace Diaz
 

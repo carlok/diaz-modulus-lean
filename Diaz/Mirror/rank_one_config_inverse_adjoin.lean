@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.rank_one_config_inverse_adjoin__9b5eac01.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.rank_one_polynomial_matrix_factor
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.rank_one_polynomial_matrix_factor
+
+public section
 
 namespace Diaz
 

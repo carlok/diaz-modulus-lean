@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.pi_powers_not_both_mem_logAlgTilde__af7a8608.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.HermiteLindemann
-import Diaz.Mirror.diaz_2007_cor1_PQ
-import Diaz.Mirror.diaz_2007_cor2_P_consequences
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.diaz_2007_cor1_PQ
+public import Diaz.Mirror.diaz_2007_cor2_P_consequences
+
+public section
 
 namespace Diaz
 

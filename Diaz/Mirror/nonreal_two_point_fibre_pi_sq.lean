@@ -5,12 +5,16 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Diaz.nonreal_two_point_fibre_pi_sq__676710c4.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Closure
-import Diaz.Instantiation
-import Diaz.P21P
-import Diaz.Mirror.diaz_2007_cor2_P1
-import Diaz.Mirror.pi_transcendental
+module
+
+public import Mathlib
+public import Diaz.Closure
+public import Diaz.Instantiation
+public import Diaz.P21P
+public import Diaz.Mirror.diaz_2007_cor2_P1
+public import Diaz.Mirror.pi_transcendental
+
+@[expose] public section
 
 namespace Diaz
 

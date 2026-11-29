@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.four_exponentials_trdeg_one__cebab953.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.transcendence_criterion
-import Diaz.Mirror.small_polynomials_of_counterexample
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.transcendence_criterion
+public import Diaz.Mirror.small_polynomials_of_counterexample
+
+public section
 
 namespace Diaz
 

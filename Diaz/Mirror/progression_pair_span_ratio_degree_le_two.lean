@@ -8,9 +8,13 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.quadratic_over_ratio_of_mem_progression_pair_span
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.quadratic_over_ratio_of_mem_progression_pair_span
+
+@[expose] public section
 
 namespace Diaz
 

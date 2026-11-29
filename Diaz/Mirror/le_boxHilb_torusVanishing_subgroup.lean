@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Multiplicity
-import Diaz.Mirror.linearIndependent_on_subgroup
-import Diaz.Mirror.card_le_boxHilb_of_linearIndependent
+module
+
+public import Mathlib
+public import Diaz.Multiplicity
+public import Diaz.Mirror.linearIndependent_on_subgroup
+public import Diaz.Mirror.card_le_boxHilb_of_linearIndependent
+
+@[expose] public section
 
 namespace Diaz
 

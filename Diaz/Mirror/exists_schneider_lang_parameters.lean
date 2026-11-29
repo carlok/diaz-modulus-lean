@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.exists_schneider_lang_parameters__d3b38dfd.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.schneider_lang_vanishing_ineq
-import Diaz.Mirror.schneider_lang_extrapolation_ineq
+module
+
+public import Mathlib
+public import Diaz.Mirror.schneider_lang_vanishing_ineq
+public import Diaz.Mirror.schneider_lang_extrapolation_ineq
+
+public section
 
 namespace Transcendence
 

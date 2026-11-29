@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/FourExp.transcendence_criterion_continuous__41f98a19.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.height_dvd_le
-import Diaz.Mirror.small_irreducible_factor
-import Diaz.Mirror.dvd_of_small_values_at_scale
+module
+
+public import Mathlib
+public import Diaz.Mirror.height_dvd_le
+public import Diaz.Mirror.small_irreducible_factor
+public import Diaz.Mirror.dvd_of_small_values_at_scale
+
+public section
 
 namespace Diaz
 

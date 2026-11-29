@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.recip_pi_not_log_of_strong_five_exponentials__3f875d00.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.HermiteLindemann
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.HermiteLindemann
+
+@[expose] public section
 
 namespace Diaz
 

@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.exists_circle_point_transcendental_over_logAlgTilde_closure__88b9bf02.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.exists_noncandidate_transcendental_on_circle
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.exists_noncandidate_transcendental_on_circle
+
+public section
 
 namespace Diaz
 

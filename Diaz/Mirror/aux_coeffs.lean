@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/GelfondSchneider.aux_coeffs__a58d103d.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.system_entry_house_le
+module
+
+public import Mathlib
+public import Diaz.Mirror.system_entry_house_le
+
+@[expose] public section
 
 namespace GelfondSchneider
 

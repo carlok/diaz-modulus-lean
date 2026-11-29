@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.recip_pi_log_on_axis__1cc56f4b.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.recip_pi_log_rational_line
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.recip_pi_log_rational_line
+
+@[expose] public section
 
 namespace Diaz
 

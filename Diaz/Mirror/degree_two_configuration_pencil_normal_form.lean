@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.degree_two_configuration_pencil_normal_form__8865a929.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.degree_two_configuration_multiplier_complement
-import Diaz.Mirror.coprime_pencil_mobius
-import Diaz.Mirror.quadratic_complement_eigen_forms
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.degree_two_configuration_multiplier_complement
+public import Diaz.Mirror.coprime_pencil_mobius
+public import Diaz.Mirror.quadratic_complement_eigen_forms
+
+public section
 
 namespace Diaz
 

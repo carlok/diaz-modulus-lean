@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/FourExp.exists_iteratedDeriv_reduced_presentation__75924281.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.exists_iteratedDeriv_presentation
-import Diaz.Mirror.exists_modByMonic_length_le
-import Diaz.Mirror.length_mul_le
+module
+
+public import Mathlib
+public import Diaz.Mirror.exists_iteratedDeriv_presentation
+public import Diaz.Mirror.exists_modByMonic_length_le
+public import Diaz.Mirror.length_mul_le
+
+public section
 
 namespace Diaz
 

@@ -5,12 +5,16 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/FourExp.construction_core_column__7ea6e616.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.trdeg_one_presentation_column
-import Diaz.Mirror.exists_iteratedDeriv_reduced_presentation_column
-import Diaz.Mirror.auxiliary_function_alg_column
-import Diaz.Mirror.extrapolation
-import Diaz.Mirror.norm_to_polynomial_alg_column
+module
+
+public import Mathlib
+public import Diaz.Mirror.trdeg_one_presentation_column
+public import Diaz.Mirror.exists_iteratedDeriv_reduced_presentation_column
+public import Diaz.Mirror.auxiliary_function_alg_column
+public import Diaz.Mirror.extrapolation
+public import Diaz.Mirror.norm_to_polynomial_alg_column
+
+public section
 
 namespace Diaz
 

@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.laurent_real_pencil_class_space_u_multiplier_triple__aad9b506.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.laurent_real_pencil_normal_form_carries_two_by_three_configuration
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.laurent_real_pencil_normal_form_carries_two_by_three_configuration
+
+public section
 
 namespace Diaz
 

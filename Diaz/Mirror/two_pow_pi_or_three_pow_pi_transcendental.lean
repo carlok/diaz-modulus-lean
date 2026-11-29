@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.two_pow_pi_or_three_pow_pi_transcendental__ce1ba4f4.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.five_exponentials
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.five_exponentials
+
+public section
 
 namespace Diaz
 

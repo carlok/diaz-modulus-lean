@@ -5,12 +5,16 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.schneider_lang_cartesian__d5794591.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.exp_monomials_liouville_lower
-import Diaz.Mirror.exists_exp_monomials_small_on_grid
-import Diaz.Mirror.grid_schwarz_cauchy
-import Diaz.Mirror.exists_schneider_lang_parameters
-import Diaz.Mirror.exp_monomials_ne_zero
+module
+
+public import Mathlib
+public import Diaz.Mirror.exp_monomials_liouville_lower
+public import Diaz.Mirror.exists_exp_monomials_small_on_grid
+public import Diaz.Mirror.grid_schwarz_cauchy
+public import Diaz.Mirror.exists_schneider_lang_parameters
+public import Diaz.Mirror.exp_monomials_ne_zero
+
+public section
 
 namespace Transcendence
 

@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.strong_six_exponentials_unconditional__d5d6dd10.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.strong_six_exponentials
-import Diaz.Mirror.multiplicityEstimateElem
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.strong_six_exponentials
+public import Diaz.Mirror.multiplicityEstimateElem
+
+public section
 
 namespace Diaz
 

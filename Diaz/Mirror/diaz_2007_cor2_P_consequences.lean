@@ -5,13 +5,17 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.diaz_2007_cor2_P_consequences__5e07b11f.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.strong_six_exponentials_iff_quotient_form
-import Diaz.Mirror.logAlgTilde_conj_stable
-import Diaz.Mirror.quadratic_eq_zero_of_not_mem_Qbar
-import Diaz.Mirror.diaz_2007_cor1_PQ
-import Diaz.Mirror.diaz_2007_cor2_P1
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.strong_six_exponentials_iff_quotient_form
+public import Diaz.Mirror.logAlgTilde_conj_stable
+public import Diaz.Mirror.quadratic_eq_zero_of_not_mem_Qbar
+public import Diaz.Mirror.diaz_2007_cor1_PQ
+public import Diaz.Mirror.diaz_2007_cor2_P1
+
+public section
 
 namespace Diaz
 

@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.variations_cor_2_14__ac975405.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.baker_linear_forms_in_logarithms
-import Diaz.Mirror.baker_columns_qbar_independent
-import Diaz.Mirror.variations_theorem_2_11
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.baker_linear_forms_in_logarithms
+public import Diaz.Mirror.baker_columns_qbar_independent
+public import Diaz.Mirror.variations_theorem_2_11
+
+public section
 
 namespace Diaz
 

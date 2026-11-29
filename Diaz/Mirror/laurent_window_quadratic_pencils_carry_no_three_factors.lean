@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.laurent_window_quadratic_pencils_carry_no_three_factors__44d59657.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.laurent_window_factor_in_hull_plus_min_degree_line
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.laurent_window_factor_in_hull_plus_min_degree_line
+
+public section
 
 namespace Diaz
 

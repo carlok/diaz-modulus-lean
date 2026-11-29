@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.polydisc_cauchy__bba03203.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.partials_eq_iteratedFDeriv
+module
+
+public import Mathlib
+public import Diaz.Mirror.partials_eq_iteratedFDeriv
+
+@[expose] public section
 
 namespace Transcendence
 

@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.diaz_of_exp_not_real_irrational_angle_period_aligned_norm_rat_mult__f2dfa381.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.candidate_nongeneric_four_exp_barrier
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.candidate_nongeneric_four_exp_barrier
+
+public section
 
 namespace Diaz
 

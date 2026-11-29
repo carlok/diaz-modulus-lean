@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.fv_theorem_2_1_rank__f41bb988.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.fv_rank_quot_witness
-import Diaz.Mirror.fv_theorem_2_1_general
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.fv_rank_quot_witness
+public import Diaz.Mirror.fv_theorem_2_1_general
+
+public section
 
 namespace Diaz
 

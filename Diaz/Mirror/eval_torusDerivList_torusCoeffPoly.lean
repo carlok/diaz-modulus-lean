@@ -8,8 +8,12 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Multiplicity
+module
+
+public import Mathlib
+public import Diaz.Multiplicity
+
+@[expose] public section
 
 namespace Diaz
 

@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Multiplicity
-import Diaz.Mirror.eval_eq_zero_of_sum_mul_char
-import Diaz.Mirror.eval_eq_zero_on_span_of_addSubgroup
+module
+
+public import Mathlib
+public import Diaz.Multiplicity
+public import Diaz.Mirror.eval_eq_zero_of_sum_mul_char
+public import Diaz.Mirror.eval_eq_zero_on_span_of_addSubgroup
+
+@[expose] public section
 
 namespace Diaz
 

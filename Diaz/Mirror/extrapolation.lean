@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/FourExp.extrapolation__17c57c45.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.expPoly_grid_estimate
-import Diaz.Mirror.extrapolation_numbers
+module
+
+public import Mathlib
+public import Diaz.Mirror.expPoly_grid_estimate
+public import Diaz.Mirror.extrapolation_numbers
+
+public section
 
 namespace Diaz
 

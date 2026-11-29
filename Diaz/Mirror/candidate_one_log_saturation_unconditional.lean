@@ -8,12 +8,16 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Multipliers
-import Diaz.Mirror.baker_two_logs
-import Diaz.HermiteLindemann
-import Diaz.Mirror.pi_transcendental
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Multipliers
+public import Diaz.Mirror.baker_two_logs
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.pi_transcendental
+
+public section
 
 namespace Diaz
 

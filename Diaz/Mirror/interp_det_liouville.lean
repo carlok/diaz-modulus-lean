@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.op_entry_denom_house
-import Diaz.Mirror.liouville_house
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.op_entry_denom_house
+public import Diaz.Mirror.liouville_house
+
+public section
 
 namespace Diaz
 

@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Multiplicity
-import Diaz.Mirror.torusVanishing_torusZero
-import Diaz.Mirror.torusTransl_algEquiv
+module
+
+public import Mathlib
+public import Diaz.Multiplicity
+public import Diaz.Mirror.torusVanishing_torusZero
+public import Diaz.Mirror.torusTransl_algEquiv
+
+public section
 
 namespace Diaz
 

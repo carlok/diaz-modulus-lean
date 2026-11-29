@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.recip_pi_or_pi_cube__4ad3f260.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.geometric_triple_not_logs
-import Diaz.Mirror.pi_transcendental
+module
+
+public import Mathlib
+public import Diaz.Mirror.geometric_triple_not_logs
+public import Diaz.Mirror.pi_transcendental
+
+@[expose] public section
 
 namespace Diaz
 

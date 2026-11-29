@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/FourExp.auxiliary_function_alg__c7acbecd.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.aux_linear_system
-import Diaz.Mirror.siegel_aux
+module
+
+public import Mathlib
+public import Diaz.Mirror.aux_linear_system
+public import Diaz.Mirror.siegel_aux
+
+public section
 
 namespace Diaz
 

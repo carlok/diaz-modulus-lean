@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.exists_tangent_dual__f0542c27.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Multiplicity
+module
+
+public import Mathlib
+public import Diaz.Multiplicity
+
+public section
 
 namespace Diaz
 

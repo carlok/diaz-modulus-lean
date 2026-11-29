@@ -5,12 +5,16 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.candidate_div_sq_sub_not_mem_logAlgTilde__25ad55d1.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.circle_point_conjugate_pair_extension_carries_two_by_three_configuration
-import Diaz.HermiteLindemann
-import Diaz.Mirror.logAlg_conj_stable
-import Diaz.Mirror.logAlgTilde_conj_stable
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.circle_point_conjugate_pair_extension_carries_two_by_three_configuration
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.logAlg_conj_stable
+public import Diaz.Mirror.logAlgTilde_conj_stable
+
+public section
 
 namespace Diaz
 

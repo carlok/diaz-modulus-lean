@@ -5,13 +5,17 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.candidate_laurent_conj_hull_class_not_mem_logAlgTilde__d9dfad71.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.laurent_conj_hull_two_by_three_configuration_iff
-import Diaz.Mirror.laurent_conj_hull_class_finrank_eq_five
-import Diaz.HermiteLindemann
-import Diaz.Mirror.logAlg_conj_stable
-import Diaz.Mirror.logAlgTilde_conj_stable
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.laurent_conj_hull_two_by_three_configuration_iff
+public import Diaz.Mirror.laurent_conj_hull_class_finrank_eq_five
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.logAlg_conj_stable
+public import Diaz.Mirror.logAlgTilde_conj_stable
+
+public section
 
 namespace Diaz
 

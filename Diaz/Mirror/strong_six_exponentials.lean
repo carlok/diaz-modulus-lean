@@ -5,15 +5,19 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.strong_six_exponentials__c0ebddb1.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.MultiplicityEstimate
-import Diaz.Mirror.exists_sse_lifts
-import Diaz.Mirror.sse_setup
-import Diaz.Mirror.sse_tangent_count
-import Diaz.Mirror.sse_relRank_generic
-import Diaz.Mirror.sse_relRank_rational
-import Diaz.Mirror.linear_subgroup_transcendence
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.MultiplicityEstimate
+public import Diaz.Mirror.exists_sse_lifts
+public import Diaz.Mirror.sse_setup
+public import Diaz.Mirror.sse_tangent_count
+public import Diaz.Mirror.sse_relRank_generic
+public import Diaz.Mirror.sse_relRank_rational
+public import Diaz.Mirror.linear_subgroup_transcendence
+
+@[expose] public section
 
 namespace Diaz
 

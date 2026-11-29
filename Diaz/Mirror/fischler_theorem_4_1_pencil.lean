@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.fischler_theorem_4_1_pencil__18567cca.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.fischler_prop_3_1_pencil
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.fischler_prop_3_1_pencil
+
+public section
 
 namespace Diaz
 

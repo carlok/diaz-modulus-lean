@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.siegel_small_values_of_count__10ed13f8.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.thue_siegel_real
-import Diaz.Mirror.taylor_tail_le
-import Diaz.Mirror.taylor_coeff_forms
+module
+
+public import Mathlib
+public import Diaz.Mirror.thue_siegel_real
+public import Diaz.Mirror.taylor_tail_le
+public import Diaz.Mirror.taylor_coeff_forms
+
+public section
 
 namespace Transcendence
 

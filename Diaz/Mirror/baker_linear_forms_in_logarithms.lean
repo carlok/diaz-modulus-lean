@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Schanuel.baker_linear_forms_in_logarithms__1d2c47ee.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Quantisation
-import Diaz.Mirror.baker_number_field_basis
+module
+
+public import Mathlib
+public import Diaz.Quantisation
+public import Diaz.Mirror.baker_number_field_basis
+
+public section
 
 namespace Transcendence
 

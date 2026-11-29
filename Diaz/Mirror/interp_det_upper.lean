@@ -5,12 +5,16 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.interp_det_upper__a9c30e45.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.interpolation_det_order
-import Diaz.Mirror.schwarz_order_at_zero
-import Diaz.Mirror.iteratedFDeriv_expMono_eq_op
-import Diaz.Mirror.op_monomial_eval_norm_le
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.interpolation_det_order
+public import Diaz.Mirror.schwarz_order_at_zero
+public import Diaz.Mirror.iteratedFDeriv_expMono_eq_op
+public import Diaz.Mirror.op_monomial_eval_norm_le
+
+@[expose] public section
 
 namespace Diaz
 

@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.candidate_power_pair_not_both_mem_logAlgTilde__68aa6365.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.logAlgTilde_conj_stable
-import Diaz.HermiteLindemann
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.logAlgTilde_conj_stable
+public import Diaz.HermiteLindemann
+
+public section
 
 namespace Diaz
 

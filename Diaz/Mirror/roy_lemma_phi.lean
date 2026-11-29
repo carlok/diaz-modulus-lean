@@ -8,9 +8,13 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.roy_phi_closed_form_superadd
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.roy_phi_closed_form_superadd
+
+@[expose] public section
 
 namespace Diaz
 

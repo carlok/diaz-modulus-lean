@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.degree_one_multiplier_space_visible_or_degree_one_space
-import Diaz.Mirror.conj_equivariant_degree_one_space_eq_real_pencil_space
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.degree_one_multiplier_space_visible_or_degree_one_space
+public import Diaz.Mirror.conj_equivariant_degree_one_space_eq_real_pencil_space
+
+public section
 
 namespace Diaz
 

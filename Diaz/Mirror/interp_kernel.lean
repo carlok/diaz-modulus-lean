@@ -5,12 +5,16 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.interp_kernel__f78b5097.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.thetaN_ge_mul_sub
-import Diaz.Mirror.interp_det_upper
-import Diaz.Mirror.interp_det_liouville
-import Diaz.Mirror.exists_ne_zero_mulVec_eq_zero_of_minors
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.thetaN_ge_mul_sub
+public import Diaz.Mirror.interp_det_upper
+public import Diaz.Mirror.interp_det_liouville
+public import Diaz.Mirror.exists_ne_zero_mulVec_eq_zero_of_minors
+
+@[expose] public section
 
 namespace Diaz
 

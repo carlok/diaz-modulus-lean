@@ -8,12 +8,16 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Mirror.exists_iteratedDeriv_reduced_presentation
-import Diaz.Mirror.exists_int_norm
-import Diaz.Mirror.exists_pow_mul_pow_le_exp_sq_mul_sqrt_log
-import Diaz.Mirror.length_sum_le
-import Diaz.Mirror.length_mul_le
+module
+
+public import Mathlib
+public import Diaz.Mirror.exists_iteratedDeriv_reduced_presentation
+public import Diaz.Mirror.exists_int_norm
+public import Diaz.Mirror.exists_pow_mul_pow_le_exp_sq_mul_sqrt_log
+public import Diaz.Mirror.length_sum_le
+public import Diaz.Mirror.length_mul_le
+
+public section
 
 namespace Diaz
 

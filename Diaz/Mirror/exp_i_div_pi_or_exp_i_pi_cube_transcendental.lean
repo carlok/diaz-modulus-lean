@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.exp_i_div_pi_or_exp_i_pi_cube_transcendental__a9337528.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.recip_pi_or_pi_cube
+module
+
+public import Mathlib
+public import Diaz.Mirror.recip_pi_or_pi_cube
+
+public section
 
 namespace Diaz
 

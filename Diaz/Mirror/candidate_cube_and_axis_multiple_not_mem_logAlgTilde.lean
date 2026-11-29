@@ -5,12 +5,16 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.candidate_cube_and_axis_multiple_not_mem_logAlgTilde__ca1cc4c1.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.HermiteLindemann
-import Diaz.Mirror.candidate_one_self_conj_linearIndependent
-import Diaz.Mirror.diaz_2007_cor2_P_consequences
-import Diaz.Mirror.diaz_2007_cor5
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.candidate_one_self_conj_linearIndependent
+public import Diaz.Mirror.diaz_2007_cor2_P_consequences
+public import Diaz.Mirror.diaz_2007_cor5
+
+public section
 
 namespace Diaz
 

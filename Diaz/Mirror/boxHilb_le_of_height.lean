@@ -5,12 +5,16 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.boxHilb_le_of_height__c4127662.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.HilbertBox
-import Diaz.Mirror.isSMulRegular_quotient_of_isWeaklyRegular_append
-import Diaz.Mirror.exists_isWeaklyRegular_append_of_height
-import Diaz.Mirror.boxHilb_chain_bound
-import Diaz.Mirror.boxHilb_anti
+module
+
+public import Mathlib
+public import Diaz.HilbertBox
+public import Diaz.Mirror.isSMulRegular_quotient_of_isWeaklyRegular_append
+public import Diaz.Mirror.exists_isWeaklyRegular_append_of_height
+public import Diaz.Mirror.boxHilb_chain_bound
+public import Diaz.Mirror.boxHilb_anti
+
+public section
 
 namespace Diaz
 

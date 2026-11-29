@@ -8,13 +8,17 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Multiplicity
-import Diaz.Mirror.derivation_pow_mul_mem
-import Diaz.Mirror.card_multiIndex
-import Diaz.Mirror.card_le_boxHilb_of_linearIndependent
-import Diaz.Mirror.exists_boxHilb_family
-import Diaz.Mirror.restrictSupport_block_filtration
+module
+
+public import Mathlib
+public import Diaz.Multiplicity
+public import Diaz.Mirror.derivation_pow_mul_mem
+public import Diaz.Mirror.card_multiIndex
+public import Diaz.Mirror.card_le_boxHilb_of_linearIndependent
+public import Diaz.Mirror.exists_boxHilb_family
+public import Diaz.Mirror.restrictSupport_block_filtration
+
+public section
 
 namespace Diaz
 

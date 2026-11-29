@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.exists_exp_monomials_small_on_grid__87d34c0b.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.siegel_small_values
-import Diaz.Mirror.polydisc_cauchy
+module
+
+public import Mathlib
+public import Diaz.Mirror.siegel_small_values
+public import Diaz.Mirror.polydisc_cauchy
+
+public section
 
 namespace Transcendence
 

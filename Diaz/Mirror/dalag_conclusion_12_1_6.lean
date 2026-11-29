@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.dalag_conclusion_12_1_6__706fb425.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.dalag_prop_12_2_ii
-import Diaz.Mirror.dalag_prop_12_13_iii_ii
-import Diaz.Mirror.dalag_prop_12_13_iv_iii
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.dalag_prop_12_2_ii
+public import Diaz.Mirror.dalag_prop_12_13_iii_ii
+public import Diaz.Mirror.dalag_prop_12_13_iv_iii
+
+public section
 
 namespace Diaz
 

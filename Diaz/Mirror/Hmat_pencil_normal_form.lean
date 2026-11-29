@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Diaz.Hmat_pencil_normal_form__a04400b4.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Rigidity
+module
+
+public import Mathlib
+public import Diaz.Rigidity
+
+public section
 
 namespace Diaz
 

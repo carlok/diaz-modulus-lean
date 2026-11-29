@@ -5,13 +5,17 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.torus_hilbert_side__6a699ab4.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.HilbertBox
-import Diaz.Mirror.boxHilb_hilbert_side
-import Diaz.Mirror.restrictSupport_block_filtration
-import Diaz.Mirror.boxHilb_torusIdeal
-import Diaz.Mirror.isWeaklyRegular_torusList
-import Diaz.Mirror.box_ray_upper_bound
+module
+
+public import Mathlib
+public import Diaz.HilbertBox
+public import Diaz.Mirror.boxHilb_hilbert_side
+public import Diaz.Mirror.restrictSupport_block_filtration
+public import Diaz.Mirror.boxHilb_torusIdeal
+public import Diaz.Mirror.isWeaklyRegular_torusList
+public import Diaz.Mirror.box_ray_upper_bound
+
+public section
 
 namespace Diaz
 

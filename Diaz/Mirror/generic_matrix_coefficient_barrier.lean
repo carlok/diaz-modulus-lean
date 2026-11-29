@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.generic_matrix_coefficient_barrier__5f184277.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.generic_no_homogeneous_relation
-import Diaz.Mirror.singular_matrix_subspace_annihilating_pair
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.generic_no_homogeneous_relation
+public import Diaz.Mirror.singular_matrix_subspace_annihilating_pair
+
+public section
 
 namespace Diaz
 

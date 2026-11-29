@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.boxHilb_chain_bound__1e7cea53.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.HilbertBox
-import Diaz.Mirror.boxHilb_mono
-import Diaz.Mirror.boxHilb_sup_span_add_le
-import Diaz.Mirror.nat_telescope_iter
+module
+
+public import Mathlib
+public import Diaz.HilbertBox
+public import Diaz.Mirror.boxHilb_mono
+public import Diaz.Mirror.boxHilb_sup_span_add_le
+public import Diaz.Mirror.nat_telescope_iter
+
+@[expose] public section
 
 namespace Diaz
 

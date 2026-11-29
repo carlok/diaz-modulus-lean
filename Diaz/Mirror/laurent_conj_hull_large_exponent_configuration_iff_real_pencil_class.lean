@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.laurent_conj_hull_two_by_three_configuration_iff
-import Diaz.Mirror.laurent_conj_hull_class_finrank_eq_five
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.laurent_conj_hull_two_by_three_configuration_iff
+public import Diaz.Mirror.laurent_conj_hull_class_finrank_eq_five
+
+@[expose] public section
 
 namespace Diaz
 

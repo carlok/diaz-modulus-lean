@@ -5,12 +5,16 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.candidate_log_mul_real_iff_rat_conj__4ede0a1c.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.HermiteLindemann
-import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
-import Diaz.Mirror.log_mul_real_trichotomy_of_trdeg_one
-import Diaz.Mirror.log_mul_imaginary_mixed_of_trdeg_one
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
+public import Diaz.Mirror.log_mul_real_trichotomy_of_trdeg_one
+public import Diaz.Mirror.log_mul_imaginary_mixed_of_trdeg_one
+
+@[expose] public section
 
 namespace Diaz
 

@@ -8,18 +8,22 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Multiplicity
-import Diaz.Mirror.exists_chain_prime
-import Diaz.Mirror.obstructionSpan_vanishOrd
-import Diaz.Mirror.le_height_obstruction
-import Diaz.Mirror.torusStab_subgroup
-import Diaz.Mirror.exists_coordinate_section_add
-import Diaz.Mirror.exists_coordinate_section_mul
-import Diaz.Mirror.linearIndependent_on_subgroup
-import Diaz.Mirror.torus_reduce_mem_restrictSupport
-import Diaz.Mirror.torusVanishing_torusZero
-import Diaz.Mirror.torusTransl_algEquiv
+module
+
+public import Mathlib
+public import Diaz.Multiplicity
+public import Diaz.Mirror.exists_chain_prime
+public import Diaz.Mirror.obstructionSpan_vanishOrd
+public import Diaz.Mirror.le_height_obstruction
+public import Diaz.Mirror.torusStab_subgroup
+public import Diaz.Mirror.exists_coordinate_section_add
+public import Diaz.Mirror.exists_coordinate_section_mul
+public import Diaz.Mirror.linearIndependent_on_subgroup
+public import Diaz.Mirror.torus_reduce_mem_restrictSupport
+public import Diaz.Mirror.torusVanishing_torusZero
+public import Diaz.Mirror.torusTransl_algEquiv
+
+public section
 
 namespace Diaz
 

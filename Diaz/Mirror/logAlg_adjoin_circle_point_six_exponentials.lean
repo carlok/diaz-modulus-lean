@@ -5,13 +5,17 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.logAlg_adjoin_circle_point_six_exponentials__e7e6328e.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.mem_logAlg_adjoin_circle_point_iff
-import Diaz.Mirror.transcendental_add_mul_add_mul_conj
-import Diaz.Mirror.logAlg_adjoin_circle_point_baker_linear_forms
-import Diaz.Mirror.rank_one_config_inverse_adjoin
-import Diaz.Mirror.six_exponentials
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.mem_logAlg_adjoin_circle_point_iff
+public import Diaz.Mirror.transcendental_add_mul_add_mul_conj
+public import Diaz.Mirror.logAlg_adjoin_circle_point_baker_linear_forms
+public import Diaz.Mirror.rank_one_config_inverse_adjoin
+public import Diaz.Mirror.six_exponentials
+
+public section
 
 namespace Diaz
 

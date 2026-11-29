@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.circle_point_config_constant_matrix_det_ne_zero__34ba373f.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.generic_circle_point_config_is_two_by_two
-import Diaz.Mirror.circle_point_two_by_two_normal_form
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.generic_circle_point_config_is_two_by_two
+public import Diaz.Mirror.circle_point_two_by_two_normal_form
+
+public section
 
 namespace Diaz
 

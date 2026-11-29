@@ -5,14 +5,18 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.conj_stable_invisible_quadratic_space_conj_ratio_mobius__0154ea56.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.invisible_two_orbit_space_u_multiplier_space_eq
-import Diaz.Mirror.invisible_cyclic_space_u_multiplier_space_eq
-import Diaz.Mirror.quadratic_two_orbit_space_carries_two_by_three_configuration
-import Diaz.Mirror.quadratic_cyclic_space_carries_two_by_three_configuration
-import Diaz.Mirror.invisible_two_orbit_space_configuration_ratio_mobius
-import Diaz.Mirror.invisible_cyclic_space_configuration_ratio_mobius
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.invisible_two_orbit_space_u_multiplier_space_eq
+public import Diaz.Mirror.invisible_cyclic_space_u_multiplier_space_eq
+public import Diaz.Mirror.quadratic_two_orbit_space_carries_two_by_three_configuration
+public import Diaz.Mirror.quadratic_cyclic_space_carries_two_by_three_configuration
+public import Diaz.Mirror.invisible_two_orbit_space_configuration_ratio_mobius
+public import Diaz.Mirror.invisible_cyclic_space_configuration_ratio_mobius
+
+@[expose] public section
 
 namespace Diaz
 

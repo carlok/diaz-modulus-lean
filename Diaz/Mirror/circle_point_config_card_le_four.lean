@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.circle_point_config_card_le_four__6ea62572.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.rank_one_config_card_le_finrank_add_one
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.rank_one_config_card_le_finrank_add_one
+
+public section
 
 namespace Diaz
 

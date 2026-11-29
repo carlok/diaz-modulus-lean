@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Diaz.conj_planes_mul__0f1df5c2.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Closure
-import Diaz.Instantiation
+module
+
+public import Mathlib
+public import Diaz.Closure
+public import Diaz.Instantiation
+
+public section
 
 namespace Diaz
 

@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.dalag_prop_12_13_ii_iv__36c3638a.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.dalag_lemma_12_9
-import Diaz.Mirror.matrix_rank_map_field
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.dalag_lemma_12_9
+public import Diaz.Mirror.matrix_rank_map_field
+
+public section
 
 namespace Diaz
 

@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.nat_telescope_iter__31ec5a1a.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.nat_telescope_step
+module
+
+public import Mathlib
+public import Diaz.Mirror.nat_telescope_step
+
+public section
 
 namespace Diaz
 

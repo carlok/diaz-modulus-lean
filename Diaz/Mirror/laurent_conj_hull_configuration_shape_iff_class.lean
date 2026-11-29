@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.laurent_conj_hull_configuration_shape_iff_class__8469b233.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.laurent_conj_hull_two_by_three_configuration_iff
-import Diaz.Mirror.rational_conj_hull_two_by_three_configuration_iff
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.laurent_conj_hull_two_by_three_configuration_iff
+public import Diaz.Mirror.rational_conj_hull_two_by_three_configuration_iff
+
+public section
 
 namespace Diaz
 

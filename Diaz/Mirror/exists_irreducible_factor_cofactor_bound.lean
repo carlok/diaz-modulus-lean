@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.exists_irreducible_factor_cofactor_bound__dad2ad0a.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.norm_resultant_le_max_norm_eval
+module
+
+public import Mathlib
+public import Diaz.Mirror.norm_resultant_le_max_norm_eval
+
+@[expose] public section
 
 namespace Transcendence
 

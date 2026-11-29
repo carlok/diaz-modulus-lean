@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.log_mul_imaginary_mixed_of_trdeg_one__15815e87.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.four_exponentials_trdeg_one
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.four_exponentials_trdeg_one
+
+@[expose] public section
 
 namespace Diaz
 

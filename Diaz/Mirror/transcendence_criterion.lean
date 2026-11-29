@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/FourExp.transcendence_criterion__194bf0ce.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.transcendence_criterion_continuous
+module
+
+public import Mathlib
+public import Diaz.Mirror.transcendence_criterion_continuous
+
+@[expose] public section
 
 namespace Diaz
 

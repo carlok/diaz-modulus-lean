@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.aligned_norm_free_no_quadratic_relation__6aa4f67f.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.quadratic_coeffs_eq_zero_of_transcendental
-import Diaz.Mirror.pi_transcendental
+module
+
+public import Mathlib
+public import Diaz.Mirror.quadratic_coeffs_eq_zero_of_transcendental
+public import Diaz.Mirror.pi_transcendental
+
+public section
 
 namespace Diaz
 

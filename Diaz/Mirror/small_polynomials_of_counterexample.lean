@@ -8,9 +8,13 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Mirror.auxiliary_construction
-import Diaz.Mirror.nonvanishing_derivative
+module
+
+public import Mathlib
+public import Diaz.Mirror.auxiliary_construction
+public import Diaz.Mirror.nonvanishing_derivative
+
+public section
 
 namespace Diaz
 

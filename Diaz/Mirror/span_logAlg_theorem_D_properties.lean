@@ -5,15 +5,19 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.span_logAlg_theorem_D_properties__787e90cf.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.mem_logAlg_adjoin_circle_point_iff
-import Diaz.Mirror.baker_linear_forms_in_logarithms
-import Diaz.HermiteLindemann
-import Diaz.Mirror.gelfond_schneider
-import Diaz.Mirror.six_exponentials
-import Diaz.Mirror.four_exponentials_trdeg_one
-import Diaz.Mirror.logAlg_conj_stable
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.mem_logAlg_adjoin_circle_point_iff
+public import Diaz.Mirror.baker_linear_forms_in_logarithms
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.gelfond_schneider
+public import Diaz.Mirror.six_exponentials
+public import Diaz.Mirror.four_exponentials_trdeg_one
+public import Diaz.Mirror.logAlg_conj_stable
+
+public section
 
 namespace Diaz
 

@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.dalag_prop_12_2_ii__869c5345.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.dalag_prop_12_2_split
-import Diaz.Mirror.dalag_prop_12_2_step
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.dalag_prop_12_2_split
+public import Diaz.Mirror.dalag_prop_12_2_step
+
+public section
 
 namespace Diaz
 

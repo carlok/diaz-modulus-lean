@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.sum_boxHilb_le_boxHilb_iInf__14b554e8.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.HilbertBox
-import Diaz.Mirror.card_le_boxHilb_of_linearIndependent
+module
+
+public import Mathlib
+public import Diaz.HilbertBox
+public import Diaz.Mirror.card_le_boxHilb_of_linearIndependent
+
+public section
 
 namespace Diaz
 

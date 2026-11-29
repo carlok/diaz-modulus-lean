@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.exists_isWeaklyRegular_append_of_height__afc2312a.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.HilbertBox
-import Diaz.Mirror.exists_mem_isSMulRegular_of_associatedPrimes
+module
+
+public import Mathlib
+public import Diaz.HilbertBox
+public import Diaz.Mirror.exists_mem_isSMulRegular_of_associatedPrimes
+
+public section
 
 namespace Diaz
 

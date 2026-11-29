@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.diaz_2007_qr2_of_trdeg_one__ac57f45c.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.log_mul_real_trichotomy_of_trdeg_one
-import Diaz.Mirror.log_mul_imaginary_mixed_of_trdeg_one
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.log_mul_real_trichotomy_of_trdeg_one
+public import Diaz.Mirror.log_mul_imaginary_mixed_of_trdeg_one
+
+@[expose] public section
 
 namespace Diaz
 

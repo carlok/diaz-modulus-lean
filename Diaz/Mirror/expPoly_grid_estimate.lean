@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.expPoly_grid_estimate__a1309f19.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.cauchy_estimate_with_zeros
+module
+
+public import Mathlib
+public import Diaz.Mirror.cauchy_estimate_with_zeros
+
+public section
 
 namespace Transcendence
 

@@ -5,12 +5,16 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.cubic_window_conj_hull_two_by_three_configuration_iff_criterion__420a03f2.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.laurent_conj_hull_two_by_three_configuration_iff
-import Diaz.Mirror.cubic_window_hull_polynomial_class_iff
-import Diaz.Mirror.cubic_window_hull_involution_class_iff
-import Diaz.Mirror.cubic_window_hull_real_pencil_class_iff
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.laurent_conj_hull_two_by_three_configuration_iff
+public import Diaz.Mirror.cubic_window_hull_polynomial_class_iff
+public import Diaz.Mirror.cubic_window_hull_involution_class_iff
+public import Diaz.Mirror.cubic_window_hull_real_pencil_class_iff
+
+public section
 
 namespace Diaz
 

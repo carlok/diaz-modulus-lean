@@ -5,12 +5,16 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.two_orbit_space_visible_to_four_dimensional_extensions_iff_common_zero__59aa2aba.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.visible_to_four_dimensional_extensions_iff_visible_element_mem
-import Diaz.Mirror.quadratic_fraction_extension_visible_element_mem_of_common_zero
-import Diaz.Mirror.invisible_two_orbit_space_u_multiplier_space_eq
-import Diaz.Mirror.u_multiplier_space_le_span_no_degree_one_no_visible_element
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.visible_to_four_dimensional_extensions_iff_visible_element_mem
+public import Diaz.Mirror.quadratic_fraction_extension_visible_element_mem_of_common_zero
+public import Diaz.Mirror.invisible_two_orbit_space_u_multiplier_space_eq
+public import Diaz.Mirror.u_multiplier_space_le_span_no_degree_one_no_visible_element
+
+public section
 
 namespace Diaz
 

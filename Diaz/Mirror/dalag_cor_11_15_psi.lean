@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.dalag_cor_11_15_psi__40e890b7.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.roy_theorem_five_dmin
-import Diaz.Mirror.dalag_psi_floor_roy_phi
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.roy_theorem_five_dmin
+public import Diaz.Mirror.dalag_psi_floor_roy_phi
+
+public section
 
 namespace Diaz
 

@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.le_height_torusVanishing__526902a8.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.HilbertBox
-import Diaz.Mirror.isPrime_iInf_ker_eval_of_analytic
+module
+
+public import Mathlib
+public import Diaz.HilbertBox
+public import Diaz.Mirror.isPrime_iInf_ker_eval_of_analytic
+
+@[expose] public section
 
 namespace Diaz
 

@@ -8,13 +8,17 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.config_shifted_polynomial_spans
-import Diaz.Mirror.polynomial_submodule_trailing_degrees_card
-import Diaz.Mirror.polynomial_submodule_degrees_card
-import Diaz.Mirror.shifted_polynomial_hull_orders
-import Diaz.Mirror.five_point_sumset_rigid
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.config_shifted_polynomial_spans
+public import Diaz.Mirror.polynomial_submodule_trailing_degrees_card
+public import Diaz.Mirror.polynomial_submodule_degrees_card
+public import Diaz.Mirror.shifted_polynomial_hull_orders
+public import Diaz.Mirror.five_point_sumset_rigid
+
+public section
 
 namespace Diaz
 

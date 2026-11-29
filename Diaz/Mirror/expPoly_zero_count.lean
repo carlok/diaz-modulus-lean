@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/FourExp.expPoly_zero_count__236257b1.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.expPoly_zero_count_scaled
-import Diaz.Mirror.zero_count_degenerate
-import Diaz.Mirror.zero_count_arith
-import Diaz.Mirror.zero_count_arith_poly
+module
+
+public import Mathlib
+public import Diaz.Mirror.expPoly_zero_count_scaled
+public import Diaz.Mirror.zero_count_degenerate
+public import Diaz.Mirror.zero_count_arith
+public import Diaz.Mirror.zero_count_arith_poly
+
+public section
 
 namespace Diaz
 

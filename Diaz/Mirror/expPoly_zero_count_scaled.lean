@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Mirror.cauchy_estimate_with_zeros
-import Diaz.Mirror.expPoly_value_le_derivs
-import Diaz.Mirror.expPoly_ne_zero
+module
+
+public import Mathlib
+public import Diaz.Mirror.cauchy_estimate_with_zeros
+public import Diaz.Mirror.expPoly_value_le_derivs
+public import Diaz.Mirror.expPoly_ne_zero
+
+public section
 
 namespace Diaz
 

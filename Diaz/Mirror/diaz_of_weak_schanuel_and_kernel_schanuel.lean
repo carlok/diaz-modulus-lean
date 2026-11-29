@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.diaz_of_weak_schanuel_and_kernel_schanuel__7741f239.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.diaz_iff_single_relation_of_weak_schanuel
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.diaz_iff_single_relation_of_weak_schanuel
+
+public section
 
 namespace Diaz
 

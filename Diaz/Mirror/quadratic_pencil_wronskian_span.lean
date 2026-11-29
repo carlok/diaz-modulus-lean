@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.quadratic_pencil_wronskian_span__c10bbb36.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.quadratic_pencil_wronskian_identities
-import Diaz.Mirror.quadratic_pencil_resultant_ne_zero
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.quadratic_pencil_wronskian_identities
+public import Diaz.Mirror.quadratic_pencil_resultant_ne_zero
+
+public section
 
 namespace Diaz
 

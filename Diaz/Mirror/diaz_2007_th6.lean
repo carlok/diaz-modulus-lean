@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.diaz_2007_th6__783cf97a.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.logAlgTilde_conj_stable
-import Diaz.Mirror.quadratic_eq_zero_of_not_mem_Qbar
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.logAlgTilde_conj_stable
+public import Diaz.Mirror.quadratic_eq_zero_of_not_mem_Qbar
+
+public section
 
 namespace Diaz
 

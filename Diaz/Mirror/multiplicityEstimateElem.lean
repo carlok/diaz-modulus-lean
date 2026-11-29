@@ -5,15 +5,19 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.multiplicityEstimateElem__88be809d.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.MultiplicityEstimate
-import Diaz.Mirror.eval_torusDerivList_eq_zero
-import Diaz.Mirror.torus_coeff_poly
-import Diaz.Mirror.hlow_le_boxHilb
-import Diaz.Mirror.exists_obstruction
-import Diaz.Mirror.torus_hilbert_side
-import Diaz.Mirror.le_hME_constant
-import Diaz.Mirror.unmixedHeight_mvPolynomial
+module
+
+public import Mathlib
+public import Diaz.MultiplicityEstimate
+public import Diaz.Mirror.eval_torusDerivList_eq_zero
+public import Diaz.Mirror.torus_coeff_poly
+public import Diaz.Mirror.hlow_le_boxHilb
+public import Diaz.Mirror.exists_obstruction
+public import Diaz.Mirror.torus_hilbert_side
+public import Diaz.Mirror.le_hME_constant
+public import Diaz.Mirror.unmixedHeight_mvPolynomial
+
+public section
 
 namespace Diaz
 

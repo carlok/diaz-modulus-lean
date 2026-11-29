@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.exp_monomials_liouville_lower__118e18a5.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.exp_monomials_deriv_lattice
-import Diaz.Mirror.liouville_house
+module
+
+public import Mathlib
+public import Diaz.Mirror.exp_monomials_deriv_lattice
+public import Diaz.Mirror.liouville_house
+
+public section
 
 namespace Transcendence
 

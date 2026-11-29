@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.progression_space_contains_square_or_reciprocal_or_eq_involution_pencil_space__d5639c59.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.progression_space_ratio_degree_le_two
-import Diaz.Mirror.quadratic_ratio_progression_space_eq_involution_pencil_space
-import Diaz.Mirror.mobius_progression_space_contains_square_or_reciprocal
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.progression_space_ratio_degree_le_two
+public import Diaz.Mirror.quadratic_ratio_progression_space_eq_involution_pencil_space
+public import Diaz.Mirror.mobius_progression_space_contains_square_or_reciprocal
+
+public section
 
 namespace Diaz
 

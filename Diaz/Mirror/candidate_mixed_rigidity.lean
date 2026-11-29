@@ -5,12 +5,16 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.candidate_mixed_rigidity__533b1018.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.two_algebraically_independent_of_exp_column
-import Diaz.HermiteLindemann
-import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
-import Diaz.Mirror.isAlgebraic_adjoin_of_not_algebraicIndependent_pair
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.two_algebraically_independent_of_exp_column
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
+public import Diaz.Mirror.isAlgebraic_adjoin_of_not_algebraicIndependent_pair
+
+public section
 
 namespace Diaz
 

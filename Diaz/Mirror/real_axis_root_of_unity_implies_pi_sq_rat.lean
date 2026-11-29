@@ -7,7 +7,11 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.real_axis_root_of_unity_implies_pi_sq_rat__9ffb6c19.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+public section
 
 namespace Diaz
 

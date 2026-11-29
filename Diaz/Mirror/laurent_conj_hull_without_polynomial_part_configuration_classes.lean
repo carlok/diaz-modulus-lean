@@ -5,17 +5,21 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.laurent_conj_hull_without_polynomial_part_configuration_classes__00b573e5.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.laurent_conj_hull_shifted_polynomial_model
-import Diaz.Mirror.config_shifted_coprime_polynomial_factors
-import Diaz.Mirror.two_by_three_configuration_ratio_degree_le_two
-import Diaz.Mirror.coprime_pencil_of_degree_le_two_normal_form
-import Diaz.Mirror.laurent_window_quadratic_pencils_carry_no_three_factors
-import Diaz.Mirror.laurent_window_degree_one_pencil_factor_space
-import Diaz.Mirror.laurent_window_involution_pencil_normal_form
-import Diaz.Mirror.laurent_degree_one_conj_stable_space_real_pencil_normal_form
-import Diaz.Mirror.laurent_involution_space_conj_stable_constraints
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.laurent_conj_hull_shifted_polynomial_model
+public import Diaz.Mirror.config_shifted_coprime_polynomial_factors
+public import Diaz.Mirror.two_by_three_configuration_ratio_degree_le_two
+public import Diaz.Mirror.coprime_pencil_of_degree_le_two_normal_form
+public import Diaz.Mirror.laurent_window_quadratic_pencils_carry_no_three_factors
+public import Diaz.Mirror.laurent_window_degree_one_pencil_factor_space
+public import Diaz.Mirror.laurent_window_involution_pencil_normal_form
+public import Diaz.Mirror.laurent_degree_one_conj_stable_space_real_pencil_normal_form
+public import Diaz.Mirror.laurent_involution_space_conj_stable_constraints
+
+@[expose] public section
 
 namespace Diaz
 

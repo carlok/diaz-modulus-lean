@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.four_exp_barrier_of_no_quadratic_relation__32650aad.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.det_zero_linear_forms_rank_one
+module
+
+public import Mathlib
+public import Diaz.Mirror.det_zero_linear_forms_rank_one
+
+public section
 
 namespace Diaz
 

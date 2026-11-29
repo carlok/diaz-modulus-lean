@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.log_two_diaz_or_transcendental__f478cd60.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.diaz_number_forces_transcendence
+module
+
+public import Mathlib
+public import Diaz.Mirror.diaz_number_forces_transcendence
+
+public section
 
 namespace Diaz
 

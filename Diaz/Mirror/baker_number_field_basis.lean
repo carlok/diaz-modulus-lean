@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.baker_number_field_basis__500a0288.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Quantisation
-import Diaz.Mirror.schneider_lang_cartesian
+module
+
+public import Mathlib
+public import Diaz.Quantisation
+public import Diaz.Mirror.schneider_lang_cartesian
+
+public section
 
 namespace Transcendence
 

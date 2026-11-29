@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.algebraic_modulus_log_multiplier_rational_of_sfe__149affac.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.gelfond_schneider
-import Diaz.Mirror.logAlg_conj_stable
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.gelfond_schneider
+public import Diaz.Mirror.logAlg_conj_stable
+
+public section
 
 namespace Diaz
 

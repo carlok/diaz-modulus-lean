@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.logAlg_adjoin_circle_point_trdeg_le_one_logAlg_part_eq_zero__4113785c.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.transcendental_add_mul_add_mul_conj
-import Diaz.Mirror.isAlgebraic_of_mem_of_isAlgebraic_adjoin_transcendental
-import Diaz.HermiteLindemann
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.transcendental_add_mul_add_mul_conj
+public import Diaz.Mirror.isAlgebraic_of_mem_of_isAlgebraic_adjoin_transcendental
+public import Diaz.HermiteLindemann
+
+public section
 
 namespace Diaz
 

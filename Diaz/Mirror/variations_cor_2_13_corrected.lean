@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.variations_cor_2_13_corrected__1fc174fd.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.role_cor_6_3
-import Diaz.Mirror.logAlgTilde_conj_stable
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.role_cor_6_3
+public import Diaz.Mirror.logAlgTilde_conj_stable
+
+public section
 
 namespace Diaz
 

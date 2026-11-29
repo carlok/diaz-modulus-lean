@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.fischler_cor_6_5__27d1afc6.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.fischler_theorem_6_4_one
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.fischler_theorem_6_4_one
+
+public section
 
 namespace Diaz
 

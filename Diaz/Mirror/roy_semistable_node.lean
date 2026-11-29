@@ -8,16 +8,20 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.MultiplicityEstimate
-import Diaz.Mirror.linear_subgroup_transcendence
-import Diaz.Mirror.roy_field_lifts
-import Diaz.Mirror.roy_upsilon_dims
-import Diaz.Mirror.roy_intKer_image
-import Diaz.Mirror.roy_relation_rank_le
-import Diaz.Mirror.roy_period_space
-import Diaz.Mirror.roy_rational_adapted_basis
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.MultiplicityEstimate
+public import Diaz.Mirror.linear_subgroup_transcendence
+public import Diaz.Mirror.roy_field_lifts
+public import Diaz.Mirror.roy_upsilon_dims
+public import Diaz.Mirror.roy_intKer_image
+public import Diaz.Mirror.roy_relation_rank_le
+public import Diaz.Mirror.roy_period_space
+public import Diaz.Mirror.roy_rational_adapted_basis
+
+@[expose] public section
 
 namespace Diaz
 

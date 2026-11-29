@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.variations_theorem_2_11__2eefc8e8.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.variations_hyperplane_bound
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.variations_hyperplane_bound
+
+@[expose] public section
 
 namespace Diaz
 

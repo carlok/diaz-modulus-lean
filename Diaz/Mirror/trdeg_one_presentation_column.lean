@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/FourExp.trdeg_one_presentation_column__a34676a8.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.HermiteLindemann
-import Diaz.Mirror.exists_monic_integral_model_presentation
+module
+
+public import Mathlib
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.exists_monic_integral_model_presentation
+
+public section
 
 namespace Diaz
 

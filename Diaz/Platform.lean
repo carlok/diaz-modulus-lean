@@ -6,10 +6,14 @@ to, the library. Mirrored proofs are stated in the platform's names, so they are
 supplied here. `HermiteLindemann` is definitionally the library's
 `HermiteLindemannProp`, so the two are interchangeable.
 -/
-import Mathlib
-import Diaz.Multipliers
-import Diaz.SFE
-import Diaz.HermiteLindemann
+module
+
+public import Mathlib
+public import Diaz.Multipliers
+public import Diaz.SFE
+public import Diaz.HermiteLindemann
+
+@[expose] public section
 
 open scoped Cardinal
 

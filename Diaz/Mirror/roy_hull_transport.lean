@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.roy_hull_transport__ff9012fd.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.roy_rational_adapted_basis
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.roy_rational_adapted_basis
+
+public section
 
 namespace Diaz
 

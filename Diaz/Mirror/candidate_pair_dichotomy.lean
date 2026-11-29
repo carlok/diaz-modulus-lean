@@ -5,13 +5,17 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.candidate_pair_dichotomy__0b39dd48.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.pair_dichotomy_exclusive
-import Diaz.Mirror.log_pair_rigid_of_trdeg_one
-import Diaz.HermiteLindemann
-import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
-import Diaz.Mirror.isAlgebraic_adjoin_of_not_algebraicIndependent_pair
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.pair_dichotomy_exclusive
+public import Diaz.Mirror.log_pair_rigid_of_trdeg_one
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
+public import Diaz.Mirror.isAlgebraic_adjoin_of_not_algebraicIndependent_pair
+
+public section
 
 namespace Diaz
 

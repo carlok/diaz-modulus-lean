@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Mirror.exists_isRegular_quotient_ofList
-import Diaz.Mirror.exists_isWeaklyRegular_vanishing
-import Diaz.Mirror.length_le_ringKrullDim_quotient_of_mem_associatedPrimes
+module
+
+public import Mathlib
+public import Diaz.Mirror.exists_isRegular_quotient_ofList
+public import Diaz.Mirror.exists_isWeaklyRegular_vanishing
+public import Diaz.Mirror.length_le_ringKrullDim_quotient_of_mem_associatedPrimes
+
+public section
 
 namespace Diaz
 

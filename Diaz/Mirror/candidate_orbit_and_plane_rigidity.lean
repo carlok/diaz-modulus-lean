@@ -5,15 +5,19 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.candidate_orbit_and_plane_rigidity__7e5d1c32.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Instantiation
-import Diaz.Mirror.diaz_locus_dictionary
-import Diaz.Mirror.orbit_of_candidate
-import Diaz.Closure
-import Diaz.Mirror.elliptic_axis_alignment
-import Diaz.Model
-import Diaz.Mirror.normal_form
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Instantiation
+public import Diaz.Mirror.diaz_locus_dictionary
+public import Diaz.Mirror.orbit_of_candidate
+public import Diaz.Closure
+public import Diaz.Mirror.elliptic_axis_alignment
+public import Diaz.Model
+public import Diaz.Mirror.normal_form
+
+public section
 
 namespace Diaz
 

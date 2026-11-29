@@ -8,12 +8,16 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.rational_space_two_by_three_configuration_iff
-import Diaz.Mirror.rational_conj_hull_le_adjoin
-import Diaz.Mirror.conj_hull_finrank_four_two_by_three_configuration_iff
-import Diaz.Mirror.circle_point_config_card_le_four
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.rational_space_two_by_three_configuration_iff
+public import Diaz.Mirror.rational_conj_hull_le_adjoin
+public import Diaz.Mirror.conj_hull_finrank_four_two_by_three_configuration_iff
+public import Diaz.Mirror.circle_point_config_card_le_four
+
+public section
 
 namespace Diaz
 

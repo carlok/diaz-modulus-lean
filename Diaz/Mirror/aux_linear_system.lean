@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/FourExp.aux_linear_system__99ae5753.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.exists_iteratedDeriv_reduced_presentation
-import Diaz.Mirror.exists_pow_mul_pow_le_exp_sq_mul_sqrt_log
+module
+
+public import Mathlib
+public import Diaz.Mirror.exists_iteratedDeriv_reduced_presentation
+public import Diaz.Mirror.exists_pow_mul_pow_le_exp_sq_mul_sqrt_log
+
+public section
 
 namespace Diaz
 

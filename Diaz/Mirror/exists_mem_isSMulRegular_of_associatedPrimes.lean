@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.exists_mem_isSMulRegular_of_associatedPrimes__b03cf9f6.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.exists_mem_forall_notMem_of_not_subset
+module
+
+public import Mathlib
+public import Diaz.Mirror.exists_mem_forall_notMem_of_not_subset
+
+public section
 
 namespace Diaz
 

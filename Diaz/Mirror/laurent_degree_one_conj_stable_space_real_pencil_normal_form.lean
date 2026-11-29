@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.laurent_degree_one_conj_stable_space_real_pencil_normal_form__b7431b9b.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.laurent_conj_twisted_symmetric_normal_form
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.laurent_conj_twisted_symmetric_normal_form
+
+public section
 
 namespace Diaz
 

@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Diaz.failure_rational_multiple_rigid__ebe064ae.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.HermiteLindemann
+module
+
+public import Mathlib
+public import Diaz.HermiteLindemann
+
+public section
 
 namespace Diaz
 

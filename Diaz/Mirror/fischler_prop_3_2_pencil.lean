@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.fischler_prop_3_2_pencil__656724da.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.roy_rank_bound
-import Diaz.Mirror.fischler_rational_hull
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.roy_rank_bound
+public import Diaz.Mirror.fischler_rational_hull
+
+public section
 
 namespace Diaz
 

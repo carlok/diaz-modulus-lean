@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.progression_space_ratio_degree_le_two
-import Diaz.Mirror.progression_pair_span_ratio_degree_le_two
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.progression_space_ratio_degree_le_two
+public import Diaz.Mirror.progression_pair_span_ratio_degree_le_two
+
+@[expose] public section
 
 namespace Diaz
 

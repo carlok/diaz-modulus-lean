@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.generic_conj_pair_four_exp_barrier__faa2711e.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.generic_conj_pair_no_quadratic_relation
-import Diaz.Mirror.four_exp_barrier_of_no_quadratic_relation
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.generic_conj_pair_no_quadratic_relation
+public import Diaz.Mirror.four_exp_barrier_of_no_quadratic_relation
+
+public section
 
 namespace Diaz
 

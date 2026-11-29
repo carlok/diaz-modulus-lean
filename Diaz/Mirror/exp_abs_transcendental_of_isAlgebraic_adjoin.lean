@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.exp_abs_transcendental_of_isAlgebraic_adjoin__5439b4c3.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.four_exponentials_trdeg_one
-import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
+module
+
+public import Mathlib
+public import Diaz.Mirror.four_exponentials_trdeg_one
+public import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
+
+public section
 
 namespace Diaz
 

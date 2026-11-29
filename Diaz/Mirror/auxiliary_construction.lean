@@ -5,11 +5,15 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/FourExp.auxiliary_construction__74a1621d.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.rank_one_parametrization
-import Diaz.Mirror.construction_growth
-import Diaz.Mirror.construction_count_1973
-import Diaz.Mirror.construction_core_1973
+module
+
+public import Mathlib
+public import Diaz.Mirror.rank_one_parametrization
+public import Diaz.Mirror.construction_growth
+public import Diaz.Mirror.construction_count_1973
+public import Diaz.Mirror.construction_core_1973
+
+public section
 
 namespace Diaz
 

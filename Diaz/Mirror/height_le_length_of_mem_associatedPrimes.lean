@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.height_le_length_of_mem_associatedPrimes__e45b8203.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.length_le_ringKrullDim_quotient_of_mem_associatedPrimes
-import Diaz.Mirror.exists_isRegular_quotient_ofList
+module
+
+public import Mathlib
+public import Diaz.Mirror.length_le_ringKrullDim_quotient_of_mem_associatedPrimes
+public import Diaz.Mirror.exists_isRegular_quotient_ofList
+
+public section
 
 namespace Diaz
 

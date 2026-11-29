@@ -8,11 +8,15 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Mirror.conj_pair_quadratic_relation_iff
-import Diaz.Mirror.det_linear_forms_isotropic
-import Diaz.Mirror.det_zero_linear_forms_rank_one
-import Diaz.Mirror.pi_transcendental
+module
+
+public import Mathlib
+public import Diaz.Mirror.conj_pair_quadratic_relation_iff
+public import Diaz.Mirror.det_linear_forms_isotropic
+public import Diaz.Mirror.det_zero_linear_forms_rank_one
+public import Diaz.Mirror.pi_transcendental
+
+@[expose] public section
 
 namespace Diaz
 

@@ -8,9 +8,13 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Mirror.expPoly_zero_count
-import Diaz.Mirror.expPoly_ne_zero
+module
+
+public import Mathlib
+public import Diaz.Mirror.expPoly_zero_count
+public import Diaz.Mirror.expPoly_ne_zero
+
+public section
 
 namespace Diaz
 

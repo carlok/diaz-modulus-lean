@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.conj_swapped_two_orbit_configuration_invisible_to_four_dimensional_extensions__c55512bb.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.two_orbit_configuration_invisible_to_four_dimensional_extensions
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.two_orbit_configuration_invisible_to_four_dimensional_extensions
+
+@[expose] public section
 
 namespace Diaz
 

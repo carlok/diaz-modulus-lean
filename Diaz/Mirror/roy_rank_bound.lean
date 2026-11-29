@@ -8,11 +8,15 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.roy_theorem_four
-import Diaz.Mirror.roy_rational_adapted_basis
-import Diaz.Mirror.multiplicityEstimateElem
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.roy_theorem_four
+public import Diaz.Mirror.roy_rational_adapted_basis
+public import Diaz.Mirror.multiplicityEstimateElem
+
+@[expose] public section
 
 namespace Diaz
 

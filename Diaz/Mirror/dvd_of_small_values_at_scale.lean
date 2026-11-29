@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/FourExp.dvd_of_small_values_at_scale__9484d50c.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.dvd_of_small_values
+module
+
+public import Mathlib
+public import Diaz.Mirror.dvd_of_small_values
+
+public section
 
 namespace Diaz
 

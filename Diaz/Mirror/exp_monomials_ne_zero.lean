@@ -5,8 +5,12 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.exp_monomials_ne_zero__2db6f352.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.expPoly_ne_zero
+module
+
+public import Mathlib
+public import Diaz.Mirror.expPoly_ne_zero
+
+@[expose] public section
 
 namespace Transcendence
 

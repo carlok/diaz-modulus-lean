@@ -8,10 +8,14 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Mirror.hermite_division_bound
-import Diaz.Mirror.hermite_basis
-import Diaz.Mirror.partials_eq_iteratedFDeriv
+module
+
+public import Mathlib
+public import Diaz.Mirror.hermite_division_bound
+public import Diaz.Mirror.hermite_basis
+public import Diaz.Mirror.partials_eq_iteratedFDeriv
+
+@[expose] public section
 
 namespace Transcendence
 

@@ -8,11 +8,15 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.binary_quadratic_dvd_of_coprime_mul_eq
-import Diaz.Mirror.quadratic_space_mem_iff_numerator
-import Diaz.Mirror.u_multiplier_space_le_span_no_degree_one_no_visible_element
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.binary_quadratic_dvd_of_coprime_mul_eq
+public import Diaz.Mirror.quadratic_space_mem_iff_numerator
+public import Diaz.Mirror.u_multiplier_space_le_span_no_degree_one_no_visible_element
+
+public section
 
 namespace Diaz
 

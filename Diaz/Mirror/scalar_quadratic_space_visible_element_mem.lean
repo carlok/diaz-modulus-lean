@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.scalar_quadratic_space_visible_element_mem__d340a589.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.quadratic_fraction_extension_visible_element_mem_of_common_zero
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.quadratic_fraction_extension_visible_element_mem_of_common_zero
+
+public section
 
 namespace Diaz
 

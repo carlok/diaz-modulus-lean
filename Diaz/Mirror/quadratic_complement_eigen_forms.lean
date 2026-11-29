@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.quadratic_complement_eigen_forms__c25a49e8.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.qbar_matrix_fin_two_eigen_or_jordan
-import Diaz.Mirror.quadratic_complement_multiplication_matrix
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.qbar_matrix_fin_two_eigen_or_jordan
+public import Diaz.Mirror.quadratic_complement_multiplication_matrix
+
+public section
 
 namespace Diaz
 

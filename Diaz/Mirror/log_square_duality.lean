@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.log_square_duality__0c62b199.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.six_exponentials
-import Diaz.Mirror.gelfond_schneider
+module
+
+public import Mathlib
+public import Diaz.Mirror.six_exponentials
+public import Diaz.Mirror.gelfond_schneider
+
+public section
 
 namespace Diaz
 

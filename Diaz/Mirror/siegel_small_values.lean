@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.siegel_small_values__e5cf1b39.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Mirror.siegel_small_values_of_count
-import Diaz.Mirror.siegel_small_values_parameters
+module
+
+public import Mathlib
+public import Diaz.Mirror.siegel_small_values_of_count
+public import Diaz.Mirror.siegel_small_values_parameters
+
+public section
 
 namespace Transcendence
 

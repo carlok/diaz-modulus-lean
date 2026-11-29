@@ -5,10 +5,14 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.generic_indistinguishable_over_pi__5f024a50.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Closure
-import Diaz.Mirror.circle_points_indistinguishable
-import Diaz.Mirror.exists_noncandidate_transcendental_on_circle
+module
+
+public import Mathlib
+public import Diaz.Closure
+public import Diaz.Mirror.circle_points_indistinguishable
+public import Diaz.Mirror.exists_noncandidate_transcendental_on_circle
+
+public section
 
 namespace Diaz
 

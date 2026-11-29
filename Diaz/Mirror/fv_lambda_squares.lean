@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.fv_lambda_squares__d4030228.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.fv_theorem_1_2
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.fv_theorem_1_2
+
+public section
 
 namespace Diaz
 

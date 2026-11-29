@@ -5,9 +5,13 @@ Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.recip_pi_log_rational_line__6655a686.lean`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
-import Mathlib
-import Diaz.Platform
-import Diaz.Mirror.gelfond_schneider
+module
+
+public import Mathlib
+public import Diaz.Platform
+public import Diaz.Mirror.gelfond_schneider
+
+public section
 
 namespace Diaz
 

@@ -8,12 +8,16 @@ Names and spellings that changed between the platform's Mathlib revision and the
 pinned here were updated to match, and proof steps that became no-ops there were
 dropped; the mathematics is unchanged.
 -/
-import Mathlib
-import Diaz.HermiteLindemann
-import Diaz.Mirror.isAlgebraic_adjoin_of_not_algebraicIndependent_pair
-import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
-import Diaz.Mirror.small_polynomials_of_column
-import Diaz.Mirror.transcendence_criterion
+module
+
+public import Mathlib
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.isAlgebraic_adjoin_of_not_algebraicIndependent_pair
+public import Diaz.Mirror.trdeg_adjoin_le_one_of_isAlgebraic_adjoin
+public import Diaz.Mirror.small_polynomials_of_column
+public import Diaz.Mirror.transcendence_criterion
+
+public section
 
 namespace Diaz
 
