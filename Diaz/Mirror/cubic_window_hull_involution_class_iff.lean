@@ -205,7 +205,6 @@ theorem W_conj {v m : ℂ} : ∀ w ∈ Submodule.span Qbar ({1, v, conj v, m, co
 
 end R18_Eb2
 
-set_option maxHeartbeats 5500000 in
 open R18_Eb2 in
 theorem cubic_window_hull_involution_class_iff
     (v : ℂ) (hv : v ∉ Qbar) (hv1 : v * conj v = 1)

@@ -188,7 +188,6 @@ theorem cubic_window_hull_real_pencil_class_iff_sep {v : ℂ} (hv : v ∉ Qbar) 
 
 end R18_Eb3
 
-set_option maxHeartbeats 10000000 in
 open R18_Eb3 Polynomial in
 theorem cubic_window_hull_real_pencil_class_iff
     (v : ℂ) (hv : v ∉ Qbar) (hv1 : v * conj v = 1)

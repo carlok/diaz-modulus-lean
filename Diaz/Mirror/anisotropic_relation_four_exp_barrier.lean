@@ -51,7 +51,6 @@ theorem isAlgebraic_of_quad (θ : ℝ) (α β γ : ℚ) (hα : α ≠ 0)
     exact hα h2
   · simpa using h
 
-set_option maxHeartbeats 11000000 in
 /-- The transcendence step. If `α y² + β π y + γ π² = 0` with `α, β, γ` rational, `y ∉ ℚ π`, and
 `s ρ = 4a y² + 2e π y + c π²` with `s ρ ≠ 0` and `ρ` algebraic, then `α = β = γ = 0`. -/
 theorem anisotropic_relation_four_exp_barrier_quad_zero (y ρ : ℝ) (him : ∀ q : ℚ, y ≠ (q : ℝ) * Real.pi) (hρ : IsAlgebraic ℚ ρ)
