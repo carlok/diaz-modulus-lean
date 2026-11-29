@@ -376,8 +376,9 @@ The questions, and proofs of them through orders of poles, are the research note
 proofs run on divisibility of binary forms instead of orders of poles. No novelty is claimed: all seventeen are
 routine. Checked on 1 November 2026 against the literature on products of spaces (Bachoc–Serra–Zémor 2017,
 Bachoc–Couvreur–Zémor 2018, Couvreur–Zémor 2024, Wessel 2024) and Reid's notes on the cubic scroll S(1, 2): the
-criterion and Q1.5–Q1.7 were not found in the sources read; Eisenbud–Harris 1987 and Eisenbud's *Geometry of
-Syzygies*, Ch. 6, were not read. The 17 modules have 2,805 lines in `Diaz/Mirror/`; the largest,
+criterion and Q1.5–Q1.7 were not found in the sources read. Eisenbud–Harris 1987 (read in full on 29 November 2026)
+and Chapter 6 of Eisenbud's *Geometry of Syzygies* (read in the author's 2002 draft) give the cubic scroll attached
+to a configuration, but none of these statements. The 17 modules have 2,805 lines in `Diaz/Mirror/`; the largest,
 `invisible_cyclic_space_configuration_ratio_mobius`, has 304.
 
 ### The Matrix Coefficient Conjecture sees nothing homogeneous either

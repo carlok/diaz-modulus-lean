@@ -40,7 +40,7 @@
 \title{The Diaz modulus conjecture: a machine-checked spine\\
 \large and the shape of its obstruction}
 \author{Carlo Perassi}
-\date{September 2026\\[2pt]\small Version 1.49, 29 November 2026}
+\date{September 2026\\[2pt]\small Version 2.0, 29 November 2026}
 
 \begin{document}
 \maketitle
@@ -2123,7 +2123,9 @@ invisible, so (b)--(d) are the research notes' statements for invisible spaces, 
 a zero at $0$ or $\infty$, a double zero (a ramified orbit), and $P$ or $Q$ constant. No novelty is claimed: all of it
 is routine. Checked against the literature on products of spaces (\cite{bachoc-serra-zemor}; Bachoc--Couvreur--Z\'emor 2018,
 Couvreur--Z\'emor 2024, Wessel 2024) and Reid's notes on the cubic scroll $S(1,2)$, none of (a)--(d) was found in
-the sources read; Eisenbud--Harris 1987 and Eisenbud's \emph{Geometry of Syzygies}, Chapter~6, were not read.
+the sources read. Eisenbud--Harris 1987 (read in full) and Chapter~6 of Eisenbud's \emph{Geometry of Syzygies}
+(read in the author's 2002 draft) give the cubic scroll attached to a configuration (Lemma~2.1 and
+Proposition~6.10 there), but none of (a)--(d).
 \end{remark}
 
 \subsection*{A decomposition that returns to its start}
@@ -2879,7 +2881,7 @@ self-contained Lean project at
 which builds from source in one command, depends on no platform, and assumes nothing beyond Lean's
 own three axioms. Where the two differ in naming, the project keeps the platform's spelling.
 
-This is version 1.49 of the note; version 1.0 of 21 September 2026 is the first stable release.
+This is version 2.0 of the note; version 1.0 of 21 September 2026 is the first stable release.
 Version 1.6 follows a reading of the published work of Diaz, Roy, Waldschmidt and Dasgupta--Kakde,
 and corrects attributions throughout: several results below are classical or special cases of
 theirs, and each is attributed in the text. Version 1.7 adds rows for the results of that reading that are
@@ -3038,6 +3040,9 @@ hyperplane, and Proposition~12.5 of~\cite{waldschmidt-book}, as printed and for 
 $\operatorname{rank}\theta$ elements, with its matrix form, all machine-checked with no hypothesis
 (Section~\ref{sec:setting}); item~(C12) of Remark~\ref{rem:printed-corrections} now says what is machine-checked.
 The mirrored project then held all 733 proved results of the development.
+Version 2.0 corrects what Remark~\ref{rem:invisible-degree-two-credit} says about the scroll
+literature: Eisenbud--Harris 1987 and Chapter~6 of \emph{Geometry of Syzygies} have been read, and give the cubic
+scroll attached to a configuration but none of the statements there. No result changed.
 
 The 1973--74 theorem's row stands for a development rather than a single proof: the criterion of
 Waldschmidt 1971, the zero count for exponential polynomials, the construction of 1973 with its

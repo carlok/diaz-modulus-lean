@@ -3,7 +3,7 @@
 [chapter]
 title = "Results not found in the sources read"
 text = '''
-This chapter lists the blueprint's results whose \emph{statements} were not found in the literature checked: about 120 local sources (the papers and books of Diaz, Roy, Waldschmidt and Brownawell, those they build on, and Bachoc, Serra and Z\'emor on products of spaces) as of 12 October 2026, and the works citing the key papers as of 5 October 2026. ``Not found'' never means ``new'': each claim can fall to a source not yet read, and three already have; their source lines say so.
+This chapter lists the blueprint's results whose \emph{statements} were not found in the literature checked: about 120 local sources (the papers and books of Diaz, Roy, Waldschmidt and Brownawell, those they build on, and Bachoc, Serra and Z\'emor on products of spaces) as of 12 October 2026, the works citing the key papers as of 5 October 2026, and, for the configurations, the scroll literature: \cite{EH87} in full and Chapter~6 of \cite{Eis05}, read on 29 November 2026. ``Not found'' never means ``new'': each claim can fall to a source not yet read, and three already have; their source lines say so.
 
 \textbf{What is claimed, and what is not.} For each entry, only that the classification or bound it proves was not found in print. No entry is claimed to need a new idea: every proof is a printed method applied to the new statement, a substitution or a computation, and each entry names the method. Until 22 November 2026 entries~1--3 were ranked as having a step a specialist would not call routine. Two referees, independent Claude agents, re-examined them that day and judged every step routine, as Theorem~B had been judged on 8 November 2026.
 

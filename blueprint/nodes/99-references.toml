@@ -206,6 +206,16 @@ label = "BCZ18"
 text = '''C.~Bachoc, A.~Couvreur and G.~Zémor, Towards a function field version of Freiman's theorem, \emph{Algebraic Combinatorics} 1 (2018), 501--521; arXiv:1709.00087.'''
 
 [[reference]]
+key = "EH87"
+label = "EH87"
+text = '''D.~Eisenbud and J.~Harris, On varieties of minimal degree (a centennial account), in \emph{Algebraic Geometry, Bowdoin, 1985}, Proc. Sympos. Pure Math.~46, Part~1, AMS, 1987, 3--13.'''
+
+[[reference]]
+key = "Eis05"
+label = "Eis05"
+text = '''D.~Eisenbud, \emph{The Geometry of Syzygies}, Grad. Texts in Math.~229, Springer, 2005.'''
+
+[[reference]]
 key = "Phi86"
 label = "Phi86"
 text = '''P.~Philippon, Lemmes de z\'eros dans les groupes alg\'ebriques commutatifs, \emph{Bull. Soc. Math. France} 114 (1986), 355--383.'''
