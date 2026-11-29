@@ -13,10 +13,14 @@ which is classical. This file only passes the second to the first, for `K = ℂ`
 The multiplicity side of `hME`, and the assembly of `hME` from its two sides, are the mirrored
 C1.3 nodes; they end in `Diaz.multiplicityEstimateElem`, which proves `hME`.
 -/
-import Mathlib
-import Diaz.HilbertBox
-import Diaz.Mirror.torus_hilbert_side
-import Diaz.Mirror.unmixedHeight_mvPolynomial
+module
+
+public import Mathlib
+public import Diaz.HilbertBox
+public import Diaz.Mirror.torus_hilbert_side
+public import Diaz.Mirror.unmixedHeight_mvPolynomial
+
+public section
 
 namespace Diaz
 

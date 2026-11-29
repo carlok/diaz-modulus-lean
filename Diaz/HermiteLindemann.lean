@@ -6,9 +6,13 @@ the library's `HermiteLindemannProp`. The machinery lives in
 `Diaz.LindemannWeierstrass`; `Diaz.Axioms` proves the same theorem in contrapositive
 form, which is how the rest of the library consumes it.
 -/
-import Mathlib
-import Diaz.LindemannWeierstrass
-import Diaz.Multipliers
+module
+
+public import Mathlib
+public import Diaz.LindemannWeierstrass
+public import Diaz.Multipliers
+
+public section
 
 open Complex ComplexConjugate
 open Finset

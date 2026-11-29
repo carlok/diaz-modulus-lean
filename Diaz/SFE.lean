@@ -16,8 +16,12 @@ development is an attempt to ask for less than this.
 
 Conventions as in `Diaz.Multipliers`.
 -/
-import Mathlib
-import Diaz.HermiteLindemann
+module
+
+public import Mathlib
+public import Diaz.HermiteLindemann
+
+@[expose] public section
 
 open Complex ComplexConjugate
 

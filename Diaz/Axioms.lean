@@ -10,8 +10,12 @@ uses them had to change.
 `Classical.choice` and `Quot.sound`. The file keeps its name so the import graph
 and older references stay stable.
 -/
-import Mathlib
-import Diaz.LindemannWeierstrass
+module
+
+public import Mathlib
+public import Diaz.LindemannWeierstrass
+
+public section
 
 open Complex ComplexConjugate
 open Finset

@@ -27,9 +27,13 @@ Since 25 September 2026 the vanishing ideal is a short consequence of the genera
 of non-zero radius over a field `K`, with one coordinate transcendental over `K`, lies on no curve
 over `K` other than multiples of the circle. The platform's node has the same second proof.
 -/
-import Mathlib
-import Diaz.Multipliers
-import Diaz.Mirror.circle_vanishing_ideal
+module
+
+public import Mathlib
+public import Diaz.Multipliers
+public import Diaz.Mirror.circle_vanishing_ideal
+
+@[expose] public section
 
 open Complex ComplexConjugate
 

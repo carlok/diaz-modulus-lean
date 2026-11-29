@@ -19,9 +19,13 @@ Existence of the isomorphism comes from the Steinitz extension theorem,
 `exists_ringHom_of_transcendental` in `Diaz.Axioms`, used in
 `exists_conj_intertwining` below.
 -/
-import Mathlib
-import Diaz.Model
-import Diaz.Rigidity
+module
+
+public import Mathlib
+public import Diaz.Model
+public import Diaz.Rigidity
+
+public section
 
 open ComplexConjugate
 

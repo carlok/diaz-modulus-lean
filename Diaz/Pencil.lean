@@ -11,7 +11,11 @@ Backups of two Prove2Me nodes:
 
 Conventions as in `Diaz.Multipliers`.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+public section
 
 open Complex ComplexConjugate
 

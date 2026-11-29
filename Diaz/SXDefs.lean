@@ -5,7 +5,11 @@ Mirrored from Prove2Me's `SX` definition node. The Diaz node
 `DiazModulus.six_exponentials` rests on `SX.six_exponentials_of_numberField`, which is
 stated in these terms, so they are carried here verbatim.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Definitions bundle for the six exponentials theorem

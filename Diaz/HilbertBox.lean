@@ -13,7 +13,11 @@ need it take it as the explicit hypothesis `hU`. The ported C1.2 node `Diaz.unmi
 proves it for polynomial rings over an algebraically closed field, and `Diaz/HilbertSide.lean`
 uses that to state the Hilbert side over `ℂ` without `hU`.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 namespace Diaz
 

@@ -23,8 +23,12 @@ nothing.
 
 Conventions as in `Diaz.Multipliers`.
 -/
-import Mathlib
-import Diaz.Multipliers
+module
+
+public import Mathlib
+public import Diaz.Multipliers
+
+@[expose] public section
 
 open Complex ComplexConjugate
 

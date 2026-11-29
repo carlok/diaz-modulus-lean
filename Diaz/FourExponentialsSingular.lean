@@ -7,8 +7,12 @@ then a whole row or a whole column of the matrix is zero, and the conclusion hol
 coefficients (1, 0) or (0, 1). So the theorem holds for every 2 × 2 matrix of rank at most one whose
 entries are logarithms of algebraic numbers generating a field of transcendence degree at most one.
 -/
-import Mathlib
-import Diaz.Mirror.four_exponentials_trdeg_one
+module
+
+public import Mathlib
+public import Diaz.Mirror.four_exponentials_trdeg_one
+
+public section
 
 namespace Diaz
 

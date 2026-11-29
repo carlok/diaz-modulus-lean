@@ -14,11 +14,15 @@ nothing about which branches, if any, qualify.
 The Lindemann–Weierstrass machinery this proof shares with
 `Diaz.HermiteLindemann` lives there and is imported rather than repeated.
 -/
-import Mathlib
-import Diaz.Closure
-import Diaz.Instantiation
-import Diaz.Multipliers
-import Diaz.HermiteLindemann
+module
+
+public import Mathlib
+public import Diaz.Closure
+public import Diaz.Instantiation
+public import Diaz.Multipliers
+public import Diaz.HermiteLindemann
+
+public section
 
 open Complex ComplexConjugate
 

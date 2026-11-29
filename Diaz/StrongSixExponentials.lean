@@ -31,11 +31,15 @@ without it: `candidate_multiplier_module` (in `Diaz/Multipliers.lean`), and the 
 `diaz_2007_th7`, `logAlgTilde_adjoin_circle_point_no_two_by_three_configuration`,
 `nonreal_two_point_fibre_pi_sq` and `pi_powers_not_both_mem_logAlgTilde`.
 -/
-import Mathlib
-import Diaz.Multipliers
-import Diaz.MultiplicityEstimate
-import Diaz.Mirror.strong_six_exponentials
-import Diaz.Mirror.multiplicityEstimateElem
+module
+
+public import Mathlib
+public import Diaz.Multipliers
+public import Diaz.MultiplicityEstimate
+public import Diaz.Mirror.strong_six_exponentials
+public import Diaz.Mirror.multiplicityEstimateElem
+
+public section
 
 namespace Diaz
 

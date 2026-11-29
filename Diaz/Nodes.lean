@@ -9,8 +9,12 @@ The proof is a computation plus one transcendence input, and it needs no
 analysis, which is why it is here while the other two obstructions of
 that section are not.
 -/
-import Mathlib
-import Diaz.Model
+module
+
+public import Mathlib
+public import Diaz.Model
+
+public section
 
 open ComplexConjugate
 

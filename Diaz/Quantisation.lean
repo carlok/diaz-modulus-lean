@@ -14,10 +14,14 @@ Backups of five Prove2Me nodes:
 
 Conventions as in `Diaz.Multipliers`.
 -/
-import Mathlib
-import Diaz.Closure
-import Diaz.Instantiation
-import Diaz.Multipliers
+module
+
+public import Mathlib
+public import Diaz.Closure
+public import Diaz.Instantiation
+public import Diaz.Multipliers
+
+public section
 
 open Complex ComplexConjugate
 

@@ -21,9 +21,13 @@ Local vocabulary: `HermiteLindemannProp` and `IsCandidate` from
 `Qbar` / `mem_Qbar_iff` from `Diaz.Instantiation`. On the platform the Prop
 is named `HermiteLindemann`.
 -/
-import Mathlib
-import Diaz.Multipliers
-import Diaz.HermiteLindemann
+module
+
+public import Mathlib
+public import Diaz.Multipliers
+public import Diaz.HermiteLindemann
+
+public section
 
 open Complex ComplexConjugate
 

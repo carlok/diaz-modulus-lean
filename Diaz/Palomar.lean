@@ -20,8 +20,12 @@ Neither depends on `Diaz.hermite_lindemann` or
 `Diaz.exists_ringHom_of_transcendental`, which are proved elsewhere in the
 library and are not needed here.
 -/
-import Mathlib
-import Diaz.Rigidity
+module
+
+public import Mathlib
+public import Diaz.Rigidity
+
+public section
 
 open ComplexConjugate IntermediateField
 

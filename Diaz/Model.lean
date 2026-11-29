@@ -22,8 +22,12 @@ Nothing here needs `RatFunc`: a transcendental `t` generates a rational
 function field anyway, and working inside `ℂ` keeps complex conjugation
 as the involution instead of a constructed one.
 -/
-import Mathlib
-import Diaz.Closure
+module
+
+public import Mathlib
+public import Diaz.Closure
+
+public section
 
 open ComplexConjugate Polynomial
 

@@ -10,8 +10,12 @@ is transcendental. The argument reduces to the cheap line exclusion
 `candidate_no_real_algebraic_line` via the polarization identity
 `2 Re(conj(a)·u) = |u|² + |a|² - |u-a|²`.
 -/
-import Mathlib
-import Diaz.CheapLine
+module
+
+public import Mathlib
+public import Diaz.CheapLine
+
+public section
 
 open Complex ComplexConjugate
 

@@ -13,8 +13,12 @@ obstruction spans of DALAG §8.4.1. The ported C1.3 node `Diaz.multiplicityEstim
 `hME` from it, and with it Roy's strong six exponentials theorem holds in the library with no
 hypothesis (`Diaz.strongSixExponentials`, `Diaz/RoyUnconditional.lean`).
 -/
-import Mathlib
-import Diaz.HilbertBox
+module
+
+public import Mathlib
+public import Diaz.HilbertBox
+
+@[expose] public section
 
 /-! # The group `𝔾ₐ^{A₀} × 𝔾ₘ^{A₁}`, its invariant derivations, translations, zero sets and stabilisers
 

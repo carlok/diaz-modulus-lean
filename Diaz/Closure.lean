@@ -20,8 +20,12 @@ Everything here is stated for an arbitrary conjugation-stable subfield
 `K ⊆ ℂ`, which is all the argument uses; the intended `K` is the field of
 algebraic numbers.
 -/
-import Mathlib
-import Diaz.Axioms
+module
+
+public import Mathlib
+public import Diaz.Axioms
+
+@[expose] public section
 
 open ComplexConjugate
 

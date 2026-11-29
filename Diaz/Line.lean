@@ -16,8 +16,12 @@ side of the relation it acts on: here the form must be shown *non-zero*,
 which is Baker's job. In the central question the form vanishes by
 hypothesis and Baker has nothing to act on.
 -/
-import Mathlib
-import Diaz.Multipliers
+module
+
+public import Mathlib
+public import Diaz.Multipliers
+
+public section
 
 open Complex ComplexConjugate
 

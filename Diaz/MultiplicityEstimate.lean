@@ -14,7 +14,11 @@ C1.3 node `Diaz.multiplicityEstimateElem` proves it (its vocabulary is `Diaz/Mul
 so `Diaz.strongSixExponentials` (`Diaz/StrongSixExponentials.lean`) holds with no hypothesis.
 The docstring of the definition below is the platform's, written before that proof.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 open Complex ComplexConjugate
 

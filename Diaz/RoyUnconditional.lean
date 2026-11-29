@@ -8,36 +8,40 @@ conclusion with `hSSE` dropped, and with Baker's theorem `hB` (`baker_two_logs`)
 (`hermite_lindemann_holds`) dropped too where they occur. Each proof is one application of the original declaration.
 The two declarations stated over a general space `aLog` are specialised to `aLog = ℒ̃` (`LogAlgTilde`).
 -/
-import Mathlib
-import Diaz.HermiteLindemann
-import Diaz.Mirror.algebraic_modulus_log_multiplier_rational
-import Diaz.Mirror.baker_two_logs
-import Diaz.Mirror.candidate_cube_and_axis_multiple_not_mem_logAlgTilde
-import Diaz.Mirror.candidate_div_sq_sub_not_mem_logAlgTilde
-import Diaz.Mirror.candidate_laurent_conj_hull_class_not_mem_logAlgTilde
-import Diaz.Mirror.candidate_power_pair_not_both_mem_logAlgTilde
-import Diaz.Mirror.candidate_rational_conj_hull_criterion_not_mem_logAlgTilde
-import Diaz.Mirror.candidate_real_pencil_not_both_mem_logAlgTilde
-import Diaz.Mirror.candidate_sum_div_sq_sub_not_mem_logAlgTilde
-import Diaz.Mirror.candidate_two_pole_not_both_mem_logAlgTilde
-import Diaz.Mirror.diaz_2007_cor1_PQ
-import Diaz.Mirror.diaz_2007_cor2_P1
-import Diaz.Mirror.diaz_2007_cor2_P_consequences
-import Diaz.Mirror.diaz_2007_cor3_Q
-import Diaz.Mirror.diaz_2007_cor4
-import Diaz.Mirror.diaz_2007_cor5
-import Diaz.Mirror.diaz_2007_cor6
-import Diaz.Mirror.diaz_2007_cor7
-import Diaz.Mirror.diaz_2007_th4
-import Diaz.Mirror.diaz_2007_th5
-import Diaz.Mirror.diaz_2007_th6
-import Diaz.Mirror.diaz_2007_th7
-import Diaz.Mirror.logAlgTilde_adjoin_circle_point_no_two_by_three_configuration
-import Diaz.Mirror.nonreal_two_point_fibre_pi_sq
-import Diaz.Mirror.pi_powers_not_both_mem_logAlgTilde
-import Diaz.Mirror.strong_six_exponentials_iff_quotient_form
-import Diaz.Multipliers
-import Diaz.StrongSixExponentials
+module
+
+public import Mathlib
+public import Diaz.HermiteLindemann
+public import Diaz.Mirror.algebraic_modulus_log_multiplier_rational
+public import Diaz.Mirror.baker_two_logs
+public import Diaz.Mirror.candidate_cube_and_axis_multiple_not_mem_logAlgTilde
+public import Diaz.Mirror.candidate_div_sq_sub_not_mem_logAlgTilde
+public import Diaz.Mirror.candidate_laurent_conj_hull_class_not_mem_logAlgTilde
+public import Diaz.Mirror.candidate_power_pair_not_both_mem_logAlgTilde
+public import Diaz.Mirror.candidate_rational_conj_hull_criterion_not_mem_logAlgTilde
+public import Diaz.Mirror.candidate_real_pencil_not_both_mem_logAlgTilde
+public import Diaz.Mirror.candidate_sum_div_sq_sub_not_mem_logAlgTilde
+public import Diaz.Mirror.candidate_two_pole_not_both_mem_logAlgTilde
+public import Diaz.Mirror.diaz_2007_cor1_PQ
+public import Diaz.Mirror.diaz_2007_cor2_P1
+public import Diaz.Mirror.diaz_2007_cor2_P_consequences
+public import Diaz.Mirror.diaz_2007_cor3_Q
+public import Diaz.Mirror.diaz_2007_cor4
+public import Diaz.Mirror.diaz_2007_cor5
+public import Diaz.Mirror.diaz_2007_cor6
+public import Diaz.Mirror.diaz_2007_cor7
+public import Diaz.Mirror.diaz_2007_th4
+public import Diaz.Mirror.diaz_2007_th5
+public import Diaz.Mirror.diaz_2007_th6
+public import Diaz.Mirror.diaz_2007_th7
+public import Diaz.Mirror.logAlgTilde_adjoin_circle_point_no_two_by_three_configuration
+public import Diaz.Mirror.nonreal_two_point_fibre_pi_sq
+public import Diaz.Mirror.pi_powers_not_both_mem_logAlgTilde
+public import Diaz.Mirror.strong_six_exponentials_iff_quotient_form
+public import Diaz.Multipliers
+public import Diaz.StrongSixExponentials
+
+public section
 
 namespace Diaz
 

@@ -6,7 +6,11 @@ depends on Mathlib alone, which is the point of it being a separate module:
 `Diaz.Axioms` imports it to prove Hermite–Lindemann, and everything in the library
 imports `Diaz.Axioms`, so nothing here may import the library.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 open Complex ComplexConjugate
 

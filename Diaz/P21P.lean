@@ -17,7 +17,11 @@ about a candidate's imaginary part and the lattice it is forced into:
 `real_quantisation` is proved in the same batch upstream and lives in
 `Diaz.Quantisation` here.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+public section
 
 open Complex ComplexConjugate
 

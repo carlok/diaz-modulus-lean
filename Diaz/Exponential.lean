@@ -30,8 +30,12 @@ are `ℚ`-independent (`Model.lean`), so `(a, b) ↦ a t + b conj t` is a
 bijection onto the plane and nothing is lost. The involution acts by
 swapping coordinates.
 -/
-import Mathlib
-import Diaz.Model
+module
+
+public import Mathlib
+public import Diaz.Model
+
+@[expose] public section
 
 open ComplexConjugate
 

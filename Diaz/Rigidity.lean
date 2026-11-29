@@ -17,8 +17,12 @@ boundary of the Matrix Coefficient Conjecture.
 
 Note what is *not* needed: transcendence of `u`. Only `u ∉ K` is used.
 -/
-import Mathlib
-import Diaz.Closure
+module
+
+public import Mathlib
+public import Diaz.Closure
+
+@[expose] public section
 
 open ComplexConjugate
 

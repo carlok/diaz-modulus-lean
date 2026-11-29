@@ -13,10 +13,14 @@ end-to-end theorem to it. The instance does exist in Mathlib
 (`algebraicClosure.isAlgebraic`); what was missing is that it does not
 fire through the `IntermediateField → Subfield` coercion on its own.
 -/
-import Mathlib
-import Diaz.Model
-import Diaz.Rigidity
-import Diaz.Transfer
+module
+
+public import Mathlib
+public import Diaz.Model
+public import Diaz.Rigidity
+public import Diaz.Transfer
+
+@[expose] public section
 
 open ComplexConjugate
 

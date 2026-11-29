@@ -31,8 +31,12 @@ no algebraic operation on `u` supplies one.
 The second is Baker saturation at a single logarithm, with the instance
 `ℓ = iπ` ruling out candidates of the form `a + bπ`.
 -/
-import Mathlib
-import Diaz.Instantiation
+module
+
+public import Mathlib
+public import Diaz.Instantiation
+
+@[expose] public section
 
 open Complex ComplexConjugate
 

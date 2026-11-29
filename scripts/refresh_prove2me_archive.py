@@ -239,7 +239,8 @@ def library_decls():
         if not path.exists():
             continue
         reachable.add(mod)
-        todo += [m for m in re.findall(r"^import (Diaz(?:\.[\w']+)*)\s*$", path.read_text(), re.M)]
+        # `public import` in the module system (v2), plain `import` before it
+        todo += [m for m in re.findall(r"^(?:public )?import (Diaz(?:\.[\w']+)*)\s*$", path.read_text(), re.M)]
     decls = {}
     for mod in sorted(reachable):
         f = ROOT / (mod.replace(".", "/") + ".lean")
