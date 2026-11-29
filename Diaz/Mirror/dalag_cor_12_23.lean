@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.dalag_cor_12_23`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.dalag_cor_12_23__4c8dd2e9.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.dalag_cor_12_23__4c8dd2e9.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

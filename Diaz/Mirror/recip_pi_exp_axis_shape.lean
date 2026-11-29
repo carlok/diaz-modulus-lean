@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.recip_pi_exp_axis_shape`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.recip_pi_exp_axis_shape__ae7cc80b.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.recip_pi_exp_axis_shape__ae7cc80b.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Diaz.normal_form`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Diaz.normal_form__0faa3a3f.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Diaz.normal_form__0faa3a3f.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

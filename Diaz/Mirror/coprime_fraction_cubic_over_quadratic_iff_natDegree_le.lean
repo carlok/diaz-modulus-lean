@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.coprime_fraction_cubic_over_quadratic_iff_natDegree_le`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.coprime_fraction_cubic_over_quadratic_iff_natDegree_le__92394820.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.coprime_fraction_cubic_over_quadratic_iff_natDegree_le__92394820.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

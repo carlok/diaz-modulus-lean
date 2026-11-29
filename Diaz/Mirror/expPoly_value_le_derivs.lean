@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `FourExp.expPoly_value_le_derivs`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/FourExp.expPoly_value_le_derivs__6992a8c1.lean`. Statement and proof are the platform's; only
+`archive/prove2me/FourExp.expPoly_value_le_derivs__6992a8c1.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

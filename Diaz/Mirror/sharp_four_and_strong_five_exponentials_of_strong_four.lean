@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.sharp_four_and_strong_five_exponentials_of_strong_four`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.sharp_four_and_strong_five_exponentials_of_strong_four__1414f4b9.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.sharp_four_and_strong_five_exponentials_of_strong_four__1414f4b9.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.torus_reduced_inf_eq_bot`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.torus_reduced_inf_eq_bot__27188bef.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.torus_reduced_inf_eq_bot__27188bef.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 Names and spellings that changed between the platform's Mathlib revision and the one
 pinned here were updated to match, and proof steps that became no-ops there were

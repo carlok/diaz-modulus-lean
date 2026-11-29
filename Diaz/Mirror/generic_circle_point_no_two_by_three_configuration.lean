@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.generic_circle_point_no_two_by_three_configuration`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.generic_circle_point_no_two_by_three_configuration__fb219f84.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.generic_circle_point_no_two_by_three_configuration__fb219f84.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

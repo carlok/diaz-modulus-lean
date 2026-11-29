@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.interpolation_det_order`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.interpolation_det_order__ce9e18c4.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.interpolation_det_order__ce9e18c4.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

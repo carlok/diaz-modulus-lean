@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Transcendence.schneider_lang_cartesian`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Transcendence.schneider_lang_cartesian__d5794591.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Transcendence.schneider_lang_cartesian__d5794591.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

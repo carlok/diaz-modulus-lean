@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.transfer_breaks_exactly`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.transfer_breaks_exactly__de1a8428.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.transfer_breaks_exactly__de1a8428.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

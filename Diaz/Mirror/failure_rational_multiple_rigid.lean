@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Diaz.failure_rational_multiple_rigid`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Diaz.failure_rational_multiple_rigid__ebe064ae.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Diaz.failure_rational_multiple_rigid__ebe064ae.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

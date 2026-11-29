@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.interp_det_upper`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.interp_det_upper__a9c30e45.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.interp_det_upper__a9c30e45.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

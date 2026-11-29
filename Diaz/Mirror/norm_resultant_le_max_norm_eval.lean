@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Transcendence.norm_resultant_le_max_norm_eval`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Transcendence.norm_resultant_le_max_norm_eval__526d9b69.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Transcendence.norm_resultant_le_max_norm_eval__526d9b69.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

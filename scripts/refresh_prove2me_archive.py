@@ -17,12 +17,16 @@ What it does, in order:
    uuids. It refuses to write a file whose code changed, and never touches files that
    are already archived, so hand-polished redactions survive a refresh.
 4. Mirrors every **Open** node under the prefixes in OPEN_PREFIXES into
-   archive/prove2me/open/: `<name>.lean` holds the preamble and formal statement, `<name>.md`
+   archive/prove2me/open/: `<name>.lean.txt` holds the preamble and formal statement, `<name>.md`
    the title, source and write-up. These files are regenerated whenever the board changes, and
    removed once a node is no longer Open. An Open statement that a reduction imports would
    otherwise exist only on the platform.
 5. Regenerates MIRROR_CHECKLIST.md from the board, the archive, the Diaz/ library and
    scripts/mirror_priorities.json.
+
+Archived Lean files are named `.lean.txt` (since v2, 2026-11-29): Palomar refuses a repository with
+any `.lean` file that is not a module, and these are verbatim platform submissions. The bytes are the
+platform's; only the extension differs.
 
 Standard library only; no curl, no shell. The key is read from the environment and
 never printed.
@@ -50,7 +54,7 @@ Formal statements and write-ups of the **Open** nodes of the four exponentials s
 `scripts/refresh_prove2me_archive.py` and regenerated on every refresh. A file disappears once
 its node is proved, when the accepted proof lands in `archive/prove2me/`.
 
-These are statements, not proofs: each `.lean` file ends in `sorry`. They are kept because
+These are statements, not proofs: each `.lean.txt` file ends in `sorry`. They are kept because
 accepted reductions elsewhere in the archive import them (`import Theorems.Thm_<name>`), and
 without them those reductions would point at text that exists only on the platform.
 
@@ -92,7 +96,7 @@ def render_open(r):
           f"- **Node:** `{name}`\n- **Status:** Open\n- **Theorem id:** `{r['theorem_id']}`\n"
           f"- **Source:** {(r.get('source') or '—').strip()}\n\n"
           f"{(r.get('natural_language_statement') or '').strip()}\n")
-    return {f"{name}.lean": lean, f"{name}.md": md}
+    return {f"{name}.lean.txt": lean, f"{name}.md": md}
 
 
 # ---------------------------------------------------------------- API
@@ -278,7 +282,7 @@ Do not edit rows by hand: change the priorities file or port a result, then reru
 Two tiers.
 
 - **Archive** — `archive/prove2me/`: every accepted submission, verbatim from the
-  platform apart from redacted comments. Not built; see the README there.
+  platform apart from redacted comments, stored as `.lean.txt`. Not built; see the README there.
 - **Library** — `Diaz/`: results ported to compile against this repository's pinned
   Mathlib, checked by CI. This checklist tracks it.
 
@@ -352,7 +356,7 @@ def main():
             if not content:
                 no_proof.append(r["theorem_name"] + " (empty solution " + s["id"][:8] + ")"); continue
             clean = redact(content, pub_names, pub_labels)
-            fname = f"{r['theorem_name']}__{s['id'][:8]}.lean"
+            fname = f"{r['theorem_name']}__{s['id'][:8]}.lean.txt"
             entry = dict(theorem_name=r["theorem_name"], theorem_id=r["theorem_id"], submission_id=s["id"],
                          status=s["status"], submitted_by=s.get("username"), created_at=s["created_at"],
                          file=fname, bytes=len(content),

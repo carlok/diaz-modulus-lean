@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.rank_one_config_separation`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.rank_one_config_separation__487e00be.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.rank_one_config_separation__487e00be.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

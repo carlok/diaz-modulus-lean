@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.rank_one_config_inverse_adjoin`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.rank_one_config_inverse_adjoin__9b5eac01.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.rank_one_config_inverse_adjoin__9b5eac01.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -167,7 +167,7 @@ this is a formalisation of its known proof.
   axiom. These 26 nodes take it as the explicit hypothesis `hME`, and the 32 nodes of "The multiplicity side, and
   `hME` itself" below prove it directly (`Diaz.multiplicityEstimateElem`); Th. 8.1 in general is not formalised. So
   Roy's theorem holds here with no hypothesis. On Prove2Me it is the published definition
-  `MultiplicityEstimateElem`, archived as `archive/prove2me/Def_MultiplicityEstimateElem.lean`.
+  `MultiplicityEstimateElem`, archived as `archive/prove2me/Def_MultiplicityEstimateElem.lean.txt`.
 - **The headline.** `DiazModulus.strong_six_exponentials` (milestone): under `hME`, for `x₁, x₂` and `y₁, y₂, y₃`
   free over Q̄, some `xᵢyⱼ` is not in `ℒ̃`. `DiazModulus.linear_subgroup_transcendence` (milestone) is DALAG Th. 11.21
   in the case d₀ ≤ n, under `hME`.
@@ -206,7 +206,7 @@ The 26 modules have 4,159 lines in `Diaz/Mirror/`; three are over 300: `interp_d
 finite level: inequalities between dimensions of boxes of polynomials, with no Hilbert polynomials. They are
 finite-level forms of DALAG Ch. 5 and 8 (chapter 8 is by D. Roy), all routine. The vocabulary is
 `Diaz/HilbertBox.lean`, the platform's definition `DiazHilbertBox` carried verbatim (archived as
-`archive/prove2me/Def_DiazHilbertBox.lean`): the Hilbert function `boxHilb F I T = dim_K image(F_T → S/I)` of a
+`archive/prove2me/Def_DiazHilbertBox.lean.txt`): the Hilbert function `boxHilb F I T = dim_K image(F_T → S/I)` of a
 filtration, the boxes, the torus ideal (YᵢZᵢ − 1)ᵢ, and the proposition `UnmixedHeight`.
 
 - **The hypothesis hU.** `UnmixedHeight S` is Macaulay's unmixedness in the form the chain consumes: for every weakly
@@ -262,7 +262,7 @@ DALAG Th. 8.1 for G = 𝔾ₐ^{A₀} × 𝔾ₘ^{A₁} over ℂ, written in coor
 that Th. 8.1 is a special case of Philippon 1986, Th. 2.1. The proof is that of DALAG §8.4 (chapter 8 is by D. Roy),
 at finite level and through elementary arguments. The theorem is classical, and this is a formalisation of its known
 proof. The vocabulary is `Diaz/Multiplicity.lean`, the platform's definition `DiazMultiplicity` carried verbatim
-(archived as `archive/prove2me/Def_DiazMultiplicity.lean`): the group `TorusGroup`, its invariant derivations
+(archived as `archive/prove2me/Def_DiazMultiplicity.lean.txt`): the group `TorusGroup`, its invariant derivations
 `torusDeriv`, the translations `torusTransl`, the ideal `torusVanishing S` of a set of points and the zero set
 `torusZero I` of an ideal, the stabiliser `torusStab`, and the section ideals and obstruction spans of DALAG §8.4.1.
 

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Schanuel.baker_linear_forms_in_logarithms`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Schanuel.baker_linear_forms_in_logarithms__1d2c47ee.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Schanuel.baker_linear_forms_in_logarithms__1d2c47ee.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

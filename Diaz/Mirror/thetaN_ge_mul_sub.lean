@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.thetaN_ge_mul_sub`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.thetaN_ge_mul_sub__f225fc3d.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.thetaN_ge_mul_sub__f225fc3d.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

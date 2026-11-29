@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.diaz_of_strong_five_exponentials`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.diaz_of_strong_five_exponentials__5a810def.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.diaz_of_strong_five_exponentials__5a810def.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

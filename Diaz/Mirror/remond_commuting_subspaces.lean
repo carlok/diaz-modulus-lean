@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.remond_commuting_subspaces`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.remond_commuting_subspaces__2c5a086b.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.remond_commuting_subspaces__2c5a086b.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

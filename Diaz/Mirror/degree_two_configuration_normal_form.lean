@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.degree_two_configuration_normal_form`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.degree_two_configuration_normal_form__f3c2289f.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.degree_two_configuration_normal_form__f3c2289f.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

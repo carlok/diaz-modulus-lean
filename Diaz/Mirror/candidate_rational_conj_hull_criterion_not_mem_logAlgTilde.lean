@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.candidate_rational_conj_hull_criterion_not_mem_logAlgTilde`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.candidate_rational_conj_hull_criterion_not_mem_logAlgTilde__d0664da0.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.candidate_rational_conj_hull_criterion_not_mem_logAlgTilde__d0664da0.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

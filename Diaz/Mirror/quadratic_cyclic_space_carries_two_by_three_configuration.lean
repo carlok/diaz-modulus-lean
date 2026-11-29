@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.quadratic_cyclic_space_carries_two_by_three_configuration`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.quadratic_cyclic_space_carries_two_by_three_configuration__9bd8f068.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.quadratic_cyclic_space_carries_two_by_three_configuration__9bd8f068.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

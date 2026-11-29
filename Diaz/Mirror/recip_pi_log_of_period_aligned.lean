@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.recip_pi_log_of_period_aligned`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.recip_pi_log_of_period_aligned__2e41ba37.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.recip_pi_log_of_period_aligned__2e41ba37.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

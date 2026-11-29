@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.iteratedDeriv_det_eq_sum`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.iteratedDeriv_det_eq_sum__dcac64fe.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.iteratedDeriv_det_eq_sum__dcac64fe.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

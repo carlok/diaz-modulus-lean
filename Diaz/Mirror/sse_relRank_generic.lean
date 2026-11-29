@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.sse_relRank_generic`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.sse_relRank_generic__7bcb44d6.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.sse_relRank_generic__7bcb44d6.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

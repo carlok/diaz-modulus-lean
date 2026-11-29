@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.roy_theorem_five_dmin`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.roy_theorem_five_dmin__7692f10e.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.roy_theorem_five_dmin__7692f10e.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

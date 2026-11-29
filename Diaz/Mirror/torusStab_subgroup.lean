@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.torusStab_subgroup`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.torusStab_subgroup__224cdfef.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.torusStab_subgroup__224cdfef.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

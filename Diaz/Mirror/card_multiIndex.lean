@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.card_multiIndex`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.card_multiIndex__17c2296c.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.card_multiIndex__17c2296c.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

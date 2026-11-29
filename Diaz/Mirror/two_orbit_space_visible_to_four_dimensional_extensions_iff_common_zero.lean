@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.two_orbit_space_visible_to_four_dimensional_extensions_iff_common_zero`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.two_orbit_space_visible_to_four_dimensional_extensions_iff_common_zero__59aa2aba.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.two_orbit_space_visible_to_four_dimensional_extensions_iff_common_zero__59aa2aba.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

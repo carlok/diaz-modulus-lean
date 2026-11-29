@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.qbar_matrix_fin_two_eigen_or_jordan`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.qbar_matrix_fin_two_eigen_or_jordan__e0c7ec5b.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.qbar_matrix_fin_two_eigen_or_jordan__e0c7ec5b.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.diaz_2007_cor6`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.diaz_2007_cor6__11b9d9f1.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.diaz_2007_cor6__11b9d9f1.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 Names and spellings that changed between the platform's Mathlib revision and the one
 pinned here were updated to match, and proof steps that became no-ops there were

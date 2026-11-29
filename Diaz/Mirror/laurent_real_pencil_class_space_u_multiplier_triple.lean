@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.laurent_real_pencil_class_space_u_multiplier_triple`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.laurent_real_pencil_class_space_u_multiplier_triple__aad9b506.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.laurent_real_pencil_class_space_u_multiplier_triple__aad9b506.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

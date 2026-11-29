@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.five_point_sumset_rigid`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.five_point_sumset_rigid__354766a1.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.five_point_sumset_rigid__354766a1.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

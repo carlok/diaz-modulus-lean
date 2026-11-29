@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Diaz.power_support_sumfree`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Diaz.power_support_sumfree__c519833e.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Diaz.power_support_sumfree__c519833e.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

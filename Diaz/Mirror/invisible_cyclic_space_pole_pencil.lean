@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.invisible_cyclic_space_pole_pencil`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.invisible_cyclic_space_pole_pencil__6f1a5589.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.invisible_cyclic_space_pole_pencil__6f1a5589.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

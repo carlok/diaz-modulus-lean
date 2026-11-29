@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.candidate_qbar_independent_one_u_conj`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.candidate_qbar_independent_one_u_conj__f645cc1c.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.candidate_qbar_independent_one_u_conj__f645cc1c.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

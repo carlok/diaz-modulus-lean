@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Transcendence.exists_irreducible_factor_cofactor_bound`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Transcendence.exists_irreducible_factor_cofactor_bound__dad2ad0a.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Transcendence.exists_irreducible_factor_cofactor_bound__dad2ad0a.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

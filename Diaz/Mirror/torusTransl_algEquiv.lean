@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.torusTransl_algEquiv`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.torusTransl_algEquiv__6ac9077e.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.torusTransl_algEquiv__6ac9077e.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

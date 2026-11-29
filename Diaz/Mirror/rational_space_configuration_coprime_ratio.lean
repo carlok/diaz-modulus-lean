@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.rational_space_configuration_coprime_ratio`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.rational_space_configuration_coprime_ratio__414886de.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.rational_space_configuration_coprime_ratio__414886de.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

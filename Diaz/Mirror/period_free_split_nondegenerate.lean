@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.period_free_split_nondegenerate`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.period_free_split_nondegenerate__afdf1f9e.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.period_free_split_nondegenerate__afdf1f9e.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

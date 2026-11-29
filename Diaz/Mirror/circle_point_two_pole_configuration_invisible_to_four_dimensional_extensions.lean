@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.circle_point_two_pole_configuration_invisible_to_four_dimensional_extensions`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.circle_point_two_pole_configuration_invisible_to_four_dimensional_extensions__f6df3947.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.circle_point_two_pole_configuration_invisible_to_four_dimensional_extensions__f6df3947.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

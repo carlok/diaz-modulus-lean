@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.eval_eq_zero_of_sum_mul_char`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.eval_eq_zero_of_sum_mul_char__ec6ee579.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.eval_eq_zero_of_sum_mul_char__ec6ee579.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

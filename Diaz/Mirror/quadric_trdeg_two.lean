@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Diaz.quadric_trdeg_two`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Diaz.quadric_trdeg_two__f3bad266.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Diaz.quadric_trdeg_two__f3bad266.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

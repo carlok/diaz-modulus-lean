@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.recip_pi_or_pi_cube`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.recip_pi_or_pi_cube__4ad3f260.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.recip_pi_or_pi_cube__4ad3f260.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

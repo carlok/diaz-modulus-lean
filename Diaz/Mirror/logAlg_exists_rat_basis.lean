@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.logAlg_exists_rat_basis`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.logAlg_exists_rat_basis__8741cc27.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.logAlg_exists_rat_basis__8741cc27.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

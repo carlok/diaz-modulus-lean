@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.strong_six_exponentials_iff_quotient_form`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.strong_six_exponentials_iff_quotient_form__22a00cf3.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.strong_six_exponentials_iff_quotient_form__22a00cf3.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

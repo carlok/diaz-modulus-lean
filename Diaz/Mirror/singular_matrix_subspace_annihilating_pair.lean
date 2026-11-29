@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Transcendence.singular_matrix_subspace_annihilating_pair`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Transcendence.singular_matrix_subspace_annihilating_pair__d72dec22.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Transcendence.singular_matrix_subspace_annihilating_pair__d72dec22.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

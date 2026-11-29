@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Diaz.two_failures_give_algebraic_log_product`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Diaz.two_failures_give_algebraic_log_product__cf34d064.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Diaz.two_failures_give_algebraic_log_product__cf34d064.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

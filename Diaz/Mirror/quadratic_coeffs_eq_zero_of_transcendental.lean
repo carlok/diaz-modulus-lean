@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Transcendence.quadratic_coeffs_eq_zero_of_transcendental`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Transcendence.quadratic_coeffs_eq_zero_of_transcendental__750283d2.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Transcendence.quadratic_coeffs_eq_zero_of_transcendental__750283d2.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

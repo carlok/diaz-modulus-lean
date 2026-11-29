@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.nongeneric_rational_modulus_orbit`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.nongeneric_rational_modulus_orbit__dac2aefe.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.nongeneric_rational_modulus_orbit__dac2aefe.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

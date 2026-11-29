@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.transcendental_add_mul_add_mul_conj`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.transcendental_add_mul_add_mul_conj__e40449fc.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.transcendental_add_mul_add_mul_conj__e40449fc.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

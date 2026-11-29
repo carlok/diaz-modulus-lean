@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.invisible_cyclic_space_u_multiplier_space_eq`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.invisible_cyclic_space_u_multiplier_space_eq__19b13eab.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.invisible_cyclic_space_u_multiplier_space_eq__19b13eab.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 Names and spellings that changed between the platform's Mathlib revision and the one
 pinned here were updated to match, and proof steps that became no-ops there were

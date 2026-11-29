@@ -4,7 +4,7 @@ Mirrored from Prove2Me: `DiazModulus.normSq_of_modulus_conjecture`.
 Proof by the Prove2Me contributor Nickrobbins95, credited in the README.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.normSq_of_modulus_conjecture__fde85ba6.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.normSq_of_modulus_conjecture__fde85ba6.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

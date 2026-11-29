@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.generic_no_strong_six_exp_configuration`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.generic_no_strong_six_exp_configuration__3b512588.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.generic_no_strong_six_exp_configuration__3b512588.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

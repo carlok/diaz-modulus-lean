@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Diaz.equal_real_parts`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Diaz.equal_real_parts__a1f145dc.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Diaz.equal_real_parts__a1f145dc.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.quadratic_fraction_extension_visible_element_mem_of_common_zero`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.quadratic_fraction_extension_visible_element_mem_of_common_zero__29aa52f3.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.quadratic_fraction_extension_visible_element_mem_of_common_zero__29aa52f3.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

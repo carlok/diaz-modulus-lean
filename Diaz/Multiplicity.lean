@@ -3,7 +3,7 @@
 
 Mirrored from Prove2Me: the definition `DiazMultiplicity` (theorem id
 `453f5f87-5764-4c90-b904-5179b84b088c`), archived verbatim as
-`archive/prove2me/Def_DiazMultiplicity.lean`. Only the imports and the namespace were
+`archive/prove2me/Def_DiazMultiplicity.lean.txt`. Only the imports and the namespace were
 rewritten (`DiazModulus` to `Diaz`); the definitions and lemmas are the platform's, byte for byte.
 
 It is the vocabulary of round C1.3, the multiplicity side of the elementary multiplicity

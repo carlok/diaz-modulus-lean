@@ -47,8 +47,8 @@ Lean 4.36.0, Mathlib v4.36.0.
 
 - `docs/` — the documentation, linked from "Contents" above.
 - `Diaz/` — the Lean library. Everything here builds in CI.
-- `archive/prove2me/` — every accepted Prove2Me proof for this mission, verbatim, not built.
-- `archive/local/` — proofs written for the mission and never published on the platform, not built.
+- `archive/prove2me/` — every accepted Prove2Me proof for this mission, verbatim, not built, stored as `.lean.txt`.
+- `archive/local/` — proofs written for the mission and never published on the platform, not built, stored as `.lean.txt`.
 - `MIRROR_CHECKLIST.md` — which Prove2Me results are already in `Diaz/`. The goal is all of them, and it is met: the count is at the top of this README. It includes the four `Schanuel.*` results
   proved for the mission (six exponentials, Hermite–Lindemann, Lindemann–Weierstrass,
   Gelfond–Schneider) and `e_pi_transcendence`, another contributor's node closed with

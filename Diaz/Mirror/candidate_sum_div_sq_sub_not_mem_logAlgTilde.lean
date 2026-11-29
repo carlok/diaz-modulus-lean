@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.candidate_sum_div_sq_sub_not_mem_logAlgTilde`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.candidate_sum_div_sq_sub_not_mem_logAlgTilde__8a99840e.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.candidate_sum_div_sq_sub_not_mem_logAlgTilde__8a99840e.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

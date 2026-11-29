@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.conj_equivariant_degree_one_space_eq_real_pencil_space`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.conj_equivariant_degree_one_space_eq_real_pencil_space__9369ca0c.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.conj_equivariant_degree_one_space_eq_real_pencil_space__9369ca0c.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.algebraic_modulus_log_multiplier_rational_of_sfe`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.algebraic_modulus_log_multiplier_rational_of_sfe__149affac.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.algebraic_modulus_log_multiplier_rational_of_sfe__149affac.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

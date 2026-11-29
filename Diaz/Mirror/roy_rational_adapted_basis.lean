@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.roy_rational_adapted_basis`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.roy_rational_adapted_basis__4de6e3c1.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.roy_rational_adapted_basis__4de6e3c1.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

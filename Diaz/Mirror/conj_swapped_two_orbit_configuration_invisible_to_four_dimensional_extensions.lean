@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.conj_swapped_two_orbit_configuration_invisible_to_four_dimensional_extensions`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.conj_swapped_two_orbit_configuration_invisible_to_four_dimensional_extensions__c55512bb.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.conj_swapped_two_orbit_configuration_invisible_to_four_dimensional_extensions__c55512bb.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.quadratic_eq_zero_of_not_mem_Qbar`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.quadratic_eq_zero_of_not_mem_Qbar__ae85d7f5.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.quadratic_eq_zero_of_not_mem_Qbar__ae85d7f5.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

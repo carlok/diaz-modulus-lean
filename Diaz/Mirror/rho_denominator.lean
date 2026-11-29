@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `GelfondSchneider.rho_denominator`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/GelfondSchneider.rho_denominator__28fd5885.lean`. Statement and proof are the platform's; only
+`archive/prove2me/GelfondSchneider.rho_denominator__28fd5885.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

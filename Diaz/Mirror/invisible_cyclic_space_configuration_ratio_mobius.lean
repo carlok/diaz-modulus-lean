@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.invisible_cyclic_space_configuration_ratio_mobius`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.invisible_cyclic_space_configuration_ratio_mobius__640a7158.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.invisible_cyclic_space_configuration_ratio_mobius__640a7158.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.logAlg_adjoin_circle_point_hermite_lindemann_gelfond_schneider`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.logAlg_adjoin_circle_point_hermite_lindemann_gelfond_schneider__ab327c5d.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.logAlg_adjoin_circle_point_hermite_lindemann_gelfond_schneider__ab327c5d.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

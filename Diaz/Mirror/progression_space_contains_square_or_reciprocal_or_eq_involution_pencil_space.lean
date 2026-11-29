@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.progression_space_contains_square_or_reciprocal_or_eq_involution_pencil_space`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.progression_space_contains_square_or_reciprocal_or_eq_involution_pencil_space__d5639c59.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.progression_space_contains_square_or_reciprocal_or_eq_involution_pencil_space__d5639c59.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

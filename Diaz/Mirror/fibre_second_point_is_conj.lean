@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Diaz.fibre_second_point_is_conj`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Diaz.fibre_second_point_is_conj__287dc84f.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Diaz.fibre_second_point_is_conj__287dc84f.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

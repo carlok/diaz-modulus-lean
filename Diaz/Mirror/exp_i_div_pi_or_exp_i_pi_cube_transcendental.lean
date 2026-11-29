@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.exp_i_div_pi_or_exp_i_pi_cube_transcendental`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.exp_i_div_pi_or_exp_i_pi_cube_transcendental__a9337528.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.exp_i_div_pi_or_exp_i_pi_cube_transcendental__a9337528.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

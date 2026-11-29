@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.laurent_conj_hull_without_polynomial_part_configuration_classes`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.laurent_conj_hull_without_polynomial_part_configuration_classes__00b573e5.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.laurent_conj_hull_without_polynomial_part_configuration_classes__00b573e5.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Diaz.conj_stable_line_generator`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Diaz.conj_stable_line_generator__191d4008.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Diaz.conj_stable_line_generator__191d4008.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

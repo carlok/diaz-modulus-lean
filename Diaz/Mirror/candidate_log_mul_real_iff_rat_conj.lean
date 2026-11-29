@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.candidate_log_mul_real_iff_rat_conj`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.candidate_log_mul_real_iff_rat_conj__4ede0a1c.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.candidate_log_mul_real_iff_rat_conj__4ede0a1c.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

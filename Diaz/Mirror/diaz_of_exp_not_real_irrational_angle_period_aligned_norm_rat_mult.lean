@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.diaz_of_exp_not_real_irrational_angle_period_aligned_norm_rat_mult`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.diaz_of_exp_not_real_irrational_angle_period_aligned_norm_rat_mult__f2dfa381.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.diaz_of_exp_not_real_irrational_angle_period_aligned_norm_rat_mult__f2dfa381.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

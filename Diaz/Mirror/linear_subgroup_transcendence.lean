@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.linear_subgroup_transcendence`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.linear_subgroup_transcendence__f2cf282b.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.linear_subgroup_transcendence__f2cf282b.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

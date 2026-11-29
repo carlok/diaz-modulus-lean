@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `FourExp.auxiliary_function_alg`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/FourExp.auxiliary_function_alg__c7acbecd.lean`. Statement and proof are the platform's; only
+`archive/prove2me/FourExp.auxiliary_function_alg__c7acbecd.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

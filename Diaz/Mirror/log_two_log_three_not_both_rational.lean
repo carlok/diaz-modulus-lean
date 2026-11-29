@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.log_two_log_three_not_both_rational`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.log_two_log_three_not_both_rational__c20455c1.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.log_two_log_three_not_both_rational__c20455c1.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

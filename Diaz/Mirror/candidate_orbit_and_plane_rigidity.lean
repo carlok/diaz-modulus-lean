@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.candidate_orbit_and_plane_rigidity`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.candidate_orbit_and_plane_rigidity__7e5d1c32.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.candidate_orbit_and_plane_rigidity__7e5d1c32.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

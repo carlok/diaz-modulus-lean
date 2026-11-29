@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.conj_stable_invisible_quadratic_space_conj_ratio_mobius`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.conj_stable_invisible_quadratic_space_conj_ratio_mobius__0154ea56.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.conj_stable_invisible_quadratic_space_conj_ratio_mobius__0154ea56.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

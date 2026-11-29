@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.recip_pi_log_of_torsion_rational_modulus`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.recip_pi_log_of_torsion_rational_modulus__d3bc9123.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.recip_pi_log_of_torsion_rational_modulus__d3bc9123.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

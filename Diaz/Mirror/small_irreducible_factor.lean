@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `FourExp.small_irreducible_factor`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/FourExp.small_irreducible_factor__5b3d2c39.lean`. Statement and proof are the platform's; only
+`archive/prove2me/FourExp.small_irreducible_factor__5b3d2c39.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

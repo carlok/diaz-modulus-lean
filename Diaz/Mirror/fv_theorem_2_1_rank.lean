@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.fv_theorem_2_1_rank`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.fv_theorem_2_1_rank__f41bb988.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.fv_theorem_2_1_rank__f41bb988.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Diaz.quadratic_algebra_distance`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Diaz.quadratic_algebra_distance__b742c757.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Diaz.quadratic_algebra_distance__b742c757.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

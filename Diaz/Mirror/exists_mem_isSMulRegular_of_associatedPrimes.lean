@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.exists_mem_isSMulRegular_of_associatedPrimes`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.exists_mem_isSMulRegular_of_associatedPrimes__b03cf9f6.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.exists_mem_isSMulRegular_of_associatedPrimes__b03cf9f6.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

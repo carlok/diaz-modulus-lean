@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.two_pow_pi_or_three_pow_pi_transcendental`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.two_pow_pi_or_three_pow_pi_transcendental__ce1ba4f4.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.two_pow_pi_or_three_pow_pi_transcendental__ce1ba4f4.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.logAlg_adjoin_circle_point_trdeg_le_one_hyperbola_case`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.logAlg_adjoin_circle_point_trdeg_le_one_hyperbola_case__37fbad37.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.logAlg_adjoin_circle_point_trdeg_le_one_hyperbola_case__37fbad37.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

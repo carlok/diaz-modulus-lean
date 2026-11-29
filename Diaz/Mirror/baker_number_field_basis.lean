@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Transcendence.baker_number_field_basis`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Transcendence.baker_number_field_basis__500a0288.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Transcendence.baker_number_field_basis__500a0288.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

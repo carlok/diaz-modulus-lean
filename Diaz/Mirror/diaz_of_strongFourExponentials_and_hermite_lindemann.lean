@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.diaz_of_strongFourExponentials_and_hermite_lindemann`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.diaz_of_strongFourExponentials_and_hermite_lindemann__9f0385db.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.diaz_of_strongFourExponentials_and_hermite_lindemann__9f0385db.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

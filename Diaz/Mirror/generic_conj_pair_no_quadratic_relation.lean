@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.generic_conj_pair_no_quadratic_relation`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.generic_conj_pair_no_quadratic_relation__74406b6d.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.generic_conj_pair_no_quadratic_relation__74406b6d.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

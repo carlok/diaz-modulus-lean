@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.four_pow_hull_no_two_by_three`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.four_pow_hull_no_two_by_three__3bd558fe.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.four_pow_hull_no_two_by_three__3bd558fe.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

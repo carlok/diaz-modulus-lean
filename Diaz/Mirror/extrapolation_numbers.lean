@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `FourExp.extrapolation_numbers`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/FourExp.extrapolation_numbers__4a95e926.lean`. Statement and proof are the platform's; only
+`archive/prove2me/FourExp.extrapolation_numbers__4a95e926.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

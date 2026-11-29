@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Diaz.padic_conjugate_planes`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Diaz.padic_conjugate_planes__ce4d5028.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Diaz.padic_conjugate_planes__ce4d5028.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

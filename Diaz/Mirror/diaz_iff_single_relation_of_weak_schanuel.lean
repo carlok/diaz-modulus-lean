@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.diaz_iff_single_relation_of_weak_schanuel`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.diaz_iff_single_relation_of_weak_schanuel__d3660277.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.diaz_iff_single_relation_of_weak_schanuel__d3660277.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

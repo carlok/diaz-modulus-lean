@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.card_le_height_add_of_ringKrullDim_quotient_le`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.card_le_height_add_of_ringKrullDim_quotient_le__a2f1d4f0.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.card_le_height_add_of_ringKrullDim_quotient_le__a2f1d4f0.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 Names and spellings that changed between the platform's Mathlib revision and the one
 pinned here were updated to match, and proof steps that became no-ops there were

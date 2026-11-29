@@ -13,7 +13,7 @@ their sources, so every change made to it can be read and re-checked.
 ```bash
 ./fetch_upstream.sh upstream          # sparse clone of the fork at the pinned commit
 python3 assemble.py upstream out.lean # out.lean is byte-identical to the archived submission
-cmp out.lean ../../archive/prove2me/Schanuel.gelfond_schneider__129e4463.lean
+cmp out.lean ../../archive/prove2me/Schanuel.gelfond_schneider__129e4463.lean.txt
 ```
 
 ## What `assemble.py` changes

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.candidate_laurent_conj_hull_class_not_mem_logAlgTilde`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.candidate_laurent_conj_hull_class_not_mem_logAlgTilde__d9dfad71.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.candidate_laurent_conj_hull_class_not_mem_logAlgTilde__d9dfad71.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.circle_point_config_constant_matrix_det_ne_zero`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.circle_point_config_constant_matrix_det_ne_zero__34ba373f.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.circle_point_config_constant_matrix_det_ne_zero__34ba373f.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

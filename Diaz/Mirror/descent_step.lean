@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `SX.descent_step`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/SX.descent_step__bec25c95.lean`. Statement and proof are the platform's; only
+`archive/prove2me/SX.descent_step__bec25c95.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

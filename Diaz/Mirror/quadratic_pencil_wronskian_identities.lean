@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.quadratic_pencil_wronskian_identities`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.quadratic_pencil_wronskian_identities__8e57b80b.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.quadratic_pencil_wronskian_identities__8e57b80b.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

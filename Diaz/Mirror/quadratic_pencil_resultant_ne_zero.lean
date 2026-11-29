@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.quadratic_pencil_resultant_ne_zero`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.quadratic_pencil_resultant_ne_zero__7ba59854.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.quadratic_pencil_resultant_ne_zero__7ba59854.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 Names and spellings that changed between the platform's Mathlib revision and the one
 pinned here were updated to match, and proof steps that became no-ops there were

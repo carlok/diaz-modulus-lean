@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.diaz_2007_qr2_of_trdeg_one`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.diaz_2007_qr2_of_trdeg_one__ac57f45c.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.diaz_2007_qr2_of_trdeg_one__ac57f45c.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

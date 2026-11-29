@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `e_pi_transcendence`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/e_pi_transcendence__fd9af761.lean`. Statement and proof are the platform's; only
+`archive/prove2me/e_pi_transcendence__fd9af761.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

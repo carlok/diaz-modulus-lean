@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.mobius_ratio_configuration_u_multiplier_triple`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.mobius_ratio_configuration_u_multiplier_triple__07d4f821.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.mobius_ratio_configuration_u_multiplier_triple__07d4f821.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.fischler_linear_pow_prod_mem`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.fischler_linear_pow_prod_mem__8199b444.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.fischler_linear_pow_prod_mem__8199b444.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

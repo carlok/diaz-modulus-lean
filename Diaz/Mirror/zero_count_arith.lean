@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `FourExp.zero_count_arith`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/FourExp.zero_count_arith__5f5f312e.lean`. Statement and proof are the platform's; only
+`archive/prove2me/FourExp.zero_count_arith__5f5f312e.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

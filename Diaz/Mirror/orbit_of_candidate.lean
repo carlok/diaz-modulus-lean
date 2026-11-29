@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Diaz.orbit_of_candidate`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Diaz.orbit_of_candidate__bf6a6436.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Diaz.orbit_of_candidate__bf6a6436.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

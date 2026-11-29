@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.four_exp_barrier_of_no_quadratic_relation`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.four_exp_barrier_of_no_quadratic_relation__32650aad.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.four_exp_barrier_of_no_quadratic_relation__32650aad.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

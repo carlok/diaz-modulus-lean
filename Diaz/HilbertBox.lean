@@ -3,7 +3,7 @@
 
 Mirrored from Prove2Me: the definition `DiazHilbertBox` (theorem id
 `7d734b18-096d-492f-9219-32d4489bc1bc`), archived verbatim as
-`archive/prove2me/Def_DiazHilbertBox.lean`. Only the import and the namespace were
+`archive/prove2me/Def_DiazHilbertBox.lean.txt`. Only the import and the namespace were
 rewritten (`DiazModulus` to `Diaz`); the definitions and lemmas are the platform's, byte for byte.
 
 It is the vocabulary of round C1.1, the finite-level Hilbert-function layer of the elementary

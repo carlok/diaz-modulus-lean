@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.theorem_D_barrier`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.theorem_D_barrier__8d6f5d8a.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.theorem_D_barrier__8d6f5d8a.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

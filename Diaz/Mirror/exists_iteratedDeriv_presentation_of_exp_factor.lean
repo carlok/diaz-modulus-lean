@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `FourExp.exists_iteratedDeriv_presentation_of_exp_factor`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/FourExp.exists_iteratedDeriv_presentation_of_exp_factor__64e66694.lean`. Statement and proof are the platform's; only
+`archive/prove2me/FourExp.exists_iteratedDeriv_presentation_of_exp_factor__64e66694.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.configuration_ratio_quadratic_of_not_degree_one`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.configuration_ratio_quadratic_of_not_degree_one__22b31611.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.configuration_ratio_quadratic_of_not_degree_one__22b31611.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

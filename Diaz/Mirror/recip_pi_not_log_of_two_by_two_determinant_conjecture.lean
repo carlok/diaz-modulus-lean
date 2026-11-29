@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.recip_pi_not_log_of_two_by_two_determinant_conjecture`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.recip_pi_not_log_of_two_by_two_determinant_conjecture__d4b2d63d.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.recip_pi_not_log_of_two_by_two_determinant_conjecture__d4b2d63d.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

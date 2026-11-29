@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.conj_eq_norm_sq_div`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.conj_eq_norm_sq_div__0a869173.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.conj_eq_norm_sq_div__0a869173.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

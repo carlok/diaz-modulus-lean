@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Diaz.locus_stable`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Diaz.locus_stable__fc6ee23f.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Diaz.locus_stable__fc6ee23f.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

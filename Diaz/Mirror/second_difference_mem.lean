@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Diaz.second_difference_mem`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Diaz.second_difference_mem__87d22de2.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Diaz.second_difference_mem__87d22de2.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

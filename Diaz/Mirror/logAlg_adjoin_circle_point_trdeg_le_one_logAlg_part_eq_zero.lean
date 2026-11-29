@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.logAlg_adjoin_circle_point_trdeg_le_one_logAlg_part_eq_zero`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.logAlg_adjoin_circle_point_trdeg_le_one_logAlg_part_eq_zero__4113785c.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.logAlg_adjoin_circle_point_trdeg_le_one_logAlg_part_eq_zero__4113785c.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

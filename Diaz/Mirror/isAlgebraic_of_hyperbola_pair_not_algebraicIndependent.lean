@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.isAlgebraic_of_hyperbola_pair_not_algebraicIndependent`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.isAlgebraic_of_hyperbola_pair_not_algebraicIndependent__29e88ab9.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.isAlgebraic_of_hyperbola_pair_not_algebraicIndependent__29e88ab9.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

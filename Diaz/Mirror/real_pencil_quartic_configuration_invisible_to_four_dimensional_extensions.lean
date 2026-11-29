@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.real_pencil_quartic_configuration_invisible_to_four_dimensional_extensions`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.real_pencil_quartic_configuration_invisible_to_four_dimensional_extensions__e99e997a.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.real_pencil_quartic_configuration_invisible_to_four_dimensional_extensions__e99e997a.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

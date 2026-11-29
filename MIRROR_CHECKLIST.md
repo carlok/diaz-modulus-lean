@@ -8,7 +8,7 @@ Do not edit rows by hand: change the priorities file or port a result, then reru
 Two tiers.
 
 - **Archive** — `archive/prove2me/`: every accepted submission, verbatim from the
-  platform apart from redacted comments. Not built; see the README there.
+  platform apart from redacted comments, stored as `.lean.txt`. Not built; see the README there.
 - **Library** — `Diaz/`: results ported to compile against this repository's pinned
   Mathlib, checked by CI. This checklist tracks it.
 

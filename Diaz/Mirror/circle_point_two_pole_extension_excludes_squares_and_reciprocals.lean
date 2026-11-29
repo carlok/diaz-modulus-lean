@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.circle_point_two_pole_extension_excludes_squares_and_reciprocals`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.circle_point_two_pole_extension_excludes_squares_and_reciprocals__c992e7c0.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.circle_point_two_pole_extension_excludes_squares_and_reciprocals__c992e7c0.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.candidate_two_by_two_config_entry_not_mem_span_logAlg`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.candidate_two_by_two_config_entry_not_mem_span_logAlg__d0ef61c8.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.candidate_two_by_two_config_entry_not_mem_span_logAlg__d0ef61c8.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

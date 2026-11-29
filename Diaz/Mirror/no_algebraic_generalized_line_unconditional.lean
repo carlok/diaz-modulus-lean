@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.no_algebraic_generalized_line_unconditional`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.no_algebraic_generalized_line_unconditional__b090c529.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.no_algebraic_generalized_line_unconditional__b090c529.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

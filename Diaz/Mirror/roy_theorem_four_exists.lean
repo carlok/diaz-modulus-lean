@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.roy_theorem_four_exists`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.roy_theorem_four_exists__37e1ad4f.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.roy_theorem_four_exists__37e1ad4f.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

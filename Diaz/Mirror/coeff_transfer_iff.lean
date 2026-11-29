@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Diaz.coeff_transfer_iff`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Diaz.coeff_transfer_iff__ed698637.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Diaz.coeff_transfer_iff__ed698637.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

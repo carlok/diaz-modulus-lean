@@ -4,7 +4,7 @@ Mirrored from Prove2Me: `DiazModulus.s0_rat_scale_mem`.
 Proof by the Prove2Me contributor Nickrobbins95, credited in the README.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.s0_rat_scale_mem__dc870d74.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.s0_rat_scale_mem__dc870d74.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

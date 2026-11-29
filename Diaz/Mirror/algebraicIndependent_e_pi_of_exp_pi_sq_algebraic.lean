@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.algebraicIndependent_e_pi_of_exp_pi_sq_algebraic`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.algebraicIndependent_e_pi_of_exp_pi_sq_algebraic__e65df4a7.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.algebraicIndependent_e_pi_of_exp_pi_sq_algebraic__e65df4a7.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

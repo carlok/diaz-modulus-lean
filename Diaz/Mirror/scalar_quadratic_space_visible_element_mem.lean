@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.scalar_quadratic_space_visible_element_mem`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.scalar_quadratic_space_visible_element_mem__d340a589.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.scalar_quadratic_space_visible_element_mem__d340a589.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

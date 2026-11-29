@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `GelfondSchneider.common_field`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/GelfondSchneider.common_field__4263f0e8.lean`. Statement and proof are the platform's; only
+`archive/prove2me/GelfondSchneider.common_field__4263f0e8.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

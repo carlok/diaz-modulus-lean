@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.power_pair_difference_count_iff`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.power_pair_difference_count_iff__ad497566.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.power_pair_difference_count_iff__ad497566.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

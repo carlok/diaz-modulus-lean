@@ -3,7 +3,7 @@
 
 Mirrored from Prove2Me: the definition `MultiplicityEstimateElem` (theorem id
 `06d76f73-85da-4674-abc8-c9200d75632e`), archived verbatim as
-`archive/prove2me/Def_MultiplicityEstimateElem.lean`. Only the import and the namespace were
+`archive/prove2me/Def_MultiplicityEstimateElem.lean.txt`. Only the import and the namespace were
 rewritten (`DiazModulus` to `Diaz`); the definition is the platform's, byte for byte.
 
 It is a proposition: the case `G⁻ = {e}` of the multiplicity estimate of DALAG Th. 8.1,

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.length_le_ringKrullDim_quotient_of_mem_associatedPrimes`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.length_le_ringKrullDim_quotient_of_mem_associatedPrimes__8d51a7bd.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.length_le_ringKrullDim_quotient_of_mem_associatedPrimes__8d51a7bd.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.generic_matrix_coefficient_barrier`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.generic_matrix_coefficient_barrier__5f184277.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.generic_matrix_coefficient_barrier__5f184277.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

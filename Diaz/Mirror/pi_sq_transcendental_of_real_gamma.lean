@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.pi_sq_transcendental_of_real_gamma`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.pi_sq_transcendental_of_real_gamma__5d673930.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.pi_sq_transcendental_of_real_gamma__5d673930.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

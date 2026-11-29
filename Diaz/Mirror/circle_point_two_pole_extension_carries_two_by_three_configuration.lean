@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.circle_point_two_pole_extension_carries_two_by_three_configuration`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.circle_point_two_pole_extension_carries_two_by_three_configuration__8596d31d.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.circle_point_two_pole_extension_carries_two_by_three_configuration__8596d31d.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 Names and spellings that changed between the platform's Mathlib revision and the one
 pinned here were updated to match, and proof steps that became no-ops there were

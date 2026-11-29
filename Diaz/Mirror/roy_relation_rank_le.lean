@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.roy_relation_rank_le`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.roy_relation_rank_le__cd9edf65.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.roy_relation_rank_le__cd9edf65.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.rational_conj_hull_two_by_three_configuration_iff`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.rational_conj_hull_two_by_three_configuration_iff__030f340a.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.rational_conj_hull_two_by_three_configuration_iff__030f340a.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 Names and spellings that changed between the platform's Mathlib revision and the one
 pinned here were updated to match, and proof steps that became no-ops there were

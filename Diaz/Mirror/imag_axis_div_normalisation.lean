@@ -4,7 +4,7 @@ Mirrored from Prove2Me: `DiazModulus.imag_axis_div_normalisation`.
 Proof by the Prove2Me contributor Nickrobbins95, credited in the README.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.imag_axis_div_normalisation__247dcd4a.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.imag_axis_div_normalisation__247dcd4a.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

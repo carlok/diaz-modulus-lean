@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.candidate_im_mem_pi_rat_of_weak_schanuel`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.candidate_im_mem_pi_rat_of_weak_schanuel__34ed427a.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.candidate_im_mem_pi_rat_of_weak_schanuel__34ed427a.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

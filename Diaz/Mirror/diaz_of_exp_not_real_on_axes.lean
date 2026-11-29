@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.diaz_of_exp_not_real_on_axes`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.diaz_of_exp_not_real_on_axes__809f9205.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.diaz_of_exp_not_real_on_axes__809f9205.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

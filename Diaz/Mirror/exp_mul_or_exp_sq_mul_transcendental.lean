@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.exp_mul_or_exp_sq_mul_transcendental`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.exp_mul_or_exp_sq_mul_transcendental__a09a6ab6.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.exp_mul_or_exp_sq_mul_transcendental__a09a6ab6.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

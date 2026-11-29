@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.fischler_lemma_6_1`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.fischler_lemma_6_1__61f61496.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.fischler_lemma_6_1__61f61496.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

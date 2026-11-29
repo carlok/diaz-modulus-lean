@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.power_pair_hull_two_by_three_iff`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.power_pair_hull_two_by_three_iff__984c95fb.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.power_pair_hull_two_by_three_iff__984c95fb.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.strong_six_exponentials_unconditional`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.strong_six_exponentials_unconditional__d5d6dd10.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.strong_six_exponentials_unconditional__d5d6dd10.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

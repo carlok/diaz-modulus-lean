@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.recip_pi_log_rational_line`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.recip_pi_log_rational_line__6655a686.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.recip_pi_log_rational_line__6655a686.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

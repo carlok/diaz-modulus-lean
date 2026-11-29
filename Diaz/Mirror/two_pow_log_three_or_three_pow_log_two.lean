@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.two_pow_log_three_or_three_pow_log_two`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.two_pow_log_three_or_three_pow_log_two__658994ad.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.two_pow_log_three_or_three_pow_log_two__658994ad.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

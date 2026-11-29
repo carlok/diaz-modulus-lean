@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `FourExp.height_dvd_le`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/FourExp.height_dvd_le__979da6ca.lean`. Statement and proof are the platform's; only
+`archive/prove2me/FourExp.height_dvd_le__979da6ca.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.generic_quadratic_relation_is_norm`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.generic_quadratic_relation_is_norm__0f4f491e.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.generic_quadratic_relation_is_norm__0f4f491e.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `DiazModulus.conj_stable_two_orbit_space`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/DiazModulus.conj_stable_two_orbit_space__6a182292.lean`. Statement and proof are the platform's; only
+`archive/prove2me/DiazModulus.conj_stable_two_orbit_space__6a182292.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module

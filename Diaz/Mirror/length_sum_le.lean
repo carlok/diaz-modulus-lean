@@ -2,7 +2,7 @@
 Mirrored from Prove2Me: `Transcendence.length_sum_le`.
 
 Ported mechanically from the accepted submission archived as
-`archive/prove2me/Transcendence.length_sum_le__33d1f23d.lean`. Statement and proof are the platform's; only
+`archive/prove2me/Transcendence.length_sum_le__33d1f23d.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
 -/
 module
