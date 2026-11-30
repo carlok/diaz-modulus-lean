@@ -40,7 +40,7 @@
 \title{The Diaz modulus conjecture: a machine-checked spine\\
 \large and the shape of its obstruction}
 \author{Carlo Perassi}
-\date{September 2026\\[2pt]\small Version 2.0, 29 November 2026}
+\date{September 2026\\[2pt]\small Version 2.1, 30 November 2026}
 
 \begin{document}
 \maketitle
@@ -393,9 +393,46 @@ Proposition~12.2~\cite[p.~424]{waldschmidt-book} rests: if $N$ has maximal rank 
 matrices over a field with more than $\operatorname{rank}N$ elements, and
 $PNQ=\left(\begin{smallmatrix}I_{r}&0\\0&0\end{smallmatrix}\right)$ with $P$ and $Q$ invertible, then for every
 $M\in T$ the entries of $PMQ$ with both indices greater than $r$ vanish, a zero block with the sizes of the
-correction~(C12) of Remark~\ref{rem:printed-corrections}. That second proof, for an infinite field, is not
-machine-checked; Proposition~12.2 is, for every field, by its first proof. These are routine formalisations of
-classical results.
+correction~(C12) of Remark~\ref{rem:printed-corrections}. Proposition~12.2 is machine-checked for every field by its
+first proof and, since version~2.1, by that second proof as well, over a field with more than
+$\operatorname{rank}N$ elements (below). These are routine formalisations of classical results.
+
+Since version 2.1 Lemmas~12.3 and~12.11 and Proposition~12.4 of~\cite{waldschmidt-book}, the second proof of its
+Proposition~12.2 and the boxed statement of its p.~427 are machine-checked as well, with no hypothesis, for fields
+$k\subseteq K$ as above. Lemma~12.3, as printed, for every $k$-vector subspace $E$ of $K$: $E$ is spanned by elements
+algebraically independent over $k$ if and only if elements of $E$ that are linearly independent over $k$ are
+algebraically independent over $k$, and if and only if every $x\in E$ is transcendental over $k(E')$ for every
+$k$-vector subspace $E'\subseteq E$ that does not contain $x$. The formal proof of the first implication goes through
+Proposition~12.13 for the span of $1$ and an algebraically independent family, in place of the printed count of
+transcendence degrees. Proposition~12.4, which~\cite[p.~422]{waldschmidt-book} credits to D.~Roy, as printed: if
+$x_{1},\dots,x_{n}\in K$ are linearly independent over $k$ and $E_{m}=kx_{1}+\dots+kx_{m}$, every matrix with entries
+in $E_{n}$ is equivalent over $k$ to a block matrix $(M_{ij})_{1\leq i,j\leq n+1}$ whose diagonal blocks $M_{ii}$,
+$i\leq n$, are square, with diagonal entries in $E_{n-i+1}$ and not in $E_{n-i}$ and other entries in $E_{n-i}$,
+whose blocks $M_{ij}$ and $M_{ji}$, $i<j$, have entries in $E_{n-i}$, and whose block $M_{n+1,n+1}$ is zero. The
+formal proof is the printed induction, with the correction~(C14), and it keeps the printed hypothesis that
+$x_{1},\dots,x_{n}$ are linearly independent, which that proof uses. The statement also holds without that
+hypothesis; that was checked by hand and is not formalised. The second proof of
+Proposition~12.2~\cite[p.~424]{waldschmidt-book}, in the form it gives: if $x_{1},\dots,x_{n}\in K$ are
+algebraically independent over $k$, $M=\sum_{i}x_{i}M_{i}$ with matrices $M_{i}$ over $k$, and $r$ is the largest
+rank of a matrix in the span of the $M_{i}$ over $k$, then $M$ is equivalent over $k$ to
+$\left(\begin{smallmatrix}A&B\\C&0\end{smallmatrix}\right)$ with $A$ regular of size $r\times r$, whenever $k$ has
+more than $r$ elements; the print assumes $k$ infinite. The proof goes through the matrix form of
+Proposition~12.5 above. The first proof gives some regular block $A$; this one fixes its size as that largest rank.
+The boxed statement of~\cite[p.~427]{waldschmidt-book}: if $E$ has the block property, every matrix with entries in
+$E$ has rank at least half its structural rank over $k$; the remark before it is read as in~(C11), and so read it is
+a step of the formal proof. Lemma~12.11 of~\cite{waldschmidt-book}, over any commutative ring: a matrix whose entries
+are bilinear forms in $X_{0},\dots,X_{S}$ and $Y_{0},\dots,Y_{T}$ is a product $AB$ of a matrix $A$ of linear forms
+in the $X_{s}$ by a matrix $B$ of linear forms in the $Y_{t}$, the size between them being left open, as in~(C13).
+So every numbered statement of~\cite[\S12.1]{waldschmidt-book} that has a printed proof is machine-checked
+(Lemma~12.12 as the case $C=-A$, $D=0$ of Mathlib's Schur complement formula
+$\det\left(\begin{smallmatrix}I&B\\C&D\end{smallmatrix}\right)=\det(D-CB)$,
+\nolinkurl{Matrix.det_fromBlocks_one}$_{11}$; the others as nodes), together with the remark of p.~424, the boxed
+statement of p.~427, and the proofs of Proposition~12.2 on pp.~420--422 and on p.~424; not the starred
+Lemmas~12.15* and~12.16*, whose proofs are left as exercises. Not
+machine-checked from~\cite[\S12.1]{waldschmidt-book}: the deduction of Proposition~12.2 from Proposition~12.4 on
+p.~422, through the coefficient of a monomial in a determinant; Lemmas~12.15* and~12.16*; Proposition~12.4 without
+the linear independence of the $x_{i}$; the first sentence of the remark of p.~427 as a result of its own; and
+Examples~2 and~3 of p.~427 and the remark of p.~429. These are routine formalisations of classical results.
 
 \begin{remark}[Printed statements corrected while formalising]\label{rem:printed-corrections}
 Formalising the results above met the points below. The file \texttt{ERRATA.md} of the mirrored project gives each
@@ -522,7 +559,8 @@ as in~(B7), carry the property in the case it treats. It is machine-checked by a
 and without the hypothesis $E_{0}\cap k=\{0\}$, which follows from the algebraic independence: the inductive proof of
 Proposition~12.2 (pp.~420--422) is run on $k+E_{0}$ directly, with the hyperplane $E_{1}$ of its induction chosen to
 contain~$1$. The printed step ``$x\notin E_{1}$, hence $x$ is transcendental over $k(E_{1})$'' (Lemma~12.3) fails for
-$k+E_{0}$ whenever $1$ lies in the span of the entries but not in $E_{1}$.
+$k+E_{0}$ whenever $1$ lies in the span of the entries but not in $E_{1}$. Lemma~12.3 itself, for every $k$-vector
+subspace, is machine-checked as printed.
 \item[(B12)] The proof of~\cite[Proposition~5.7]{fischler-2001} (p.~183), a conditional result, says that the affine
 subspace of upper triangular matrices with diagonal $(1,2,\dots,n)$ has dimension at least~$2$ and therefore meets an
 affine hyperplane $E$ defined over $\Alg$. An affine subspace of any dimension can miss an affine hyperplane:
@@ -543,22 +581,25 @@ factor of the equivalence over~$k$.
 entries in a space with the block property described there has rank at least $r$. What is meant is a matrix that is
 $k$-equivalent to one whose upper left $r\times r$ block is regular; its rank is then at least $r$, and its
 structural rank at most $2r$. As printed, every square matrix over such a space would be regular, which fails for
-$E=k$ and $\operatorname{diag}(1,0)$.
+$E=k$ and $\operatorname{diag}(1,0)$. The boxed consequence, that the rank is at least half the structural rank, is
+machine-checked, from the remark read in this way.
 \item[(C12)] Before~\cite[Proposition~12.5]{waldschmidt-book} (p.~423) the claim to be proved is reduced to
 ``$M_{i}\cdot x\in k^{r}\times\{0\}^{n-r}$ for $x\in\{0\}^{r}\times k^{n-r}$''. Here $n$ is the number of variables;
 for the $d\times\ell$ matrices $M_{i}$, the spaces $k^{r}\times\{0\}^{d-r}$ and $\{0\}^{r}\times k^{\ell-r}$ are
 meant. The conclusion is correct, and it is machine-checked in this form, with a zero block of size
-$(d-r)\times(\ell-r)$, for every field with more than $r$ elements; so is Proposition~12.5.
+$(d-r)\times(\ell-r)$, for every field with more than $r$ elements; so are Proposition~12.5 and the second proof of
+Proposition~12.2, which rests on it.
 \item[(C13)] In the proof of~\cite[Lemma~12.11]{waldschmidt-book} (p.~428) the matrices
 $(X_{0}I_{d},\dots,X_{S}I_{d})$ and $(M_{0};\dots;M_{S})$ are called ``the $d\times dS$ matrix'' and ``the
 $dS\times\ell$ matrix''; they have $S+1$ blocks, so their sizes are $d\times d(S+1)$ and $d(S+1)\times\ell$. The
-machine-checked Proposition~12.10 builds its matrices with the $n+1$ blocks $I,X_{1}I,\dots,X_{n}I$.
+machine-checked Proposition~12.10 builds its matrices with the $n+1$ blocks $I,X_{1}I,\dots,X_{n}I$. Lemma~12.11
+itself is machine-checked, over any commutative ring, with the inner size of the product left open.
 \item[(C14)] In the proof of~\cite[Proposition~12.4]{waldschmidt-book} (p.~422), $A$ is ``a matrix of rank
 $r_{1}-1$'', and then $PAQ=\left(\begin{smallmatrix}I_{r_{1}}&0\\0&0\end{smallmatrix}\right)$; rank $r_{1}$ is meant.
-The proposition is correct; it is not machine-checked.
+The proposition is correct, and it is machine-checked as printed, with rank $r_{1}$ in its induction step.
 \item[(C15)] In~\cite[\S12.1.6]{waldschmidt-book} (p.~431), the bound of the rank by half the structural rank under
 the block property is ``pointed out in \S12.1.5''. It is the remark before Lemma~12.9 (p.~427, see~(C11)), which is
-in~\S12.1.4.
+in~\S12.1.4. That bound is machine-checked.
 \item[(C16)] In the remark after~\cite[Proposition~12.2]{waldschmidt-book} (p.~419), the sizes printed for the second
 and third degenerate shapes are slips: with the labels of~(12.1) there, rows linearly independent over $K$ need
 $d'=0$ and $\ell'=d$, and columns linearly independent over $K$ need $d'=d-\ell$ and $\ell'=\ell$. The machine-checked Proposition~12.2
@@ -2881,7 +2922,7 @@ self-contained Lean project at
 which builds from source in one command, depends on no platform, and assumes nothing beyond Lean's
 own three axioms. Where the two differ in naming, the project keeps the platform's spelling.
 
-This is version 2.0 of the note; version 1.0 of 21 September 2026 is the first stable release.
+This is version 2.1 of the note; version 1.0 of 21 September 2026 is the first stable release.
 Version 1.6 follows a reading of the published work of Diaz, Roy, Waldschmidt and Dasgupta--Kakde,
 and corrects attributions throughout: several results below are classical or special cases of
 theirs, and each is attributed in the text. Version 1.7 adds rows for the results of that reading that are
@@ -3046,6 +3087,11 @@ cubic scroll attached to a configuration but none of the statements there. With 
 library of Lean modules, as Palomar asks of every Lean file: each file is declared a module and exports what it
 imports, and the verbatim platform submissions are kept as text files. Neither change touches a statement or a
 proof.
+Version 2.1 adds, on 30 November 2026, Lemmas~12.3 and~12.11 and Proposition~12.4 of~\cite{waldschmidt-book}, the
+second proof of its Proposition~12.2 and the boxed statement of its p.~427, all machine-checked with no hypothesis;
+with them every numbered statement of its \S12.1 that has a printed proof is machine-checked
+(Section~\ref{sec:setting}). Items (B11) and (C11)--(C15) of Remark~\ref{rem:printed-corrections} now say what is
+machine-checked. The mirrored project then held all 739 proved results of the development.
 
 The 1973--74 theorem's row stands for a development rather than a single proof: the criterion of
 Waldschmidt 1971, the zero count for exponential polynomials, the construction of 1973 with its

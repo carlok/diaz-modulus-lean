@@ -12,7 +12,7 @@ Two tiers.
 - **Library** — `Diaz/`: results ported to compile against this repository's pinned
   Mathlib, checked by CI. This checklist tracks it.
 
-As of the latest archived submission (2026-11-29): **733** of 733
+As of the latest archived submission (2026-11-30): **739** of 739
 Proved nodes are in the library. Of the rest, **0** marked high
 priority, **0** normal, **0** low (folklore,
 scaffolding, or an elementary case), **0** skipped as defective.
@@ -236,6 +236,8 @@ write-ups of the Open `FourExp.*` nodes, which accepted reductions import, are k
 | `DiazModulus.dalag_cor_12_23` | yes | `Diaz/Mirror/dalag_cor_12_23.lean` | done |  |
 | `DiazModulus.dalag_cor_12_23_affine` | yes | `Diaz/Mirror/dalag_cor_12_23_affine.lean` | done |  |
 | `DiazModulus.dalag_cor_12_24` | yes | `Diaz/Mirror/dalag_cor_12_24.lean` | done |  |
+| `DiazModulus.dalag_lemma_12_11` | yes | `Diaz/Mirror/dalag_lemma_12_11.lean` | done |  |
+| `DiazModulus.dalag_lemma_12_3` | yes | `Diaz/Mirror/dalag_lemma_12_3.lean` | done |  |
 | `DiazModulus.dalag_lemma_12_8_linear` | yes | `Diaz/Mirror/dalag_lemma_12_8_linear.lean` | done |  |
 | `DiazModulus.dalag_lemma_12_9` | yes | `Diaz/Mirror/dalag_lemma_12_9.lean` | done |  |
 | `DiazModulus.dalag_lemma_12_9_dehomog` | yes | `Diaz/Mirror/dalag_lemma_12_9_dehomog.lean` | done |  |
@@ -251,8 +253,11 @@ write-ups of the Open `FourExp.*` nodes, which accepted reductions import, are k
 | `DiazModulus.dalag_prop_12_2` | yes | `Diaz/Mirror/dalag_prop_12_2.lean` | done |  |
 | `DiazModulus.dalag_prop_12_2_det` | yes | `Diaz/Mirror/dalag_prop_12_2_det.lean` | done |  |
 | `DiazModulus.dalag_prop_12_2_ii` | yes | `Diaz/Mirror/dalag_prop_12_2_ii.lean` | done |  |
+| `DiazModulus.dalag_prop_12_2_second` | yes | `Diaz/Mirror/dalag_prop_12_2_second.lean` | done |  |
 | `DiazModulus.dalag_prop_12_2_split` | yes | `Diaz/Mirror/dalag_prop_12_2_split.lean` | done |  |
 | `DiazModulus.dalag_prop_12_2_step` | yes | `Diaz/Mirror/dalag_prop_12_2_step.lean` | done |  |
+| `DiazModulus.dalag_prop_12_4` | yes | `Diaz/Mirror/dalag_prop_12_4.lean` | done |  |
+| `DiazModulus.dalag_prop_12_4_step` | yes | `Diaz/Mirror/dalag_prop_12_4_step.lean` | done |  |
 | `DiazModulus.dalag_prop_12_5` | yes | `Diaz/Mirror/dalag_prop_12_5.lean` | done |  |
 | `DiazModulus.dalag_prop_12_5_card` | yes | `Diaz/Mirror/dalag_prop_12_5_card.lean` | done |  |
 | `DiazModulus.dalag_prop_12_5_matrix` | yes | `Diaz/Mirror/dalag_prop_12_5_matrix.lean` | done |  |
@@ -261,6 +266,7 @@ write-ups of the Open `FourExp.*` nodes, which accepted reductions import, are k
 | `DiazModulus.dalag_prop_12_7_step` | yes | `Diaz/Mirror/dalag_prop_12_7_step.lean` | done |  |
 | `DiazModulus.dalag_psi_floor_roy_phi` | yes | `Diaz/Mirror/dalag_psi_floor_roy_phi.lean` | done |  |
 | `DiazModulus.dalag_remark_12_1_3` | yes | `Diaz/Mirror/dalag_remark_12_1_3.lean` | done |  |
+| `DiazModulus.dalag_remark_12_1_4` | yes | `Diaz/Mirror/dalag_remark_12_1_4.lean` | done |  |
 | `DiazModulus.degree_one_multiplier_space_visible_or_degree_one_space` | yes | `Diaz/Mirror/degree_one_multiplier_space_visible_or_degree_one_space.lean` | done |  |
 | `DiazModulus.degree_one_space_cubic_over_quadratic_of_mem_square_or_reciprocal` | yes | `Diaz/Mirror/degree_one_space_cubic_over_quadratic_of_mem_square_or_reciprocal.lean` | done |  |
 | `DiazModulus.degree_one_space_mem_square_or_reciprocal_of_cubic_over_quadratic` | yes | `Diaz/Mirror/degree_one_space_mem_square_or_reciprocal_of_cubic_over_quadratic.lean` | done |  |

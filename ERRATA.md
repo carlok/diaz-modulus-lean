@@ -6,9 +6,9 @@ These notes record places where a printed statement or argument needed a correct
 being formalised. Most items are small. Five printed statements are false as stated (two corollaries in [Var],
 two lemmas in [DALAG] and a remark in [FV]); one of the two corollaries was already corrected by its author. Section
 B lists twelve gaps in printed proofs, each with a repair (seven in [DALAG], two in [Roy], one each in [Var], [FV]
-and [Fis]), and section C sixteen smaller slips. Each item gives the place, the printed text (short quotation), what goes wrong, the evidence,
-whether the point is already corrected in print,
-and how the formal version handles it. The formal versions are theorems of the Lean 4 library in this repository;
+and [Fis]), and section C seventeen smaller slips. Each item gives the place, the printed text (short quotation),
+what goes wrong, the evidence, whether the point is already corrected in print, and how the formal version handles
+it. The formal versions are theorems of the Lean 4 library in this repository;
 they are named here without their namespace.
 
 Notation. Q̄ is the field of algebraic numbers in ℂ; ℒ = {λ ∈ ℂ : e^λ ∈ Q̄}; ℒ̃ is the Q̄-vector space spanned by 1
@@ -530,7 +530,7 @@ proved through K(X): the first proof of Proposition 12.2 is run directly on k + 
 in which 1, x₁, …, xₙ k-free implies x₁, …, xₙ algebraically independent), with the hyperplane E₁ of its induction
 chosen to contain 1. The step of the printed first proof from x ∉ E₁ to x transcendental over k(E₁) (Lemma 12.3)
 fails for k + E₀ whenever 1 lies in the span of the entries but not in E₁. Proposition 12.2 itself is
-`dalag_prop_12_2`.
+`dalag_prop_12_2`. Lemma 12.3 is `dalag_lemma_12_3`.
 
 ### B12. [Fis] proof of Proposition 5.7, p. 183 — proof gap (small): an affine subspace of dimension at least 2 need not meet E
 
@@ -689,7 +689,9 @@ and the structural rank of M is at most 2r. As printed, every square matrix over
 which fails for E = k and M = diag(1, 0). The boxed consequence is correct. The Remark also prints a doubled comma
 after "Property (A B; C 0)".
 
-**Already corrected in print.** Not in the sources consulted. **Formal version.** Not affected.
+**Already corrected in print.** Not in the sources consulted. **Formal version.** The boxed consequence is
+`dalag_remark_12_1_4`, proved from the Remark read as above: if M is k-equivalent to (12.1) with A a regular r × r
+matrix, then rank M ≥ r and the structural rank is at most 2r.
 
 ### C12. [DALAG] p. 423, before Proposition 12.5 — slip: "{0}^{n−r}" and "k^{n−r}"
 
@@ -705,7 +707,8 @@ corrected form: if N has maximal rank in a space T of d × ℓ matrices and PNQ 
 has a zero lower right block of size (d − r) × (ℓ − r); it assumes that k has more than rank N elements, in place of
 "k infinite". Proposition 12.5 is `dalag_prop_12_5`, without the hypothesis that 𝒱 is finite-dimensional, and
 `dalag_prop_12_5_card` for a field with more than rank θ elements. `dalag_prop_12_2` follows the first proof, which
-does not use Proposition 12.5.
+does not use Proposition 12.5. The second proof is `dalag_prop_12_2_second`, for a field with more than r elements,
+r the maximal rank in the span of M₁, …, Mₙ, which is the size of the block A it produces.
 
 ### C13. [DALAG] proof of Lemma 12.11, p. 428 — slip: "the d × dS matrix" and "the dS × ℓ matrix"
 
@@ -716,7 +719,8 @@ Proposition 12.10 uses the Lemma's construction, not its statement (there the M_
 X₀ = 1).
 
 **Already corrected in print.** Not in the sources consulted. **Formal version.** `dalag_prop_12_10` builds the
-matrix with the n + 1 blocks (I, X₁I, …, XₙI).
+matrix with the n + 1 blocks (I, X₁I, …, XₙI). Lemma 12.11 is `dalag_lemma_12_11`, with the inner size left
+existential.
 
 ### C14. [DALAG] proof of Proposition 12.4, p. 422 — slip: "a matrix of rank r₁ − 1"
 
@@ -726,8 +730,9 @@ P ∈ GL_d(k), Q ∈ GL_ℓ(k) with PAQ = (I_{r₁} 0; 0 0).
 **What is meant.** Rank r₁: the normal form (I_{r₁} 0; 0 0), and the r₁ × r₁ block M₁₁ that the proof then
 uses, both say so. Proposition 12.4 is correct.
 
-**Already corrected in print.** Not in the sources consulted. **Formal version.** Not affected (Proposition 12.4 is
-not formalised).
+**Already corrected in print.** Not in the sources consulted. **Formal version.** Not affected. Proposition 12.4 is
+`dalag_prop_12_4`; its induction step `dalag_prop_12_4_step` puts the coefficient matrix of xₙ, of rank r₁, in the
+form (I_{r₁} 0; 0 0).
 
 ### C15. [DALAG] § 12.1.6, p. 431 — slip (cross-reference): "as pointed out in § 12.1.5"
 
@@ -740,7 +745,7 @@ Remark before Lemma 12.9 (p. 427, see C11), which belongs to § 12.1.4 ("Structu
 
 **Already corrected in print.** Not in the sources consulted. **Formal version.** Not affected. The first half of
 the sentence, Property (A B; C 0) as a consequence of r = r_str, is `dalag_conclusion_12_1_6`; the boxed statement
-of p. 427 is not formalised.
+of p. 427 is `dalag_remark_12_1_4`.
 
 ### C16. [DALAG] Remark after Proposition 12.2, p. 419 — slip: the block sizes in the second and third examples
 
@@ -757,6 +762,21 @@ Remark, that these degenerate shapes are allowed, is clear and correct.
 
 **Already corrected in print.** Not in the sources consulted. **Formal version.** `dalag_prop_12_2` allows every
 r ≤ min(s, t), r = 0 included, so all three shapes are covered.
+
+### C17. [DALAG] § 12.1.1, p. 419 — slip: an automorphism of k^ℓ said to map basis vectors into Y ∩ S ⊂ K^d
+
+**Printed.** Given M ∈ Mat_{d×ℓ}(K), Y is the k-vector subspace of K^d spanned by the ℓ columns of M, S ⊂ K^d is
+rational over k, of dimension d* and codimension d′, and ℓ* = dim_k(Y ∩ S). Then Q ∈ GL_ℓ(k) is taken to be the
+matrix of a linear automorphism of k^ℓ that maps the last ℓ* vectors of the standard basis of k^ℓ "onto elements of
+Y ∩ S", and PMQ is said to have the shape (12.1) with ℓ′ = ℓ − ℓ*.
+
+**What is meant.** The automorphism acts on k^ℓ, while Y ∩ S is a subset of K^d. What is meant is that M maps the
+last ℓ* columns of Q onto a basis of Y ∩ S over k. Such columns exist, since Y = M(k^ℓ), and they are linearly
+independent over k, so they extend to a basis of k^ℓ. The last ℓ* columns of MQ then lie in S, which gives the zero
+block of size d′ × ℓ* in (12.1). The conclusion is correct.
+
+**Already corrected in print.** Not in the sources consulted. **Formal version.** Not affected: the passage is not
+formalised.
 
 ## D. Checked and not counted as errors
 
@@ -826,6 +846,8 @@ or is plainly announced as unproved.
   independent referee; C14 was read at 300 dpi. The counterexample of A5 and the hyperplane E′ of B12 were checked
   by hand and by a short Python script, which the referee re-ran with the same output; the arguments given above,
   not the script, are the evidence.
+- C17 was found by an independent referee on page images, and confirmed by one agent on page images of p. 419
+  rendered separately at 150 dpi.
 - Corrections in print were looked for in [FV] (all nine pages, on images) and [Role] (text search, then §6 on
   images), and on the author's publications page (webusers.imj-prg.fr/~michel.waldschmidt/texts.html, read on
   14 November 2026). That page gives one erratum for [Var]: Corollary 2.12, p. 346, with the hypothesis that

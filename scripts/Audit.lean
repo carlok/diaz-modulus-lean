@@ -337,3 +337,9 @@ import Diaz
 #print axioms Diaz.dalag_prop_12_5
 #print axioms Diaz.dalag_prop_12_5_matrix
 #print axioms Diaz.four_exponentials_trdeg_one_of_singular
+#print axioms Diaz.dalag_lemma_12_3
+#print axioms Diaz.dalag_prop_12_4_step
+#print axioms Diaz.dalag_prop_12_4
+#print axioms Diaz.dalag_prop_12_2_second
+#print axioms Diaz.dalag_remark_12_1_4
+#print axioms Diaz.dalag_lemma_12_11

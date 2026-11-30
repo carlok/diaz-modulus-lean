@@ -694,5 +694,11 @@ public import Diaz.Mirror.dalag_prop_12_5_card
 public import Diaz.Mirror.fischler_theorem_5_1
 public import Diaz.Mirror.dalag_prop_12_5
 public import Diaz.Mirror.dalag_prop_12_5_matrix
+public import Diaz.Mirror.dalag_lemma_12_3
+public import Diaz.Mirror.dalag_prop_12_4_step
+public import Diaz.Mirror.dalag_prop_12_4
+public import Diaz.Mirror.dalag_prop_12_2_second
+public import Diaz.Mirror.dalag_remark_12_1_4
+public import Diaz.Mirror.dalag_lemma_12_11
 
 public section

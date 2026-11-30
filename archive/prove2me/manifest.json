@@ -9988,5 +9988,77 @@
   "bytes": 5050,
   "imports_children": true,
   "redacted_comments": false
+ },
+ {
+  "theorem_name": "DiazModulus.dalag_lemma_12_11",
+  "theorem_id": "6e838aff-366c-573c-aa9d-b2413f7ee160",
+  "submission_id": "36038461-e35b-4456-b0c4-a01bdbf713e6",
+  "status": "ACCEPTED",
+  "submitted_by": "carlok",
+  "created_at": "2026-11-30T06:48:28.202219+00:00",
+  "file": "DiazModulus.dalag_lemma_12_11__36038461.lean.txt",
+  "bytes": 2454,
+  "imports_children": false,
+  "redacted_comments": false
+ },
+ {
+  "theorem_name": "DiazModulus.dalag_remark_12_1_4",
+  "theorem_id": "6f7cbc0f-d76d-5e69-8807-a93198de621e",
+  "submission_id": "8354cafe-7ed1-4084-8a0c-4141dff83dcc",
+  "status": "ACCEPTED",
+  "submitted_by": "carlok",
+  "created_at": "2026-11-30T06:48:38.797141+00:00",
+  "file": "DiazModulus.dalag_remark_12_1_4__8354cafe.lean.txt",
+  "bytes": 6074,
+  "imports_children": true,
+  "redacted_comments": false
+ },
+ {
+  "theorem_name": "DiazModulus.dalag_lemma_12_3",
+  "theorem_id": "7d379d30-8f61-46f7-beae-1b0f7f29b41d",
+  "submission_id": "5578bad8-9e3d-487e-9232-2ac0fa389110",
+  "status": "ACCEPTED",
+  "submitted_by": "carlok",
+  "created_at": "2026-11-30T06:48:30.850062+00:00",
+  "file": "DiazModulus.dalag_lemma_12_3__5578bad8.lean.txt",
+  "bytes": 5821,
+  "imports_children": true,
+  "redacted_comments": false
+ },
+ {
+  "theorem_name": "DiazModulus.dalag_prop_12_4_step",
+  "theorem_id": "09e6540d-c1fc-5565-94a5-44d366f5cc21",
+  "submission_id": "fa0a36df-3042-4d5d-aa02-2420cf520e43",
+  "status": "ACCEPTED",
+  "submitted_by": "carlok",
+  "created_at": "2026-11-30T06:50:05.368168+00:00",
+  "file": "DiazModulus.dalag_prop_12_4_step__fa0a36df.lean.txt",
+  "bytes": 13538,
+  "imports_children": true,
+  "redacted_comments": false
+ },
+ {
+  "theorem_name": "DiazModulus.dalag_prop_12_4",
+  "theorem_id": "177fd9d4-a887-556c-90ef-a7f2d9467878",
+  "submission_id": "79822c70-8ee7-4064-95ef-a2b82fff4f03",
+  "status": "ACCEPTED",
+  "submitted_by": "carlok",
+  "created_at": "2026-11-30T06:48:36.139223+00:00",
+  "file": "DiazModulus.dalag_prop_12_4__79822c70.lean.txt",
+  "bytes": 3494,
+  "imports_children": true,
+  "redacted_comments": false
+ },
+ {
+  "theorem_name": "DiazModulus.dalag_prop_12_2_second",
+  "theorem_id": "c1987265-f11e-5f8a-9937-d067d3301c23",
+  "submission_id": "f4d478e0-af73-40bc-8151-56a1a15c6569",
+  "status": "ACCEPTED",
+  "submitted_by": "carlok",
+  "created_at": "2026-11-30T06:48:33.459376+00:00",
+  "file": "DiazModulus.dalag_prop_12_2_second__f4d478e0.lean.txt",
+  "bytes": 6691,
+  "imports_children": true,
+  "redacted_comments": false
  }
 ]

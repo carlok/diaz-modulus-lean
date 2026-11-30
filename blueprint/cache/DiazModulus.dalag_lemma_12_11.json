@@ -1,0 +1,21 @@
+{
+ "theorem_id": "6e838aff-366c-573c-aa9d-b2413f7ee160",
+ "theorem_name": "DiazModulus.dalag_lemma_12_11",
+ "theorem_title": "Waldschmidt 2000 (DALAG), Lemma 12.11: a matrix of bilinear forms in X and Y is a product AB, A with linear forms in X, B with linear forms in Y",
+ "status": "Proved",
+ "formal_statement": "open Complex ComplexConjugate\n\nnamespace DiazModulus\n\ntheorem dalag_lemma_12_11 {k : Type*} [CommRing k] {d l S T : ℕ}\n    (m : Fin d → Fin l → Fin (S + 1) → Fin (T + 1) → k) :\n    ∃ (c : ℕ) (A : Matrix (Fin d) (Fin c) (MvPolynomial (Fin (S + 1) ⊕ Fin (T + 1)) k))\n      (B : Matrix (Fin c) (Fin l) (MvPolynomial (Fin (S + 1) ⊕ Fin (T + 1)) k)),\n      (∀ i a, ∃ f : Fin (S + 1) → k, A i a = ∑ s, MvPolynomial.C (f s) * MvPolynomial.X (Sum.inl s)) ∧\n      (∀ a j, ∃ g : Fin (T + 1) → k, B a j = ∑ t, MvPolynomial.C (g t) * MvPolynomial.X (Sum.inr t)) ∧\n      A * B = Matrix.of fun i j => ∑ s, ∑ t,\n        MvPolynomial.C (m i j s t) * MvPolynomial.X (Sum.inl s) * MvPolynomial.X (Sum.inr t) := by\n  sorry\n\nend DiazModulus\n",
+ "natural_language_statement": "Let $k$ be a commutative ring, let $d, \\ell, S, T \\ge 0$, and let $M$ be the $d \\times \\ell$ matrix with entries in $k[X_0, \\dots, X_S, Y_0, \\dots, Y_T]$ given by\n$$M_{ij} = \\sum_{s=0}^{S} \\sum_{t=0}^{T} m_{ijst}\\, X_s Y_t, \\qquad m_{ijst} \\in k.$$\nThen there are $c \\ge 0$, a $d \\times c$ matrix $A$ whose entries are linear forms in $X_0, \\dots, X_S$ with coefficients in $k$, and a $c \\times \\ell$ matrix $B$ whose entries are linear forms in $Y_0, \\dots, Y_T$ with coefficients in $k$, such that $M = AB$.",
+ "created_at": "2026-11-30T06:46:52.672408+00:00",
+ "tags": [
+  "diaz-modulus-lean",
+  "number-theory",
+  "transcendence"
+ ],
+ "preamble": "import Definitions.Def_DiazModulus",
+ "source": "M. Waldschmidt, Diophantine Approximation on Linear Algebraic Groups, Grundlehren der mathematischen Wissenschaften 326, Springer, 2000, Lemma 12.11 (p. 428), over any commutative ring k (the book works over a field; the proof uses no division), with the inner size of the product left existential. As printed, A = (X₀I_d, …, X_S I_d) and B is the column of the d × ℓ blocks (Σₜ m_ijst Yₜ)ᵢⱼ, s = 0, …, S; there are S + 1 blocks, so A is d × (S + 1)d, where the printed text says d × dS. Formal proof: Diaz modulus mission, 29 November 2026 (C. Perassi).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "public",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+ "readback": null
+}

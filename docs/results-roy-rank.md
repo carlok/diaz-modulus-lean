@@ -303,7 +303,8 @@ matrix `(A B; C 0)` with `A` regular: `PMQ` has that shape for some invertible `
 - `DiazModulus.dalag_prop_12_10` (milestone) — DALAG Prop. 12.10 (p. 428), which DALAG credits, with the rest of its
   §12.1.5, to D. Roy: every `P ∈ k[X₁, …, Xₙ]` is `det(A₀ + X₁A₁ + ⋯ + XₙAₙ)` for square matrices `Aᵢ` over `k`;
   here over any commutative ring `k`. By the printed reduction of the degree, through the constructions of DALAG
-  Lemmas 12.11 and 12.12; the latter is Mathlib's `Matrix.det_fromBlocks_one₁₁`.
+  Lemmas 12.11 and 12.12; the latter is Mathlib's `Matrix.det_fromBlocks_one₁₁`. Lemma 12.11 is also a node of its
+  own, `dalag_lemma_12_11` (below).
 - `DiazModulus.dalag_prop_12_13_iv_iii` (milestone) — DALAG Prop. 12.13, (iv) ⇒ (iii) (p. 430): if every matrix
   over `E` has rank equal to its structural rank over `k` (condition (iv), for presentations `M = Σⱼ eⱼNⱼ` with
   `k`-free `eⱼ ∈ E`, as above), then no non-zero homogeneous polynomial over `k` vanishes at `k`-free
@@ -381,9 +382,10 @@ independent over `k`, the `xᵢ` are algebraically independent over `k`.
 
 Milestones 214–220 of the Prove2Me mission are the seven results marked milestone; the other nine joined by import.
 The 16 modules have 1,342 lines in `Diaz/Mirror/`. Prop. 12.5 and its matrix form are formalised in "Fischler 2001:
-Th. 5.1, and DALAG Prop. 12.5 with its matrix form" below. Not formalised from §12.1: Lemma 12.3 as stated,
-Prop. 12.4, the second proof of Prop. 12.2, and the boxed consequence of Property (A B; C 0) on p. 427,
-`r ≥ r_str/2`.
+Th. 5.1, and DALAG Prop. 12.5 with its matrix form" below, and Lemma 12.3, Prop. 12.4, the second proof of
+Prop. 12.2 and the boxed consequence of Property (A B; C 0) on p. 427, `r ≥ r_str/2`, in "DALAG §12.1: Lemma 12.3,
+Prop. 12.4, the second proof of Prop. 12.2, the bound of p. 427 and Lemma 12.11" below, which says what of §12.1 is
+formalised and what is not.
 
 **Printed proofs completed while formalising.** The Remark of p. 424 carries Property (A B; C 0) along an
 isomorphism of `k`-vector spaces, which need not preserve it (previous section). The formal proof takes neither that
@@ -605,9 +607,9 @@ hyperplanes (p. 169).
 Milestones 235–238 of the Prove2Me mission are the four nodes. The 4 modules have 376 lines in
 `Diaz/Mirror/`. Not formalised from Fischler 2001: Th. 5.4; Prop. 5.7, which assumes the Algebraic Independence
 Conjecture; the conditional reductions Cor. 6.3 (2) and Cor. 6.5 (2); and the printed statements of Props. 3.1 and
-3.2 and Ths. 4.1 and 4.2, on algebraic groups. The second proof of DALAG Prop. 12.2 (p. 424) is not formalised: for
-an infinite field it would restate `dalag_prop_12_2`, which holds for every field by the first proof, and its main
-step is `dalag_prop_12_5_matrix`.
+3.2 and Ths. 4.1 and 4.2, on algebraic groups. The second proof of DALAG Prop. 12.2 (p. 424), whose main step is
+`dalag_prop_12_5_matrix`, is formalised in the next section; it is not a restatement of `dalag_prop_12_2`, as it
+also gives the size of the block `A`.
 
 **Printed statements and proofs met while formalising.** No error was found in the printed statements formalised
 here or in the printed proofs followed, and [`ERRATA.md`](../ERRATA.md) has no entry for them; its item C12, a slip
@@ -621,4 +623,88 @@ hypothesis that `k` is infinite cannot be removed, and over a finite field `F_q`
 `θ = diag(1, …, 1, 0)` and `ξ = diag(λ₁, …, λ_q, 1)` of `F_q^{q+1}`, where `λ₁, …, λ_q` are the elements of `F_q`,
 do that: `θ` has maximal rank `q` in the span of `θ` and `ξ`, while `ξ(ker θ) ⊄ Im θ`. The example is checked by
 hand and is not formalised.
+
+### DALAG §12.1: Lemma 12.3, Prop. 12.4, the second proof of Prop. 12.2, the bound of p. 427 and Lemma 12.11
+
+Six nodes of 30 November 2026, formal proofs of classical results with no hypothesis, from DALAG §12.1
+(pp. 419–428), in the setting of the sections above: fields `k ⊆ K` (in Lean, `K` is a `k`-algebra), `k`-equivalence
+`N = PMQ` with `P`, `Q` invertible over `k`, Property (A B; C 0), and the structural rank computed from a
+presentation `M = Σⱼ eⱼNⱼ` with `k`-free `eⱼ` and `Nⱼ` over `k`.
+
+- `DiazModulus.dalag_lemma_12_3` (milestone) — DALAG Lemma 12.3 (p. 419; proof p. 420), as printed, for every
+  `k`-subspace `E` of `K`, finite-dimensional or not: three conditions are equivalent. (i) `E` is spanned over `k`
+  by a family algebraically independent over `k`; (ii) elements of `E` that are linearly independent over `k` are
+  algebraically independent over `k`; (iii) if `E′ ⊆ E` is a `k`-subspace and `x ∈ E` is not in `E′`, then `x` is
+  transcendental over `k(E′)`. The proof goes round the printed cycle (i) ⇒ (ii) ⇒ (iii) ⇒ (i). (i) ⇒ (ii) goes
+  through `dalag_prop_12_13_i_ii_span` (above), for the span of 1 and an algebraically independent family, since 1
+  is not in the span of such a family; this replaces the printed transcendence-degree argument. (ii) ⇒ (iii) goes
+  through a `k`-basis of `E′` and needs no finiteness step; (iii) ⇒ (i) is the printed induction, adding one element
+  of a `k`-basis of `E` at a time.
+- `DiazModulus.dalag_prop_12_4` (milestone) — DALAG Prop. 12.4 (p. 422), as printed; DALAG introduces it as the more
+  general result that the first proof of Prop. 12.2 yields, where the `xᵢ` are not assumed algebraically
+  independent, citing D. Roy (1989, Lemme). If `x₁, …, xₙ ∈ K` are linearly independent over `k` and
+  `ℰ_m = kx₁ + ⋯ + kx_m`, every matrix with entries in `ℰₙ` is `k`-equivalent to a block matrix `(M_ij)`,
+  `1 ≤ i, j ≤ n + 1`, whose diagonal blocks `M_ii`, `i ≤ n`, are square of sizes `rᵢ ≥ 0`, with diagonal entries in
+  `ℰ_{n−i+1}` and not in `ℰ_{n−i}` and other entries in `ℰ_{n−i}`, whose blocks `M_ij` and `M_ji`, `i < j`, have
+  entries in `ℰ_{n−i}`, and whose last diagonal block is 0. The blocks are written with a level function `β`: rows
+  and columns are numbered from 0, `β(p)` is the 0-based index of the block of row and column `p`, and one clause,
+  with subtraction truncated at 0, gives the other entries of the square blocks, the off-diagonal blocks and the
+  zero block. The printed hypothesis that `x₁, …, xₙ` are linearly independent over `k` is kept, as the printed
+  proof uses it. The statement also holds without that hypothesis; that was checked by hand and is not formalised.
+  The proof is the printed induction on `n`, from `dalag_prop_12_4_step`.
+- `DiazModulus.dalag_prop_12_4_step` — the induction step of the printed proof (p. 422): if `xₙ₊₁ ∉ ℰₙ` and every
+  matrix over `ℰₙ` has the block form for `x₁, …, xₙ`, every matrix over `ℰₙ₊₁` has it for `x₁, …, xₙ₊₁`. As
+  printed: `M = xₙ₊₁A + N` with `A` over `k` and `N` over `ℰₙ`, `PAQ = (I_{r₁} 0; 0 0)`, and the hypothesis applied
+  to the lower right corner. The print gives `A` the rank `r₁ − 1`; the normal form that follows needs rank `r₁`
+  ([`ERRATA.md`](../ERRATA.md), C14). From `matrix_exists_rank_normal_form` (above).
+- `DiazModulus.dalag_prop_12_2_second` (milestone) — the second proof of DALAG Prop. 12.2 (p. 424), in the form it
+  gives: if `x₁, …, xₙ ∈ K` are algebraically independent over `k`, `M = Σ xᵢMᵢ` with `Mᵢ` over `k`, and `N` has
+  maximal rank `r` in the `k`-span `T` of the `Mᵢ`, then `M` is `k`-equivalent to `(A B; C 0)` with `A` a regular
+  `r × r` matrix. The printed "`k` infinite" is replaced by "`k` has more than `r` elements", which holds for every
+  infinite `k` and is what the proof uses, through `dalag_prop_12_5_matrix` (previous section). What it adds to
+  `dalag_prop_12_2` (any field, by the first proof, with no control of `r`) is exactly that control: the size of `A`
+  is the largest rank of a matrix in `T`. The first proof can give a smaller block: for `M = (x y; y 0)`, with `x`,
+  `y` algebraically independent, it can stop at `r = 1`, while the largest rank in `T` is 2. So this is not a
+  restatement. As printed: `PNQ = (I_r 0; 0 0)` from `matrix_exists_rank_normal_form`, every `PMᵢQ` has a zero lower
+  right block, and `det A` is the value at `x` of a polynomial whose value at the coefficients of `N` in the `Mᵢ`
+  is 1.
+- `DiazModulus.dalag_remark_12_1_4` (milestone) — the boxed (set-off) statement of p. 427 in §12.1.4: if `E` has
+  Property (A B; C 0), every matrix with entries in `E` has rank at least half its structural rank with respect to
+  `k`. In Lean, `r_str ≤ 2·rank M`, with the structural rank taken through any `k`-free presentation
+  `M = Σⱼ eⱼNⱼ`, an instance of the definition of p. 426 (`eⱼ ↦ Zⱼ` is injective on the span of the entries); the
+  `eⱼ` need not lie in `E`. The Remark before it is printed for "a r × r matrix" ([`ERRATA.md`](../ERRATA.md), C11)
+  and is read, as its argument needs, for `M` `k`-equivalent to `(A B; C 0)` with `A` regular `r × r`: then
+  `rank M ≥ r`, the independence of the `eⱼ` gives every `PNⱼQ` the same zero block, and a matrix with that zero
+  block has rank at most `2r`. That reading is a step inside the proof, not a node. From
+  `matrix_rank_le_of_zero_block` (above), with the rows in reverse order.
+- `DiazModulus.dalag_lemma_12_11` (milestone) — DALAG Lemma 12.11 (p. 428): a `d × ℓ` matrix of bilinear forms
+  `Σₛ Σₜ m_ijst XₛYₜ` is a product `AB`, with `A` a matrix of linear forms in `X₀, …, X_S` and `B` a matrix of
+  linear forms in `Y₀, …, Y_T`. Over any commutative ring `k` (the book works over a field; the proof uses no
+  division), with the inner size of the product left existential, as in the printed statement. The proof is the
+  printed construction, `A = (X₀I_d, …, X_S I_d)`, of size `d × (S + 1)d` where the print says `d × dS`
+  ([`ERRATA.md`](../ERRATA.md), C13). `dalag_prop_12_10` (above) uses the construction, not this statement.
+
+Milestones 239–243 of the Prove2Me mission are Lemma 12.3, Prop. 12.4, the second proof of Prop. 12.2, the
+boxed statement of p. 427 and Lemma 12.11; `dalag_prop_12_4_step` joined by import. The 6 modules have
+796 lines in `Diaz/Mirror/`.
+
+**What of §12.1 is formalised.** Every numbered statement of DALAG §12.1 that has a printed proof is formalised
+(Lemma 12.12 as Mathlib's `Matrix.det_fromBlocks_one₁₁`, with C = −A and D = 0; the others as nodes), together with
+the Remark of p. 424, the boxed statement of p. 427, and the proofs of Prop. 12.2 on pp. 420–422 and on p. 424; not
+the starred Lemmas 12.15* and 12.16*, whose proofs are left as exercises. Several nodes are stated in a form other
+than the printed one, more general or equivalent, as the sections above say: Lemmas 12.8 and 12.9, (iv) of
+Prop. 12.13 and (ii) of Cor. 12.14 are in presentation form; Props. 12.5 and 12.6 and the Remark of p. 424 drop a
+printed hypothesis; Prop. 12.10 and Lemma 12.11 hold over any commutative ring. Not formalised from §12.1: the
+deduction of Prop. 12.2 from Prop. 12.4 on p. 422, through the coefficient of a monomial in a determinant;
+Lemmas 12.15* and 12.16*, whose proofs are DALAG's Exercises 12.9 and 12.10; Prop. 12.4 without the linear
+independence of the `xᵢ`, checked by hand only; the first sentence of the Remark of p. 427 as a result of its own,
+which is a step of the proof of `dalag_remark_12_1_4`; and Examples 2 and 3 of p. 427 and the Remark of p. 429,
+which are not nodes.
+
+**Printed statements and proofs met while formalising.** No error was found in the printed statements formalised
+here or in the printed proofs followed, beyond three slips already in [`ERRATA.md`](../ERRATA.md): C11 (the Remark
+of p. 427), C13 (the proof of Lemma 12.11) and C14 (the proof of Prop. 12.4). Their formal versions are now named
+there, and so are those of B11 (Lemma 12.3), C12 (the second proof) and C15 (the boxed statement). The proof of
+Lemma 12.3 is correct and terse; the formal proof replaces its transcendence degrees in (i) ⇒ (ii) by the span form
+of Prop. 12.13, and its finiteness step in (ii) ⇒ (iii) by a `k`-basis of `E′`.
 
