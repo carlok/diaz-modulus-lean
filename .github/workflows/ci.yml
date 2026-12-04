@@ -15,7 +15,7 @@ concurrency:
 
 # The library is a Lean module library: every `.lean` file of the repository
 # starts with `module`, as Palomar requires (the verbatim platform submissions
-# under archive/ are stored as `.lean.txt`). The two Palomar entries are made
+# under archive/ are stored as `.lean.txt`). The Palomar entries are made
 # from extract repositories, which carry their own Challenge, Solution,
 # comparator.json and formalization.yaml; this repository has none.
 

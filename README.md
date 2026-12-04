@@ -64,7 +64,7 @@ a module library: every `.lean` file starts with `module`, and the verbatim
 platform submissions under `archive/` are stored as `.lean.txt`.
 `scripts/check-lean-sources.py` checks the rule in CI.
 
-The two registered entries stay in their extract repositories:
+The three registered entries stay in their extract repositories:
 
 - **The six exponentials theorem** (Lang 1966, Ramachandra 1968):
   [carlok/six-exponentials-lean](https://github.com/carlok/six-exponentials-lean),
@@ -79,6 +79,14 @@ The two registered entries stay in their extract repositories:
   to the module system with no proof changes. Registered on 28 November 2026 as
   [PALOMAR-2026-11-28-000054](https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000054&version=1)
   (version 1, at commit `0c87279`).
+- **Baker's theorem on linear forms in logarithms** (Baker 1966), qualitative,
+  with a constant term:
+  [carlok/baker-linear-forms-lean](https://github.com/carlok/baker-linear-forms-lean),
+  the import closure of `Transcendence.baker_linear_forms_in_logarithms` at
+  commit `ab0da60` (35 modules), copied with renamed import paths and namespaces
+  and no proof changes. Registered on 4 December 2026 as
+  [PALOMAR-2026-12-04-000041](https://palomar-registry.org/entry?id=PALOMAR-2026-12-04-000041&version=1)
+  (version 1, at commit `8b89043`).
 
 An earlier submission surface in this repository (`Challenge.lean`,
 `Solution.lean`, `comparator.json`, `formalization.yaml`) predated the
