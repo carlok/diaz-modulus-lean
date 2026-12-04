@@ -1,0 +1,19 @@
+== T1: W = (1,u,u^2,u^3,u^5)*h, A = (1,u,u^2)*g, u = (T^2+1)/(T-2) (degree 2: Q(W) != K), random bases
+T1: dim W = 5, dim A = 3, dim AW = 8, dim V = 7, t = 0, image in W(-t): 1, rank V->W(-t) = 4, dim V_t = 3, w2 = mu w1 on V_t: 1, Y and mu*Y in W: 1, dim Y = 3, mu constant: 0, dim r.C = 4 (in W(-t), dim 4), dim(C cap r^perp) = 3
+T1: dim W = 5, dim A = 3, dim AW = 8, dim V = 7, t = 1, image in W(-t): 1, rank V->W(-t) = 4, dim V_t = 3, w2 = mu w1 on V_t: 1, Y and mu*Y in W: 1, dim Y = 3, mu constant: 0, dim r.C = 4 (in W(-t), dim 4), dim(C cap r^perp) = 3
+T1: dim W = 5, dim A = 3, dim AW = 8, dim V = 7, t = 7, image in W(-t): 1, rank V->W(-t) = 4, dim V_t = 3, w2 = mu w1 on V_t: 1, Y and mu*Y in W: 1, dim Y = 3, mu constant: 0, dim r.C = 4 (in W(-t), dim 4), dim(C cap r^perp) = 3
+T1: bad t (base point)
+== T2: W = (1,T,T^2,T^3,f), f = (T^5+3T+1)/(T^2+T+7), A = (1,T,T^2)*(T-1)/(T+4), random bases
+T2: dim W = 5, dim A = 3, dim AW = 8, dim V = 7, t = 0, image in W(-t): 1, rank V->W(-t) = 4, dim V_t = 3, w2 = mu w1 on V_t: 1, Y and mu*Y in W: 1, dim Y = 3, mu constant: 0, dim r.C = 4 (in W(-t), dim 4), dim(C cap r^perp) = 3
+T2: dim W = 5, dim A = 3, dim AW = 8, dim V = 7, t = 2, image in W(-t): 1, rank V->W(-t) = 4, dim V_t = 3, w2 = mu w1 on V_t: 1, Y and mu*Y in W: 1, dim Y = 3, mu constant: 0, dim r.C = 4 (in W(-t), dim 4), dim(C cap r^perp) = 3
+T2: dim W = 5, dim A = 3, dim AW = 8, dim V = 7, t = 9, image in W(-t): 1, rank V->W(-t) = 4, dim V_t = 3, w2 = mu w1 on V_t: 1, Y and mu*Y in W: 1, dim Y = 3, mu constant: 0, dim r.C = 4 (in W(-t), dim 4), dim(C cap r^perp) = 3
+== T3: W = (1..T^4), A = (1,T,T^2): dim AW = 7 < 8 (mechanism needs only dim AW <= 8)
+T3: bad t (pole of alpha)
+T3: dim W = 5, dim A = 3, dim AW = 7, dim V = 8, t = 5, image in W(-t): 1, rank V->W(-t) = 4, dim V_t = 4, w2 = mu w1 on V_t: 1, Y and mu*Y in W: 1, dim Y = 4, mu constant: 0, dim r.C = 4 (in W(-t), dim 4), dim(C cap r^perp) = 4
+== T4: S10 sharpness, monomial W = (T^-4,T^-1,1,T,T^3), A = (1,T,T^3): dim AW = 9, V_t only 2-dim expected
+T4: dim W = 5, dim A = 3, dim AW = 9, dim V = 6, t = 1, image in W(-t): 1, rank V->W(-t) = 4, dim V_t = 2, w2 = mu w1 on V_t: 1, Y and mu*Y in W: 1, dim Y = 2, mu constant: 0, dim r.C = 4 (in W(-t), dim 4), dim(C cap r^perp) = 2
+T4: dim W = 5, dim A = 3, dim AW = 9, dim V = 6, t = 2, image in W(-t): 1, rank V->W(-t) = 4, dim V_t = 2, w2 = mu w1 on V_t: 1, Y and mu*Y in W: 1, dim Y = 2, mu constant: 0, dim r.C = 4 (in W(-t), dim 4), dim(C cap r^perp) = 2
+== T5: rank of the 3x7 kernel module over K (T2), and 2x2 minors
+T5: rank over Q(T) of the 3x7 module = 2; columns Q-independent: 1
+  ***   Warning: new stack size = 100000000 (95.367 Mbytes).
+CARD32 compute: exit=0 wait=0s wall=0s slot=4

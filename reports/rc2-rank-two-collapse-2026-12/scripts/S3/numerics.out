@@ -1,0 +1,8 @@
+(4,5) typed solutions: 0
+(4,5) control, Hodge + nef hW only, solutions: 108  e.g. [[('any', 1, 1, 1, 1), ('any', 1, 1, 2, 1), ('any', 1, 3, 7, 8)], [('any', 1, 1, 1, 1), ('any', 1, 1, 3, 8), ('any', 1, 3, 6, 1)], [('any', 1, 1, 1, 1), ('any', 1, 2, 4, 1), ('any', 1, 2, 5, 8)]]
+(5,5) admissible component atoms: 10  typed solutions: 0
+(4,5): h1^2, h1h2, h2^2 = 5 10 10
+(4,5): (h2-h1)^2 = -5   (4h1-h2)^2 = 10
+(3,7): h1^3, h1^2h2, h1h2^2, h2^3 = [0, 1, 5, 10]  (h2-h1)^3 = -2
+(3,7): c(K) = 1 -5h +15h^2 ; c(K(1)) = 1 -3h +11h^2 ; dual: c1^2 - c2 = -2 (must be >= 0 if K(1) sits in a trivial bundle)
+CARD32 compute: exit=0 wait=0s wall=0s slot=0

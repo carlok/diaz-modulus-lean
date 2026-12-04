@@ -1,0 +1,4 @@
+K=Q(T,S) #1: dim W = 5, dim A = 3, dim AW = 8, dim V = 7, point = (2,3), ev(W) != 0: 1, image in ker ev: 1, dim V_t = 3, w2 = mu w1: 1, Y, mu*Y in W: 1, dim Y = 3, mu = (-10*T + (-10*S^2 + 4))/(40*T + (40*S^2 - 45))
+K=Q(T,S) #2: dim W = 5, dim A = 3, dim AW = 8, dim V = 7, point = (-1,5), ev(W) != 0: 1, image in ker ev: 1, dim V_t = 3, w2 = mu w1: 1, Y, mu*Y in W: 1, dim Y = 3, mu = (-23*T + (-23*S^2 + 17))/(92*T + (92*S^2 - 97))
+  ***   Warning: new stack size = 100000000 (95.367 Mbytes).
+CARD32 compute: exit=0 wait=0s wall=0s slot=5

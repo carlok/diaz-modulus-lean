@@ -1,0 +1,4 @@
+(1) dim W(-t-(-t)) for t = 1,2,3: [4, 4, 4]  (N - 1 = 4)
+(2) random R: dim span det = 5 (>= 5 needed; target Q[T]_{<=4} has dim 5)
+    planted R = <(1,0),(T,0),(0,1),(0,T)>: dim span det = 3 (kernel 3, contains decomposables)
+CARD32 compute: exit=0 wait=0s wall=0s slot=2

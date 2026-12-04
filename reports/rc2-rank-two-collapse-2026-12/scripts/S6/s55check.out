@@ -1,0 +1,25 @@
+Porteous rank<=3, 5x5 on P^4: 50 * h^4 (nonzero => locus non-empty)
+degree of {rank<=3} in P^24: 50
+rank of pt = 3; Jacobian rank of 4x4 minors at pt = 4 (expect 4)
+shape (3,7): codim of rank<=l-2 in Hom(C,W) = 0, dim P(R) = 2  => some K-line meets C in dim >= 2
+shape (3,8): codim of rank<=l-2 in Hom(C,W) = 0, dim P(R) = 2  => some K-line meets C in dim >= 2
+shape (3,9): codim of rank<=l-2 in Hom(C,W) = 0, dim P(R) = 2  => some K-line meets C in dim >= 2
+shape (4,5): codim of rank<=l-2 in Hom(C,W) = 4, dim P(R) = 3  => no conclusion
+shape (4,6): codim of rank<=l-2 in Hom(C,W) = 2, dim P(R) = 3  => some K-line meets C in dim >= 2
+shape (4,7): codim of rank<=l-2 in Hom(C,W) = 0, dim P(R) = 3  => some K-line meets C in dim >= 2
+shape (4,8): codim of rank<=l-2 in Hom(C,W) = 0, dim P(R) = 3  => some K-line meets C in dim >= 2
+shape (4,9): codim of rank<=l-2 in Hom(C,W) = 0, dim P(R) = 3  => some K-line meets C in dim >= 2
+shape (5,5): codim of rank<=l-2 in Hom(C,W) = 4, dim P(R) = 4  => some K-line meets C in dim >= 2
+shape (5,6): codim of rank<=l-2 in Hom(C,W) = 2, dim P(R) = 4  => some K-line meets C in dim >= 2
+shape (5,7): codim of rank<=l-2 in Hom(C,W) = 0, dim P(R) = 4  => some K-line meets C in dim >= 2
+shape (5,8): codim of rank<=l-2 in Hom(C,W) = 0, dim P(R) = 4  => some K-line meets C in dim >= 2
+shape (5,9): codim of rank<=l-2 in Hom(C,W) = 0, dim P(R) = 4  => some K-line meets C in dim >= 2
+shape (6,6): codim of rank<=l-2 in Hom(C,W) = 2, dim P(R) = 5  => some K-line meets C in dim >= 2
+shape (6,7): codim of rank<=l-2 in Hom(C,W) = 0, dim P(R) = 5  => some K-line meets C in dim >= 2
+shape (6,8): codim of rank<=l-2 in Hom(C,W) = 0, dim P(R) = 5  => some K-line meets C in dim >= 2
+shape (6,9): codim of rank<=l-2 in Hom(C,W) = 0, dim P(R) = 5  => some K-line meets C in dim >= 2
+shape (7,7): codim of rank<=l-2 in Hom(C,W) = 0, dim P(R) = 6  => some K-line meets C in dim >= 2
+shape (7,8): codim of rank<=l-2 in Hom(C,W) = 0, dim P(R) = 6  => some K-line meets C in dim >= 2
+shape (7,9): codim of rank<=l-2 in Hom(C,W) = 0, dim P(R) = 6  => some K-line meets C in dim >= 2
+(4,5) other side: codim rank<=2 in Hom(R^4,W^5) = 6 > dim P(C) = 4: no conclusion
+CARD32 compute: exit=0 wait=0s wall=0s slot=1

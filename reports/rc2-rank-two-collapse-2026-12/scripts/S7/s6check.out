@@ -1,0 +1,6 @@
+rank of Jacobian of 4x4 minors at diag(1,1,1,0,0): 4  (expect 4)
+rank of pt2 = 3
+rank of Jacobian at second point: 4
+c1,c2,c3 = 5 10 10  Porteous c2^2-c1c3 = 50
+4 + (24-4) - 24 = 0 >= 0
+CARD32 compute: exit=0 wait=0s wall=0s slot=1

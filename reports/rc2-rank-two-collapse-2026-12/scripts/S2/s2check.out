@@ -1,0 +1,37 @@
+== Example 1: W = (1,T,T^2,T^3,T^5), A = (1,T,T^2), t = 1
+dim W = 5, dim AW = 8, dim V = 7
+image vanishes at t: 1;  dim image = 4
+dim V_t = 3
+mu = (-T - 1)/T
+w2 == mu*w1 on V_t: 1
+dim span(W, Y) = 5  (= 5 means Y in W)
+dim span(W, mu*Y) = 5;  dim Y = 3
+== Example 2: W = (1,T,T^3,T^4,T^5), A = (1,T,T^2), t = 3
+dim W = 5, dim AW = 8, dim V = 7
+image vanishes at t: 1;  dim image = 4
+dim V_t = 3
+mu = (-T - 3)/(3*T)
+w2 == mu*w1 on V_t: 1
+dim span(W, Y) = 5  (= 5 means Y in W)
+dim span(W, mu*Y) = 5;  dim Y = 3
+== Example 3: W = (1,T,T^2,T^3,T^5)*(T+2)/(T^2+1), A = (1, T+1, 1/T), t = 2
+dim W = 5, dim AW = 8, dim V = 7
+image vanishes at t: 1;  dim image = 4
+dim V_t = 3
+mu = -1/(T + 3)
+w2 == mu*w1 on V_t: 1
+dim span(W, Y) = 5  (= 5 means Y in W)
+dim span(W, mu*Y) = 5;  dim Y = 3
+== Step 4, random R, t = 0
+R = [[8*T^2 - 10*T + 6, -10*T^2 + T - 8], [6*T^2 + 5*T - 6, 8*T^2 + 2*T - 4], [7*T^2 - T - 3, -4*T^2 + 8*T - 6], [2*T^2 - 9*T + 6, 8*T^2 - 3*T + 10]]
+det(r, r') = [T, 2; 1200*T^2 - 1986*T + 457, 1]  (deg as section of O(4): 4; (T-t)^2 divides: 1)
+factor used for t'': 1200*T^2 - 1986*T + 457
+kernel dim at t'': 1
+r0(t) = [Mod(0, 1200*y^2 - 1986*y + 457), Mod(0, 1200*y^2 - 1986*y + 457)];  r0(t'') = [Mod(0, 1200*y^2 - 1986*y + 457), Mod(0, 1200*y^2 - 1986*y + 457)]
+== Step 4, random R, t = 5
+R = [[5*T + 10, -2*T^2 - 4*T - 2], [7*T^2 + 10*T - 10, 7*T^2 + T], [-8*T^2 - 3*T + 5, T^2 + 10*T + 9], [-2*T^2 + 10*T + 3, 5*T^2 - 4*T - 1]]
+det(r, r') = [T - 5, 2; 42875*T^2 + 78418*T + 28858, 1]  (deg as section of O(4): 4; (T-t)^2 divides: 1)
+factor used for t'': 42875*T^2 + 78418*T + 28858
+kernel dim at t'': 1
+r0(t) = [Mod(0, 42875*y^2 + 78418*y + 28858), Mod(0, 42875*y^2 + 78418*y + 28858)];  r0(t'') = [Mod(0, 42875*y^2 + 78418*y + 28858), Mod(0, 42875*y^2 + 78418*y + 28858)]
+CARD32 compute: exit=0 wait=0s wall=0s slot=4

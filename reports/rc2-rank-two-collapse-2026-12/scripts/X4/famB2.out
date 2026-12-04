@@ -1,0 +1,25 @@
+=== {3, 3, -2} ===
+zero divisor Z_a = [3, 3, -2]   Z_b = [1/3, 1/3, -1/2]
+  all P*W polynomial of degree <= 8: 1
+  dim P*W = 5
+  supports disjoint, non-zero: 1
+  jet matrix along Z_a: [3, 5] rank 1;  along Z_b: [3, 5] rank 1
+  order-0 values of P/v at the points of Z_a: [-2401/18, 50176/27]
+  order-0 values of P*v at the points of Z_b: [-21609/128, 200704/2187]
+=== {2+i, 2+i, 3} ===
+zero divisor Z_a = [2 + I, 2 + I, 3]   Z_b = [2/5 + 1/5*I, 2/5 + 1/5*I, 1/3]
+  all P*W polynomial of degree <= 8: 1
+  dim P*W = 5
+  supports disjoint, non-zero: 1
+  jet matrix along Z_a: [3, 5] rank 1;  along Z_b: [3, 5] rank 1
+  order-0 values of P/v at the points of Z_a: [1763072/1875 - 186368/625*I, -470528/5625 - 123904/5625*I]
+  order-0 values of P*v at the points of Z_b: [-41216/2187 + 20480/729*I, -1361408/78125 + 2016256/78125*I]
+=== {2, 2, 2} ===
+zero divisor Z_a = [2, 2, 2]   Z_b = [1/2, 1/2, 1/2]
+  all P*W polynomial of degree <= 8: 1
+  dim P*W = 5
+  supports disjoint, non-zero: 1
+  jet matrix along Z_a: [3, 5] rank 1;  along Z_b: [3, 5] rank 1
+  order-0 values of P/v at the points of Z_a: [729/32]
+  order-0 values of P*v at the points of Z_b: [729/128]
+CARD32 compute: exit=0 wait=0s wall=0s slot=0

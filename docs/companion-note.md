@@ -27,3 +27,12 @@ hulls. That is a barrier on one method, not progress on the conjecture. Its rank
 and hull theorems are computer-assisted, with the scripts in `scripts/roy_rank/`. Its
 statements were not found in the sources read, and the note lists what those were.
 
+`reports/rc2-rank-two-collapse-2026-12/` (4 December 2026, written by Claude agents) is
+the rank-two counterpart. It is also not formal. It proves that over a five-dimensional
+space of rational functions with no 2 × 3 configuration, no matrix of rank at most two
+fails Roy's Corollary 1. Hulls are covered, but so is every such space. At rank two,
+then, Roy's bound excludes nothing that a configuration does not already exclude. Two
+blind referees, independent Claude agents, found the proof correct. Both judged it
+routine: not found in the sources read, scored 8 of 12 by each. The folder holds the
+memo, the two referee reports and the exact checks.
+

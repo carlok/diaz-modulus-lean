@@ -1,0 +1,6 @@
+p = 2 seed = 2 {'trials': 500, 'failing': 40, 'nonstable_failing': 32, 'rank1_failing': 10, 'ok': 500, 'viol': 0, 'stable_tr_ok': 42}
+CARD32 compute: exit=0 wait=0s wall=11s slot=0
+p = 3 seed = 3 {'trials': 200, 'failing': 24, 'nonstable_failing': 20, 'rank1_failing': 23, 'ok': 200, 'viol': 0, 'stable_tr_ok': 24}
+CARD32 compute: exit=0 wait=0s wall=1s slot=0
+p = 2 seed = 4 {'trials': 300, 'failing': 16, 'nonstable_failing': 16, 'rank1_failing': 0, 'ok': 300, 'viol': 0, 'stable_tr_ok': 23}
+CARD32 compute: exit=0 wait=0s wall=2s slot=0

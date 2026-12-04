@@ -1,0 +1,22 @@
+skipped (rank<2 or rows/cols not free) 486
+(4, 5, 'fails', 'cond', 'nocfg', 'dimW=7') 1
+(4, 5, 'fails', 'nocond', 'cfg', '') 68
+(4, 5, 'ok', 'nocond', 'cfg', '') 4
+(5, 5, 'fails', 'nocond', 'cfg', '') 40
+(5, 5, 'ok', 'nocond', 'cfg', '') 1
+p = 2 trials = 600 violations = 0
+CARD32 compute: exit=0 wait=0s wall=7s slot=0
+skipped (rank<2 or rows/cols not free) 389
+(4, 5, 'fails', 'cond', 'nocfg', 'dimW=10') 1
+(4, 5, 'fails', 'cond', 'nocfg', 'dimW=7') 1
+(4, 5, 'fails', 'cond', 'nocfg', 'dimW=8') 1
+(4, 5, 'fails', 'cond', 'nocfg', 'dimW=9') 2
+(4, 5, 'fails', 'nocond', 'cfg', '') 98
+(4, 5, 'ok', 'nocond', 'cfg', '') 1
+(4, 5, 'ok', 'nocond', 'nocfg', '') 2
+(5, 5, 'fails', 'cond', 'nocfg', 'dimW=9') 1
+(5, 5, 'fails', 'nocond', 'cfg', '') 99
+(5, 5, 'ok', 'nocond', 'cfg', '') 4
+(5, 5, 'ok', 'nocond', 'nocfg', '') 1
+p = 3 trials = 600 violations = 0
+CARD32 compute: exit=0 wait=0s wall=49s slot=0

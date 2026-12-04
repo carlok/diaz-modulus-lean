@@ -1,0 +1,14 @@
+(i) dim AW = 8, dim kernel (columns) = 7
+    rank over Q(T) of the 3x7 matrix: 2
+    t = 0: lambda.c(t) all zero: 1;  dim(C cap r^perp) = 3
+    t = 1: lambda.c(t) all zero: 1;  dim(C cap r^perp) = 3
+    t = 2: lambda.c(t) all zero: 1;  dim(C cap r^perp) = 3
+    t = 3: lambda.c(t) all zero: 1;  dim(C cap r^perp) = 3
+    t = 4: lambda.c(t) all zero: 1;  dim(C cap r^perp) = 3
+(ii) a = 2: dim R(-t0) = 2, delta = det/(T-t0)^2 has degree 2 (expected 2a-2 = 2), factors: Mat([13953*T^2 - 10256*T - 5299, 1])
+     Delta(t,s)/(t-s)^2 polynomial: 1, degree in t: 2 (expected 2a-2)
+(ii) a = 3: dim R(-t0) = 2, delta = det/(T-t0)^2 has degree 4 (expected 2a-2 = 4), factors: Mat([253596*T^4 + 375260*T^3 + 643205*T^2 - 400196*T - 222016, 1])
+     Delta(t,s)/(t-s)^2 polynomial: 1, degree in t: 4 (expected 2a-2)
+(ii) a = 4: dim R(-t0) = 2, delta = det/(T-t0)^2 has degree 6 (expected 2a-2 = 6), factors: Mat([8926*T^6 + 662876*T^5 - 279740*T^4 - 876170*T^3 + 69411*T^2 - 896539*T - 436806, 1])
+     Delta(t,s)/(t-s)^2 polynomial: 1, degree in t: 6 (expected 2a-2)
+CARD32 compute: exit=0 wait=0s wall=0s slot=3

@@ -1,0 +1,15 @@
+Part 1: random integer L, Hilbert function of I_4 (4x4 minors) over Q:
+  H(4) = 45
+  H(5) = 49
+  H(6) = 50
+  H(7) = 50
+Part 2: dim R = 5, dim C = 5
+  dim R cap K(-b,a) = 2
+  rank A(r) = 3  (S6 predicts <= 3 somewhere)
+  dim C cap (Kr)^perp = 2
+  max deg of r_i.c_j = 4
+  ***   Warning: new maximum stack size = 2000011264 (1907.359 Mbytes).
+  *** subst: Warning: increasing stack size to 16000000.
+  *** subst: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+CARD32 compute: exit=0 wait=0s wall=77s slot=3

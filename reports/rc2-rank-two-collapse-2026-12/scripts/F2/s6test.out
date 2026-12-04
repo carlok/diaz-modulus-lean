@@ -1,0 +1,12 @@
+trial 1: dim R=5 dim C=5 dim span{r.c}=5
+  r = [0, 4239*T^3 - 1435*T^2 - 2051*T - 753]  rank A(r) = 3  (S6 predicts some r with rank <= 3)
+  generic rank A = 5
+trial 2: dim R=5 dim C=5 dim span{r.c}=5
+  r = [0, -4177*T^3 + 16822*T^2 - 9881*T - 2764]  rank A(r) = 3  (S6 predicts some r with rank <= 3)
+  generic rank A = 5
+trial 3: dim R=5 dim C=5 dim span{r.c}=5
+  r = [0, -5931*T^3 - 116*T^2 + 18655*T - 12608]  rank A(r) = 3  (S6 predicts some r with rank <= 3)
+  generic rank A = 5
+Weil sample: dim span{r.c}=5
+  rank A((1,0)) = 3; generic rank = 5
+CARD32 compute: exit=0 wait=0s wall=1s slot=0

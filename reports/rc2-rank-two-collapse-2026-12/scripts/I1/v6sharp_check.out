@@ -1,0 +1,7 @@
+dim R = 4, dim C = 5
+dim span(R.C) = 6  (max degree 5)
+dim ker(L2 R -> K) = 1
+R: Pluecker form at the kernel vector = 48  (nonzero => R pair-free)
+dim ker(L2 C -> K) = 3
+degree-4 part of the Pluecker ideal on P(L): rank 15 of 15  (full => C pair-free)
+CARD32 compute: exit=0 wait=0s wall=0s slot=0
