@@ -40,7 +40,7 @@
 \title{The Diaz modulus conjecture: a machine-checked spine\\
 \large and the shape of its obstruction}
 \author{Carlo Perassi}
-\date{September 2026\\[2pt]\small Version 2.1, 30 November 2026}
+\date{September 2026\\[2pt]\small Version 2.2, 5 December 2026}
 
 \begin{document}
 \maketitle
@@ -2845,8 +2845,8 @@ indépendance algébrique de logarithmes}, Ann. Sci. École Norm. Sup. (4) \text
 J. Number Theory \textbf{41} (1992), 22--47.
 \bibitem{roy-1995} D.~Roy, \emph{Points whose coordinates are logarithms of algebraic numbers on
 algebraic varieties}, Acta Math. \textbf{175} (1995), 49--73.
-\bibitem{baker-1966} A.~Baker, \emph{Linear forms in the logarithms of algebraic numbers~I},
-Mathematika \textbf{13} (1966), 204--216.
+\bibitem{baker-1966} A.~Baker, \emph{Linear forms in the logarithms of algebraic numbers~I} and~\emph{III},
+Mathematika \textbf{13} (1966), 204--216, and \textbf{14} (1967), 220--228; part~III gives the constant term.
 \bibitem{bertrand-masser} D.~Bertrand and D.~W.~Masser, \emph{Linear forms in elliptic
 integrals}, Invent. Math. \textbf{58} (1980), 283--288.
 \bibitem{brownawell-1974} W.~D.~Brownawell, \emph{The algebraic independence of certain numbers
@@ -2922,7 +2922,7 @@ self-contained Lean project at
 which builds from source in one command, depends on no platform, and assumes nothing beyond Lean's
 own three axioms. Where the two differ in naming, the project keeps the platform's spelling.
 
-This is version 2.1 of the note; version 1.0 of 21 September 2026 is the first stable release.
+This is version 2.2 of the note; version 1.0 of 21 September 2026 is the first stable release.
 Version 1.6 follows a reading of the published work of Diaz, Roy, Waldschmidt and Dasgupta--Kakde,
 and corrects attributions throughout: several results below are classical or special cases of
 theirs, and each is attributed in the text. Version 1.7 adds rows for the results of that reading that are
@@ -3092,6 +3092,8 @@ second proof of its Proposition~12.2 and the boxed statement of its p.~427, all 
 with them every numbered statement of its \S12.1 that has a printed proof is machine-checked
 (Section~\ref{sec:setting}). Items (B11) and (C11)--(C15) of Remark~\ref{rem:printed-corrections} now say what is
 machine-checked. The mirrored project then held all 739 proved results of the development.
+Version 2.2, of 5 December 2026, cites part~III of Baker's series~\cite{baker-1966} for the constant term of
+Baker's theorem, which part~I does not treat. No statement or proof changes.
 
 The 1973--74 theorem's row stands for a development rather than a single proof: the criterion of
 Waldschmidt 1971, the zero count for exponential polynomials, the construction of 1973 with its
