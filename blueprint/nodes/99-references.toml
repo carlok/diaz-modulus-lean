@@ -1,10 +1,18 @@
 # References for \cite in the node files. `label` is what the citation shows.
-# Every entry is taken from the source line of a Prove2Me page, except the four after the comment on Chapter 14 (see the comment there).
+# Every entry is taken from the source line of a Prove2Me page, except those after a comment saying where they come from.
 
 [[reference]]
 key = "Bak66"
 label = "Bak66"
 text = '''A.~Baker, Linear forms in the logarithms of algebraic numbers I, \emph{Mathematika} 13 (1966), 204--216.'''
+
+# Added on 2026-12-05. Part I treats linear forms without a constant term; part III proves that a non-vanishing
+# linear form in logarithms with algebraic coefficients is not algebraic, which gives the constant term of Baker's
+# theorem. Checked against the extract of part III on Cambridge Core (doi:10.1112/S0025579300003843).
+[[reference]]
+key = "Bak67"
+label = "Bak67"
+text = '''A.~Baker, Linear forms in the logarithms of algebraic numbers III, \emph{Mathematika} 14 (1967), 220--228.'''
 
 [[reference]]
 key = "Bak75"

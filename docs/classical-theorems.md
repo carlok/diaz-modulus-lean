@@ -28,7 +28,7 @@ checked, and what is printed nearby; all of them are routine.
 | one of `e^e`, `e^{e²}` is transcendental (Schneider's eighth problem) | Waldschmidt 1973, Brownawell 1974 | `Transcendence.exp_e_or_exp_e_sq_transcendental` | this project |
 | Roy's lemma on singular spaces of matrices | D. Roy (Dasgupta–Kakde II, Thm 2.2; a stronger form is DALAG Prop. 12.5) | `Transcendence.singular_matrix_subspace_annihilating_pair` | this project |
 | Waldschmidt's transcendence criterion; zero counts for exponential polynomials | Waldschmidt 1971 | `Diaz.transcendence_criterion`, `Diaz.expPoly_zero_count` | this project |
-| Baker's theorem: `1` and ℚ-independent logarithms of algebraic numbers are linearly independent over Q̄ | Baker 1966; the route of Bertrand–Masser 1980, as in DALAG Ch. 4 | `Transcendence.baker_linear_forms_in_logarithms` | this project |
+| Baker's theorem: `1` and ℚ-independent logarithms of algebraic numbers are linearly independent over Q̄ | Baker 1966–67 (the constant term is in part III, 1967); the route of Bertrand–Masser 1980, as in DALAG Ch. 4 | `Transcendence.baker_linear_forms_in_logarithms` | this project |
 | the criterion of Schneider–Lang for `ℂ^{d₀} × (ℂ^×)^{d₁}` with `d₀ ≤ 1` | Schneider 1949, Lang 1966; this form is DALAG Cor. 4.2 | `Transcendence.schneider_lang_cartesian` | this project |
 | a Schwarz lemma for Cartesian products | DALAG Prop. 4.7 | `Transcendence.cartesian_schwarz` | this project |
 

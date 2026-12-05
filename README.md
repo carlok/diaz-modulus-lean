@@ -79,7 +79,7 @@ The three registered entries stay in their extract repositories:
   to the module system with no proof changes. Registered on 28 November 2026 as
   [PALOMAR-2026-11-28-000054](https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000054&version=1)
   (version 1, at commit `0c87279`).
-- **Baker's theorem on linear forms in logarithms** (Baker 1966), qualitative,
+- **Baker's theorem on linear forms in logarithms** (Baker 1966–67), qualitative,
   with a constant term:
   [carlok/baker-linear-forms-lean](https://github.com/carlok/baker-linear-forms-lean),
   the import closure of `Transcendence.baker_linear_forms_in_logarithms` at
