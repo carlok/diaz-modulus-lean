@@ -1,0 +1,14 @@
+node dim N, N^2, N^3: 9 18 27 (expected 9, 18, 27)
+node subspaces examined: 788035
+   (dim F^2, dim F^4) = (11, 21) : 7
+   (dim F^2, dim F^4) = (12, 24) : 40
+   (dim F^2, dim F^4) = (13, 25) : 336
+   (dim F^2, dim F^4) = (13, 27) : 184
+   (dim F^2, dim F^4) = (14, 28) : 1528
+   (dim F^2, dim F^4) = (14, 29) : 378
+   (dim F^2, dim F^4) = (14, 30) : 182
+   (dim F^2, dim F^4) = (15, 29) : 8576
+   (dim F^2, dim F^4) = (15, 31) : 1294
+   (dim F^2, dim F^4) = (15, 32) : 348
+   (dim F^2, dim F^4) = (15, 33) : 2570
+node with dim F^2 <= 15 and dim F^4 in {34, 35, 36}: 0

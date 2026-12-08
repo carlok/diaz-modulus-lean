@@ -1,0 +1,5 @@
+space 1 | largest dim Z over F_2-rational pencils of degree <= 5: 4 at (4, '0b1111', '0b10000') -> CONFIGURATION
+space 2 | largest dim Z over F_2-rational pencils of degree <= 5: 4 at (4, '0b1100', '0b10011') -> CONFIGURATION
+space 3 | largest dim Z over F_2-rational pencils of degree <= 5: 4 at (4, '0b11', '0b10000') -> CONFIGURATION
+space 4 | largest dim Z over F_2-rational pencils of degree <= 5: 4 at (4, '0b11', '0b11100') -> CONFIGURATION
+space 5 | largest dim Z over F_2-rational pencils of degree <= 5: 4 at (4, '0b1111', '0b10011') -> CONFIGURATION

@@ -1,0 +1,6 @@
+s457 + 0 nodes: g = 4, g1 = 2, deg L = 9; (dim N, dim X, dim Z): [(6, 2, 3), (6, 2, 3), (6, 2, 3)]
+s457 + 1 nodes: g = 5, g1 = 3, deg L = 11; (dim N, dim X, dim Z): [(7, 2, 3), (7, 2, 3), (7, 2, 3)]
+s457 + 2 nodes: g = 6, g1 = 4, deg L = 13; (dim N, dim X, dim Z): [(8, 2, 3), (8, 2, 3), (8, 2, 3)]
+two  + 2 nodes: g = 4, g1 = 2, deg L = 9; (dim N, dim X, dim Z): [(6, 2, 3), (6, 2, 3), (6, 2, 3)]
+two  + 3 nodes: g = 5, g1 = 3, deg L = 11; (dim N, dim X, dim Z): [(7, 2, 3), (7, 2, 3), (7, 2, 3)]
+two  + 4 nodes: g = 6, g1 = 4, deg L = 13; (dim N, dim X, dim Z): [(8, 2, 3), (8, 2, 3), (8, 2, 3)]

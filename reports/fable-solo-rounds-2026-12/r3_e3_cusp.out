@@ -1,0 +1,14 @@
+cusp dim N, N^2, N^3: 9 18 27 (expected 9, 18, 27)
+cusp subspaces examined: 788035
+   (dim F^2, dim F^4) = (11, 21) : 7
+   (dim F^2, dim F^4) = (12, 24) : 44
+   (dim F^2, dim F^4) = (13, 25) : 336
+   (dim F^2, dim F^4) = (13, 27) : 224
+   (dim F^2, dim F^4) = (14, 28) : 1734
+   (dim F^2, dim F^4) = (14, 29) : 378
+   (dim F^2, dim F^4) = (14, 30) : 480
+   (dim F^2, dim F^4) = (15, 29) : 8576
+   (dim F^2, dim F^4) = (15, 31) : 3340
+   (dim F^2, dim F^4) = (15, 32) : 820
+   (dim F^2, dim F^4) = (15, 33) : 3352
+cusp with dim F^2 <= 15 and dim F^4 in {34, 35, 36}: 0

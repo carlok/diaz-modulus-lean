@@ -1,0 +1,11 @@
+CFM: big algebra in k[t]/(t^10 u^14): codimension 2
+CFM: conductor t^1 u^2, degree 3; dim A/B = 2
+== CFM curve (genus 5, gonality 5 in char 0): deg w = 3, dim B = 1, genus = 2
+Traceback (most recent call last):
+  File "r4_kunz_check.py", line 231, in <module>
+    study("CFM curve (genus 5, gonality 5 in char 0)", w, B, TRIALS)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "r4_kunz_check.py", line 212, in study
+    a1, a2 = X[0], X[1]
+             ~^^^
+IndexError: list index out of range

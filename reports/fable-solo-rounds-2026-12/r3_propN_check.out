@@ -1,0 +1,36 @@
+== A. three nodes
+dim N, N^2, N^3: 7 16 25 (expected 7, 16, 25)
+dim I_2: 12 (expected 12)
+points of P^6(F_7) examined: 137257
+hits by (dim F^2, dim F^3, dim F^4):
+   (13, 20, 27) 3 e.g. lambda = [1, 2, 6, 3, 0, 1, 0]
+   (14, 22, 30) 2 e.g. lambda = [1, 5, 4, 1, 0, 1, 0]
+   (15, 24, 33) 410 e.g. lambda = [1, 0, 0, 1, 0, 4, 3]
+hits with dim F^4 >= 34 (F embeds C0 and dim F^2 <= 15): none
+== T. tacnode at {0,1} + node at {2,3}
+dim N, N^2, N^3: 7 16 25 (expected 7, 16, 25)
+dim I_2: 12 (expected 12)
+points of P^6(F_7) examined: 137257
+hits by (dim F^2, dim F^3, dim F^4):
+   (13, 20, 27) 2 e.g. lambda = [1, 2, 2, 4, 1, 3, 4]
+   (14, 22, 30) 4 e.g. lambda = [1, 0, 1, 5, 1, 3, 4]
+   (15, 24, 33) 398 e.g. lambda = [1, 0, 0, 0, 6, 2, 6]
+hits with dim F^4 >= 34 (F embeds C0 and dim F^2 <= 15): none
+== E. planar triple point at {0,1,2}
+dim N, N^2, N^3: 7 16 25 (expected 7, 16, 25)
+dim I_2: 12 (expected 12)
+points of P^6(F_7) examined: 137257
+hits by (dim F^2, dim F^3, dim F^4):
+   (13, 19, 25) 1 e.g. lambda = [1, 1, 5, 1, 5, 3, 1]
+   (14, 22, 30) 5 e.g. lambda = [1, 1, 5, 4, 3, 6, 1]
+   (15, 24, 33) 349 e.g. lambda = [1, 0, 0, 1, 0, 0, 1]
+hits with dim F^4 >= 34 (F embeds C0 and dim F^2 <= 15): none
+== K. cusp with semigroup <2,5> at 0 + node at {2,3}
+dim N, N^2, N^3: 7 16 25 (expected 7, 16, 25)
+dim I_2: 12 (expected 12)
+points of P^6(F_7) examined: 137257
+hits by (dim F^2, dim F^3, dim F^4):
+   (13, 20, 27) 2 e.g. lambda = [1, 0, 3, 1, 1, 6, 3]
+   (14, 22, 30) 5 e.g. lambda = [1, 2, 3, 1, 5, 4, 6]
+   (15, 24, 33) 441 e.g. lambda = [1, 0, 0, 0, 0, 0, 0]
+hits with dim F^4 >= 34 (F embeds C0 and dim F^2 <= 15): none

@@ -1,0 +1,25 @@
+cn dim N, N^2, N^3: 9 19 29 (expected 9, 19, 29)
+cn subspaces examined: 788035
+   (degree, dim F^2, dim F^4) = (5, 11, 21) : 3 
+   (degree, dim F^2, dim F^4) = (6, 12, 24) : 18 
+   (degree, dim F^2, dim F^4) = (6, 13, 25) : 112 
+   (degree, dim F^2, dim F^4) = (7, 13, 27) : 46 
+   (degree, dim F^2, dim F^4) = (7, 14, 28) : 329 
+   (degree, dim F^2, dim F^4) = (8, 14, 30) : 438 
+   (degree, dim F^2, dim F^4) = (8, 15, 31) : 3073   image genus 2
+   (degree, dim F^2, dim F^4) = (8, 15, 32) : 758   image genus 1
+   (degree, dim F^2, dim F^4) = (10, 11, 21) : 1 
+   (degree, dim F^2, dim F^4) = (10, 15, 35) : 544   image genus 6
+   (degree, dim F^2, dim F^4) = (10, 15, 36) : 115   image genus 5
+   (degree, dim F^2, dim F^4) = (10, 15, 38) : 5   image genus 3
+spaces of degree 10 with dim F^2 = 15 and dim F^4 >= 37: 5
+  dim F^3 = 28  (dim I_2, rank of I_2 (x) F -> Sym^3 F) = (6, 28) (36 = no linear syzygy)
+     F: 1+T^1+T^2+T^3+T^4+T^5 | T^2+T^6 | T^2+T^7 | T^4+T^8 | T^4+T^9 | T^10
+  dim F^3 = 28  (dim I_2, rank of I_2 (x) F -> Sym^3 F) = (6, 28) (36 = no linear syzygy)
+     F: T^2+T^3+T^4+T^5 | 1+T^1+T^2+T^3+T^4+T^6 | 1+T^1+T^4+T^7 | 1+T^1+T^2+T^3+T^4+T^8 | T^4+T^9 | T^2+T^4+T^10
+  dim F^3 = 28  (dim I_2, rank of I_2 (x) F -> Sym^3 F) = (6, 28) (36 = no linear syzygy)
+     F: 1+T^1+T^2+T^3 | T^2+T^4 | T^2+T^6 | T^2+T^7 | T^8+T^9 | T^10
+  dim F^3 = 28  (dim I_2, rank of I_2 (x) F -> Sym^3 F) = (6, 28) (36 = no linear syzygy)
+     F: 1+T^1+T^2+T^3 | T^2+T^4 | 1+T^1+T^5+T^6 | T^2+T^7 | 1+T^1+T^8+T^9 | 1+T^1+T^5+T^8+T^10
+  dim F^3 = 28  (dim I_2, rank of I_2 (x) F -> Sym^3 F) = (6, 28) (36 = no linear syzygy)
+     F: 1+T^1 | T^2+T^4+T^5+T^6 | T^3+T^7 | T^5+T^8 | T^2+T^3+T^5+T^9 | T^2+T^4+T^10

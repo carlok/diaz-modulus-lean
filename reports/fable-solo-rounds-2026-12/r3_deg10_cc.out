@@ -1,0 +1,13 @@
+cc dim N, N^2, N^3: 9 19 29 (expected 9, 19, 29)
+cc subspaces examined: 788035
+   (degree, dim F^2, dim F^4) = (5, 11, 21) : 3 
+   (degree, dim F^2, dim F^4) = (6, 12, 24) : 20 
+   (degree, dim F^2, dim F^4) = (6, 13, 25) : 112 
+   (degree, dim F^2, dim F^4) = (7, 13, 27) : 68 
+   (degree, dim F^2, dim F^4) = (7, 14, 28) : 432 
+   (degree, dim F^2, dim F^4) = (8, 14, 30) : 520 
+   (degree, dim F^2, dim F^4) = (8, 15, 31) : 3548   image genus 2
+   (degree, dim F^2, dim F^4) = (8, 15, 32) : 820   image genus 1
+   (degree, dim F^2, dim F^4) = (9, 15, 33) : 344   image genus 4
+   (degree, dim F^2, dim F^4) = (10, 15, 35) : 395   image genus 6
+   (degree, dim F^2, dim F^4) = (10, 15, 36) : 112   image genus 5

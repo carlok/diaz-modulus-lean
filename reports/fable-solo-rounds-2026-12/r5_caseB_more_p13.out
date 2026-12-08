@@ -1,0 +1,6 @@
+triple + 2 nodes: g = 4, deg L = 9; (dim N, dim X, dim Z[, control dim X, dim Z]): [(6, 2, 3, 2, 2), (6, 2, 3, 2, 2), (6, 2, 3, 2, 2)]
+cusp   + 2 nodes: g = 4, deg L = 9; (dim N, dim X, dim Z[, control dim X, dim Z]): [(6, 2, 3, 2, 2), (6, 2, 3, 2, 2), (6, 2, 3, 2, 2)]
+triple + 3 nodes: g = 5, deg L = 11; (dim N, dim X, dim Z[, control dim X, dim Z]): [(7, 2, 3, 2, 2), (7, 2, 3, 2, 2), (7, 2, 3, 2, 2)]
+cusp   + 3 nodes: g = 5, deg L = 11; (dim N, dim X, dim Z[, control dim X, dim Z]): [(7, 2, 3, 2, 2), (7, 2, 3, 2, 2), (7, 2, 3, 2, 2)]
+triple + 4 nodes: g = 6, deg L = 13; (dim N, dim X, dim Z[, control dim X, dim Z]): [(8, 2, 3), (8, 2, 3), (8, 2, 3)]
+cusp   + 4 nodes: g = 6, deg L = 13; (dim N, dim X, dim Z[, control dim X, dim Z]): [(8, 2, 3, 2, 2), (8, 2, 3, 2, 2), (8, 2, 3, 2, 2)]

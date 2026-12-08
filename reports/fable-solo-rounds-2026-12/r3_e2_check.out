@@ -1,0 +1,53 @@
+== two cusps at 0 and 1 (c = 1, 0)
+dim N, N^2, N^3: 8 17 26 (expected 8, 17, 26)
+subspaces examined: 10795
+   (11, 16, 21) 1 
+   (12, 18, 24) 4 
+   (13, 20, 27) 34 
+   (14, 21, 28) 216 
+   (14, 22, 30) 20 
+   (15, 23, 31) 104 
+   (15, 24, 33) 344 
+   subspaces with dim F^2 <= 15 and dim F^4 = 35: 0
+== two cusps at 0 and 1 (c = 0, 0)
+dim N, N^2, N^3: 8 17 26 (expected 8, 17, 26)
+subspaces examined: 10795
+   (11, 16, 21) 1 
+   (12, 18, 24) 4 
+   (13, 20, 27) 34 
+   (14, 21, 28) 216 
+   (14, 22, 30) 20 
+   (15, 23, 31) 104 
+   (15, 24, 33) 344 
+   subspaces with dim F^2 <= 15 and dim F^4 = 35: 0
+== tacnode at {0,1}
+dim N, N^2, N^3: 8 17 26 (expected 8, 17, 26)
+subspaces examined: 10795
+   (11, 16, 21) 1 
+   (12, 18, 24) 1 
+   (13, 20, 27) 14 
+   (14, 21, 28) 113 
+   (14, 22, 30) 12 
+   (15, 23, 31) 113 
+   (15, 24, 33) 198 
+   subspaces with dim F^2 <= 15 and dim F^4 = 35: 0
+== cusp with semigroup <2,5> at 0
+dim N, N^2, N^3: 8 17 26 (expected 8, 17, 26)
+subspaces examined: 10795
+   (11, 16, 21) 1 
+   (12, 18, 24) 2 
+   (13, 20, 27) 20 
+   (14, 21, 28) 108 
+   (14, 22, 30) 32 
+   (15, 23, 31) 216 
+   (15, 24, 33) 272 
+   subspaces with dim F^2 <= 15 and dim F^4 = 35: 0
+== cusp at 0 and node {1, infinity}
+dim N, N^2, N^3: 8 17 26 (expected 8, 17, 26)
+subspaces examined: 10795
+   (11, 16, 21) 1 
+   (12, 18, 24) 3 
+   (13, 20, 27) 29 
+   (14, 21, 28) 221 
+   (15, 24, 33) 266 
+   subspaces with dim F^2 <= 15 and dim F^4 = 35: 0
