@@ -1,0 +1,18 @@
+import Mathlib
+
+open Polynomial
+
+namespace DiazModulus
+
+/-- `dim k[X]/(w) = deg w` (via `AdjoinRoot.powerBasis`). -/
+theorem finrank_adjoinRoot_eq_natDegree {k : Type*} [Field k] (w : k[X]) (hw : w ≠ 0) :
+    Module.finrank k (AdjoinRoot w) = w.natDegree := by
+  rw [(AdjoinRoot.powerBasis hw).finrank, AdjoinRoot.powerBasis_dim]
+
+end DiazModulus
+
+open Polynomial in
+open DiazModulus in
+theorem solution {k : Type*} [Field k] (w : k[X]) (hw : w ≠ 0) :
+    Module.finrank k (AdjoinRoot w) = w.natDegree :=
+  DiazModulus.finrank_adjoinRoot_eq_natDegree w hw

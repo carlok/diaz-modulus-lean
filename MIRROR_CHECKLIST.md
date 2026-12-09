@@ -12,7 +12,7 @@ Two tiers.
 - **Library** — `Diaz/`: results ported to compile against this repository's pinned
   Mathlib, checked by CI. This checklist tracks it.
 
-As of the latest archived submission (2026-12-09): **740** of 740
+As of the latest archived submission (2026-12-09): **790** of 790
 Proved nodes are in the library. Of the rest, **0** marked high
 priority, **0** normal, **0** low (folklore,
 scaffolding, or an elementary case), **0** skipped as defective.
@@ -135,6 +135,7 @@ write-ups of the Open `FourExp.*` nodes, which accepted reductions import, are k
 | `DiazModulus.aligned_norm_free_no_rational_log_matrix` | yes | `Diaz/Mirror/aligned_norm_free_no_rational_log_matrix.lean` | done |  |
 | `DiazModulus.anisotropic_relation_four_exp_barrier` | yes | `Diaz/Mirror/anisotropic_relation_four_exp_barrier.lean` | done |  |
 | `DiazModulus.anisotropic_relation_on_circle` | yes | `Diaz/Mirror/anisotropic_relation_on_circle.lean` | done |  |
+| `DiazModulus.annihilator_sq_vanishes_on_mul_degreeLT_of_max_hankel_rank` | yes | `Diaz/Mirror/annihilator_sq_vanishes_on_mul_degreeLT_of_max_hankel_rank.lean` | done |  |
 | `DiazModulus.baker_columns_qbar_independent` | yes | `Diaz/Mirror/baker_columns_qbar_independent.lean` | done |  |
 | `DiazModulus.baker_rat_add_logAlg_free` | yes | `Diaz/Mirror/baker_rat_add_logAlg_free.lean` | done |  |
 | `DiazModulus.baker_two_logs` | yes | `Diaz/Mirror/baker_two_logs.lean` | done |  |
@@ -201,6 +202,7 @@ write-ups of the Open `FourExp.*` nodes, which accepted reductions import, are k
 | `DiazModulus.circle_point_two_pole_extension_carries_two_by_three_configuration` | yes | `Diaz/Mirror/circle_point_two_pole_extension_carries_two_by_three_configuration.lean` | done |  |
 | `DiazModulus.circle_point_two_pole_extension_excludes_squares_and_reciprocals` | yes | `Diaz/Mirror/circle_point_two_pole_extension_excludes_squares_and_reciprocals.lean` | done |  |
 | `DiazModulus.circle_points_indistinguishable` | yes | `Diaz/Mirror/circle_points_indistinguishable.lean` | done |  |
+| `DiazModulus.codim_one_subalgebra_adjoinRoot_eq_scalars_sup_conductor` | yes | `Diaz/Mirror/codim_one_subalgebra_adjoinRoot_eq_scalars_sup_conductor.lean` | done |  |
 | `DiazModulus.config_shifted_coprime_polynomial_factors` | yes | `Diaz/Mirror/config_shifted_coprime_polynomial_factors.lean` | done |  |
 | `DiazModulus.config_shifted_polynomial_spans` | yes | `Diaz/Mirror/config_shifted_polynomial_spans.lean` | done |  |
 | `DiazModulus.configuration_ratio_quadratic_of_not_degree_one` | yes | `Diaz/Mirror/configuration_ratio_quadratic_of_not_degree_one.lean` | done |  |
@@ -314,23 +316,35 @@ write-ups of the Open `FourExp.*` nodes, which accepted reductions import, are k
 | `DiazModulus.eval_eq_zero_on_span_of_addSubgroup` | yes | `Diaz/Mirror/eval_eq_zero_on_span_of_addSubgroup.lean` | done |  |
 | `DiazModulus.eval_torusDerivList_eq_zero` | yes | `Diaz/Mirror/eval_torusDerivList_eq_zero.lean` | done |  |
 | `DiazModulus.eval_torusDerivList_torusCoeffPoly` | yes | `Diaz/Mirror/eval_torusDerivList_torusCoeffPoly.lean` | done |  |
+| `DiazModulus.exists_algHom_of_mul_sub_smul_mem` | yes | `Diaz/Mirror/exists_algHom_of_mul_sub_smul_mem.lean` | done |  |
 | `DiazModulus.exists_boxHilb_family` | yes | `Diaz/Mirror/exists_boxHilb_family.lean` | done |  |
 | `DiazModulus.exists_card_mul_boxHilb_le_translates` | yes | `Diaz/Mirror/exists_card_mul_boxHilb_le_translates.lean` | done |  |
 | `DiazModulus.exists_chain_prime` | yes | `Diaz/Mirror/exists_chain_prime.lean` | done |  |
 | `DiazModulus.exists_circle_point_transcendental_over_logAlgTilde_closure` | yes | `Diaz/Mirror/exists_circle_point_transcendental_over_logAlgTilde_closure.lean` | done |  |
+| `DiazModulus.exists_codim_two_ideal_of_finrank_sq_eq_succ` | yes | `Diaz/Mirror/exists_codim_two_ideal_of_finrank_sq_eq_succ.lean` | done |  |
 | `DiazModulus.exists_coord_complement` | yes | `Diaz/Mirror/exists_coord_complement.lean` | done |  |
 | `DiazModulus.exists_coordinate_section_add` | yes | `Diaz/Mirror/exists_coordinate_section_add.lean` | done |  |
 | `DiazModulus.exists_coordinate_section_mul` | yes | `Diaz/Mirror/exists_coordinate_section_mul.lean` | done |  |
+| `DiazModulus.exists_fixed_scheme_of_not_two_by_three_configuration` | yes | `Diaz/Mirror/exists_fixed_scheme_of_not_two_by_three_configuration.lean` | done |  |
 | `DiazModulus.exists_isRegular_quotient_ofList` | yes | `Diaz/Mirror/exists_isRegular_quotient_ofList.lean` | done |  |
 | `DiazModulus.exists_isWeaklyRegular_append_of_height` | yes | `Diaz/Mirror/exists_isWeaklyRegular_append_of_height.lean` | done |  |
 | `DiazModulus.exists_isWeaklyRegular_vanishing` | yes | `Diaz/Mirror/exists_isWeaklyRegular_vanishing.lean` | done |  |
 | `DiazModulus.exists_le_translate_of_le_torusVanishing` | yes | `Diaz/Mirror/exists_le_translate_of_le_torusVanishing.lean` | done |  |
 | `DiazModulus.exists_mem_forall_notMem_of_not_subset` | yes | `Diaz/Mirror/exists_mem_forall_notMem_of_not_subset.lean` | done |  |
+| `DiazModulus.exists_mem_isCoprime_of_forall_exists_eval_ne_zero` | yes | `Diaz/Mirror/exists_mem_isCoprime_of_forall_exists_eval_ne_zero.lean` | done |  |
 | `DiazModulus.exists_mem_isSMulRegular_of_associatedPrimes` | yes | `Diaz/Mirror/exists_mem_isSMulRegular_of_associatedPrimes.lean` | done |  |
+| `DiazModulus.exists_mul_mem_ker_of_mul_sub_smul_mem` | yes | `Diaz/Mirror/exists_mul_mem_ker_of_mul_sub_smul_mem.lean` | done |  |
 | `DiazModulus.exists_ne_zero_mulVec_eq_zero_of_minors` | yes | `Diaz/Mirror/exists_ne_zero_mulVec_eq_zero_of_minors.lean` | done |  |
 | `DiazModulus.exists_noncandidate_transcendental_on_circle` | yes | `Diaz/Mirror/exists_noncandidate_transcendental_on_circle.lean` | done |  |
+| `DiazModulus.exists_nondegenerate_trace_form_of_hankel_rank_eq_natDegree` | yes | `Diaz/Mirror/exists_nondegenerate_trace_form_of_hankel_rank_eq_natDegree.lean` | done |  |
 | `DiazModulus.exists_obstruction` | yes | `Diaz/Mirror/exists_obstruction.lean` | done |  |
+| `DiazModulus.exists_pencil_finrank_ker_ge_of_le_subalgebra_mul` | yes | `Diaz/Mirror/exists_pencil_finrank_ker_ge_of_le_subalgebra_mul.lean` | done |  |
+| `DiazModulus.exists_pencil_finrank_ker_subalgebra_mul_ge` | yes | `Diaz/Mirror/exists_pencil_finrank_ker_subalgebra_mul_ge.lean` | done |  |
+| `DiazModulus.exists_pencil_member_finrank_ker_ge` | yes | `Diaz/Mirror/exists_pencil_member_finrank_ker_ge.lean` | done |  |
+| `DiazModulus.exists_quadratic_divisor_pencil_of_finrank_eq_six` | yes | `Diaz/Mirror/exists_quadratic_divisor_pencil_of_finrank_eq_six.lean` | done |  |
 | `DiazModulus.exists_sse_lifts` | yes | `Diaz/Mirror/exists_sse_lifts.lean` | done |  |
+| `DiazModulus.exists_subalgebra_codim_sub_two_of_isotropic_finrank_sq_eq_succ` | yes | `Diaz/Mirror/exists_subalgebra_codim_sub_two_of_isotropic_finrank_sq_eq_succ.lean` | done |  |
+| `DiazModulus.exists_subalgebra_of_one_mem_of_mul_le` | yes | `Diaz/Mirror/exists_subalgebra_of_one_mem_of_mul_le.lean` | done |  |
 | `DiazModulus.exists_tangent_dual` | yes | `Diaz/Mirror/exists_tangent_dual.lean` | done |  |
 | `DiazModulus.exists_tangent_dual_cosets` | yes | `Diaz/Mirror/exists_tangent_dual_cosets.lean` | done |  |
 | `DiazModulus.exists_translation_algEquiv` | yes | `Diaz/Mirror/exists_translation_algEquiv.lean` | done |  |
@@ -343,6 +357,18 @@ write-ups of the Open `FourExp.*` nodes, which accepted reductions import, are k
 | `DiazModulus.exp_mul_or_exp_sq_mul_transcendental` | yes | `Diaz/Mirror/exp_mul_or_exp_sq_mul_transcendental.lean` | done |  |
 | `DiazModulus.exp_pi_sq_or_exp_i_pi_cube_transcendental` | yes | `Diaz/Mirror/exp_pi_sq_or_exp_i_pi_cube_transcendental.lean` | done |  |
 | `DiazModulus.exp_two_pi_I_mul_transcendental_of_normSq_rat` | yes | `Diaz/Mirror/exp_two_pi_I_mul_transcendental_of_normSq_rat.lean` | done |  |
+| `DiazModulus.finite_setOf_hankel_ker_finrank_lt_along_line` | yes | `Diaz/Mirror/finite_setOf_hankel_ker_finrank_lt_along_line.lean` | done |  |
+| `DiazModulus.finrank_add_finrank_le_of_trace_form_orthogonal` | yes | `Diaz/Mirror/finrank_add_finrank_le_of_trace_form_orthogonal.lean` | done |  |
+| `DiazModulus.finrank_adjoinRoot_eq_natDegree` | yes | `Diaz/Mirror/finrank_adjoinRoot_eq_natDegree.lean` | done |  |
+| `DiazModulus.finrank_degreeLT_mk_mem_subalgebra_mul_eq` | yes | `Diaz/Mirror/finrank_degreeLT_mk_mem_subalgebra_mul_eq.lean` | done |  |
+| `DiazModulus.finrank_ker_mul_adjoinRoot_mk_le_natDegree` | yes | `Diaz/Mirror/finrank_ker_mul_adjoinRoot_mk_le_natDegree.lean` | done |  |
+| `DiazModulus.finrank_multiplier_add_one_of_finrank_sq_eq_succ` | yes | `Diaz/Mirror/finrank_multiplier_add_one_of_finrank_sq_eq_succ.lean` | done |  |
+| `DiazModulus.finrank_pencil_ker_subalgebra_mul_add_ge` | yes | `Diaz/Mirror/finrank_pencil_ker_subalgebra_mul_add_ge.lean` | done |  |
+| `DiazModulus.finrank_ratio_mod_add_finrank_mul_mem_eq` | yes | `Diaz/Mirror/finrank_ratio_mod_add_finrank_mul_mem_eq.lean` | done |  |
+| `DiazModulus.finrank_reflect_comp_add_const_image_eq` | yes | `Diaz/Mirror/finrank_reflect_comp_add_const_image_eq.lean` | done |  |
+| `DiazModulus.finrank_residue_orthogonal_subalgebra_eq_codim` | yes | `Diaz/Mirror/finrank_residue_orthogonal_subalgebra_eq_codim.lean` | done |  |
+| `DiazModulus.finrank_sq_ratio_mod_add_of_mul_degreeLT_le_sq` | yes | `Diaz/Mirror/finrank_sq_ratio_mod_add_of_mul_degreeLT_le_sq.lean` | done |  |
+| `DiazModulus.finrank_sq_reflect_comp_add_const_image_eq` | yes | `Diaz/Mirror/finrank_sq_reflect_comp_add_const_image_eq.lean` | done |  |
 | `DiazModulus.fischler_centralizer` | yes | `Diaz/Mirror/fischler_centralizer.lean` | done |  |
 | `DiazModulus.fischler_centralizer_nb` | yes | `Diaz/Mirror/fischler_centralizer_nb.lean` | done |  |
 | `DiazModulus.fischler_commute_of_trace` | yes | `Diaz/Mirror/fischler_commute_of_trace.lean` | done |  |
@@ -399,6 +425,8 @@ write-ups of the Open `FourExp.*` nodes, which accepted reductions import, are k
 | `DiazModulus.generic_qbar_homogeneous_four_exp_barrier` | yes | `Diaz/Mirror/generic_qbar_homogeneous_four_exp_barrier.lean` | done |  |
 | `DiazModulus.generic_quadratic_relation_is_norm` | yes | `Diaz/Mirror/generic_quadratic_relation_is_norm.lean` | done |  |
 | `DiazModulus.geometric_triple_not_logs` | yes | `Diaz/Mirror/geometric_triple_not_logs.lean` | done |  |
+| `DiazModulus.hankel_form_eq_zero_on_degreeLT_iff` | yes | `Diaz/Mirror/hankel_form_eq_zero_on_degreeLT_iff.lean` | done |  |
+| `DiazModulus.hankel_ker_generators_dependent_of_not_two_by_three_configuration` | yes | `Diaz/Mirror/hankel_ker_generators_dependent_of_not_two_by_three_configuration.lean` | done |  |
 | `DiazModulus.height_le_length_of_mem_associatedPrimes` | yes | `Diaz/Mirror/height_le_length_of_mem_associatedPrimes.lean` | done |  |
 | `DiazModulus.hermite_lindemann_holds` | yes | `Diaz/HermiteLindemann.lean` | done |  |
 | `DiazModulus.hlow_le_boxHilb` | yes | `Diaz/Mirror/hlow_le_boxHilb.lean` | done |  |
@@ -492,8 +520,10 @@ write-ups of the Open `FourExp.*` nodes, which accepted reductions import, are k
 | `DiazModulus.matrix_rank_le_of_zero_block` | yes | `Diaz/Mirror/matrix_rank_le_of_zero_block.lean` | done |  |
 | `DiazModulus.matrix_rank_map_field` | yes | `Diaz/Mirror/matrix_rank_map_field.lean` | done |  |
 | `DiazModulus.mem_logAlg_adjoin_circle_point_iff` | yes | `Diaz/Mirror/mem_logAlg_adjoin_circle_point_iff.lean` | done |  |
+| `DiazModulus.mem_of_forall_dual_apply_eq_zero` | yes | `Diaz/Mirror/mem_of_forall_dual_apply_eq_zero.lean` | done |  |
 | `DiazModulus.mobius_progression_space_contains_square_or_reciprocal` | yes | `Diaz/Mirror/mobius_progression_space_contains_square_or_reciprocal.lean` | done |  |
 | `DiazModulus.mobius_ratio_configuration_u_multiplier_triple` | yes | `Diaz/Mirror/mobius_ratio_configuration_u_multiplier_triple.lean` | done |  |
+| `DiazModulus.mul_eq_zero_of_isotropic_eigenvector_of_mul_mem` | yes | `Diaz/Mirror/mul_eq_zero_of_isotropic_eigenvector_of_mul_mem.lean` | done |  |
 | `DiazModulus.multiplicityEstimateElem` | yes | `Diaz/Mirror/multiplicityEstimateElem.lean` | done |  |
 | `DiazModulus.nat_telescope_iter` | yes | `Diaz/Mirror/nat_telescope_iter.lean` | done |  |
 | `DiazModulus.nat_telescope_step` | yes | `Diaz/Mirror/nat_telescope_step.lean` | done |  |
@@ -583,8 +613,13 @@ write-ups of the Open `FourExp.*` nodes, which accepted reductions import, are k
 | `DiazModulus.recip_pi_not_log_of_two_by_two_determinant_conjecture` | yes | `Diaz/Mirror/recip_pi_not_log_of_two_by_two_determinant_conjecture.lean` | done |  |
 | `DiazModulus.recip_pi_not_log_real_or_imag` | yes | `Diaz/Mirror/recip_pi_not_log_real_or_imag.lean` | done |  |
 | `DiazModulus.recip_pi_or_pi_cube` | yes | `Diaz/Mirror/recip_pi_or_pi_cube.lean` | done |  |
+| `DiazModulus.reflect_comp_add_const_image_base_point_free_of_natDegree` | yes | `Diaz/Mirror/reflect_comp_add_const_image_base_point_free_of_natDegree.lean` | done |  |
+| `DiazModulus.reflect_comp_add_const_image_fixed_scheme` | yes | `Diaz/Mirror/reflect_comp_add_const_image_fixed_scheme.lean` | done |  |
+| `DiazModulus.reflect_comp_add_const_inverse_on_degree_le` | yes | `Diaz/Mirror/reflect_comp_add_const_inverse_on_degree_le.lean` | done |  |
+| `DiazModulus.reflect_comp_add_const_mul` | yes | `Diaz/Mirror/reflect_comp_add_const_mul.lean` | done |  |
 | `DiazModulus.remond_commuting_end` | yes | `Diaz/Mirror/remond_commuting_end.lean` | done |  |
 | `DiazModulus.remond_commuting_subspaces` | yes | `Diaz/Mirror/remond_commuting_subspaces.lean` | done |  |
+| `DiazModulus.residue_pairing_degreeLT_nondegenerate` | yes | `Diaz/Mirror/residue_pairing_degreeLT_nondegenerate.lean` | done |  |
 | `DiazModulus.restrictSupport_block_filtration` | yes | `Diaz/Mirror/restrictSupport_block_filtration.lean` | done |  |
 | `DiazModulus.ringHom_preserves_linearIndependent` | yes | `Diaz/Mirror/ringHom_preserves_linearIndependent.lean` | done |  |
 | `DiazModulus.ringKrullDim_quotient_sectionIdeal_le` | yes | `Diaz/Mirror/ringKrullDim_quotient_sectionIdeal_le.lean` | done |  |
@@ -623,6 +658,7 @@ write-ups of the Open `FourExp.*` nodes, which accepted reductions import, are k
 | `DiazModulus.sixExponentials_cannot_refute_candidate` | yes | `Diaz/NoGo.lean` | done |  |
 | `DiazModulus.six_exponentials` | yes | `Diaz/Mirror/six_exponentials.lean` | done |  |
 | `DiazModulus.span_logAlg_theorem_D_properties` | yes | `Diaz/Mirror/span_logAlg_theorem_D_properties.lean` | done |  |
+| `DiazModulus.sq_le_degreeLT_of_le_degreeLT` | yes | `Diaz/Mirror/sq_le_degreeLT_of_le_degreeLT.lean` | done |  |
 | `DiazModulus.sse_independence_facts` | yes | `Diaz/Mirror/sse_independence_facts.lean` | done |  |
 | `DiazModulus.sse_relRank_generic` | yes | `Diaz/Mirror/sse_relRank_generic.lean` | done |  |
 | `DiazModulus.sse_relRank_rational` | yes | `Diaz/Mirror/sse_relRank_rational.lean` | done |  |
@@ -650,8 +686,22 @@ write-ups of the Open `FourExp.*` nodes, which accepted reductions import, are k
 | `DiazModulus.transfer_breaks_exactly` | yes | `Diaz/Mirror/transfer_breaks_exactly.lean` | done |  |
 | `DiazModulus.two_algebraically_independent_of_exp_column` | yes | `Diaz/Mirror/two_algebraically_independent_of_exp_column.lean` | done |  |
 | `DiazModulus.two_by_three_configuration_forces_progression` | yes | `Diaz/Mirror/two_by_three_configuration_forces_progression.lean` | done |  |
+| `DiazModulus.two_by_three_configuration_of_common_root_or_degree_lt` | yes | `Diaz/Mirror/two_by_three_configuration_of_common_root_or_degree_lt.lean` | done |  |
+| `DiazModulus.two_by_three_configuration_of_degree_2n_sub_4_of_finrank_sq_le` | yes | `Diaz/Mirror/two_by_three_configuration_of_degree_2n_sub_4_of_finrank_sq_le.lean` | done |  |
+| `DiazModulus.two_by_three_configuration_of_degree_add_five_le_two_mul_finrank` | yes | `Diaz/Mirror/two_by_three_configuration_of_degree_add_five_le_two_mul_finrank.lean` | done |  |
+| `DiazModulus.two_by_three_configuration_of_degree_le_eight_of_pencil` | yes | `Diaz/Mirror/two_by_three_configuration_of_degree_le_eight_of_pencil.lean` | done |  |
+| `DiazModulus.two_by_three_configuration_of_fixed_scheme_of_natDegree_eq` | yes | `Diaz/Mirror/two_by_three_configuration_of_fixed_scheme_of_natDegree_eq.lean` | done |  |
+| `DiazModulus.two_by_three_configuration_of_le_subalgebra_mul` | yes | `Diaz/Mirror/two_by_three_configuration_of_le_subalgebra_mul.lean` | done |  |
+| `DiazModulus.two_by_three_configuration_of_mul_common_factor` | yes | `Diaz/Mirror/two_by_three_configuration_of_mul_common_factor.lean` | done |  |
+| `DiazModulus.two_by_three_configuration_of_mul_degreeLT_four_le` | yes | `Diaz/Mirror/two_by_three_configuration_of_mul_degreeLT_four_le.lean` | done |  |
+| `DiazModulus.two_by_three_configuration_of_pencil_kernel` | yes | `Diaz/Mirror/two_by_three_configuration_of_pencil_kernel.lean` | done |  |
+| `DiazModulus.two_by_three_configuration_of_reflect_comp_add_const_image` | yes | `Diaz/Mirror/two_by_three_configuration_of_reflect_comp_add_const_image.lean` | done |  |
 | `DiazModulus.two_by_three_configuration_ratio_degree_le_two` | yes | `Diaz/Mirror/two_by_three_configuration_ratio_degree_le_two.lean` | done |  |
 | `DiazModulus.two_by_two_config_critical_progression` | yes | `Diaz/Mirror/two_by_two_config_critical_progression.lean` | done |  |
+| `DiazModulus.two_le_finrank_residue_orthogonal_degreeLT` | yes | `Diaz/Mirror/two_le_finrank_residue_orthogonal_degreeLT.lean` | done |  |
+| `DiazModulus.two_mul_finrank_isotropic_le_of_trace_form_nondegenerate` | yes | `Diaz/Mirror/two_mul_finrank_isotropic_le_of_trace_form_nondegenerate.lean` | done |  |
+| `DiazModulus.two_mul_finrank_le_finrank_inf_hankel_ker_add_of_isotropic` | yes | `Diaz/Mirror/two_mul_finrank_le_finrank_inf_hankel_ker_add_of_isotropic.lean` | done |  |
+| `DiazModulus.two_mul_finrank_le_two_mul_finrank_inf_hankel_ker_add_rank` | yes | `Diaz/Mirror/two_mul_finrank_le_two_mul_finrank_inf_hankel_ker_add_rank.lean` | done |  |
 | `DiazModulus.two_orbit_configuration_invisible_to_four_dimensional_extensions` | yes | `Diaz/Mirror/two_orbit_configuration_invisible_to_four_dimensional_extensions.lean` | done |  |
 | `DiazModulus.two_orbit_space_excludes_squares_and_reciprocals` | yes | `Diaz/Mirror/two_orbit_space_excludes_squares_and_reciprocals.lean` | done |  |
 | `DiazModulus.two_orbit_space_visible_to_four_dimensional_extensions_iff_common_zero` | yes | `Diaz/Mirror/two_orbit_space_visible_to_four_dimensional_extensions_iff_common_zero.lean` | done |  |
