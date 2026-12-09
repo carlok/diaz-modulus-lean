@@ -1,0 +1,22 @@
+p=11 seed=3
+E3 n=6 two nodes: dimN=7 dimF2=15 config=('deg', 2, [1, 0, 9], [0, 1, 0]) t=0.0s
+E3 n=6 two nodes: dimN=7 dimF2=15 config=('deg', 2, [1, 0, 9], [0, 1, 3]) t=0.0s
+E3 n=6 two nodes: dimN=7 dimF2=15 config=('deg', 2, [1, 0, 9], [0, 1, 8]) t=0.0s
+E3 n=6 triple point: dimN=7 dimF2=15 config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E3 n=6 triple point: dimN=7 dimF2=15 config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E3 n=6 triple point: dimN=7 dimF2=15 config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E3 n=6 cusp t^3: dimN=7 dimF2=15 config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E3 n=6 cusp t^3: dimN=7 dimF2=15 config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E3 n=6 cusp t^3: dimN=7 dimF2=15 config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E3 n=6 node+cusp: dimN=7 dimF2=15 config=('deg', 2, [1, 0, 0], [0, 1, 8]) t=0.0s
+E3 n=6 node+cusp: dimN=7 dimF2=15 config=('deg', 2, [1, 0, 9], [0, 1, 7]) t=0.0s
+E3 n=6 node+cusp: dimN=7 dimF2=15 config=('deg', 2, [1, 0, 4], [0, 1, 7]) t=0.0s
+E3 n=6 tacnode: dimN=7 dimF2=15 config=('deg', 2, [1, 0, 1], [0, 1, 10]) t=0.0s
+E3 n=6 tacnode: dimN=7 dimF2=15 config=('deg', 2, [1, 0, 7], [0, 1, 10]) t=0.0s
+E3 n=6 tacnode: dimN=7 dimF2=15 config=('deg', 2, [1, 0, 3], [0, 1, 9]) t=0.0s
+E3 n=7 two nodes: dimN=9 dimF2=19 config=('deg', 2, [1, 0, 8], [0, 1, 8]) t=0.0s
+E3 n=7 two nodes: dimN=9 dimF2=19 config=('deg', 2, [1, 0, 0], [0, 1, 5]) t=0.0s
+E3 n=7 triple point: dimN=9 dimF2=19 config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E3 n=7 triple point: dimN=9 dimF2=19 config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E3 n=7 tacnode: dimN=9 dimF2=19 config=('deg', 2, [1, 0, 5], [0, 1, 1]) t=0.0s
+E3 n=7 tacnode: dimN=9 dimF2=19 config=('deg', 2, [1, 0, 10], [0, 1, 6]) t=0.0s

@@ -1,0 +1,88 @@
+case cusp seed 1 w [0, 0, 0, 0, 10006, 0, 1] pi0 [0, 0, 1] iota [0, 0, 7805, 682, 2202, 9325] a [0, 0, 1033, 4179, 1931, 8117]
+dim F^2 = 15 (3n-3 = 15 )
+dim Psi = d = 2 (c-1 = 2 )
+psi #0: rank 6, gcd of kernel = [0, 0, 0, 0, 10006, 0, 1] (w monic = [0, 0, 0, 0, 10006, 0, 1]), dim F cap ker = 3
+psi #1: rank 6, gcd of kernel = [0, 0, 0, 0, 10006, 0, 1] (w monic = [0, 0, 0, 0, 10006, 0, 1]), dim F cap ker = 3
+psi #2: rank 6, gcd of kernel = [0, 0, 0, 0, 10006, 0, 1] (w monic = [0, 0, 0, 0, 10006, 0, 1]), dim F cap ker = 3
+dim S, S^2, S^3 = 3 4 5
+dim Sigma = 4
+dim Sigma0 = Ann(pi0) = 2 ; iota in Sigma0: True
+dim Q0 = 1
+number of g = alpha + beta T (up to scalar, mod k pi0) with dim ker m_g >= 2: 0 []
+gcd of minors in t (g = t + T): [2265, 7724, 1] degree 2
+discriminant is a square mod p: False
+---
+case cusp seed 2 w [0, 0, 0, 0, 10006, 0, 1] pi0 [0, 0, 1] iota [0, 0, 9080, 8507, 927, 1500] a [0, 0, 1390, 5915, 2770, 5048]
+dim F^2 = 15 (3n-3 = 15 )
+dim Psi = d = 2 (c-1 = 2 )
+psi #0: rank 6, gcd of kernel = [0, 0, 0, 0, 10006, 0, 1] (w monic = [0, 0, 0, 0, 10006, 0, 1]), dim F cap ker = 3
+psi #1: rank 6, gcd of kernel = [0, 0, 0, 0, 10006, 0, 1] (w monic = [0, 0, 0, 0, 10006, 0, 1]), dim F cap ker = 3
+psi #2: rank 6, gcd of kernel = [0, 0, 0, 0, 10006, 0, 1] (w monic = [0, 0, 0, 0, 10006, 0, 1]), dim F cap ker = 3
+dim S, S^2, S^3 = 3 4 5
+dim Sigma = 4
+dim Sigma0 = Ann(pi0) = 2 ; iota in Sigma0: True
+dim Q0 = 1
+number of g = alpha + beta T (up to scalar, mod k pi0) with dim ker m_g >= 2: 0 []
+gcd of minors in t (g = t + T): [487, 9111, 1] degree 2
+discriminant is a square mod p: False
+---
+case cusp seed 3 w [0, 0, 0, 0, 10006, 0, 1] pi0 [0, 0, 1] iota [0, 0, 6108, 298, 3899, 9709] a [0, 0, 8916, 2136, 6061, 9894]
+dim F^2 = 15 (3n-3 = 15 )
+dim Psi = d = 2 (c-1 = 2 )
+psi #0: rank 6, gcd of kernel = [0, 0, 0, 0, 10006, 0, 1] (w monic = [0, 0, 0, 0, 10006, 0, 1]), dim F cap ker = 3
+psi #1: rank 6, gcd of kernel = [0, 0, 0, 0, 10006, 0, 1] (w monic = [0, 0, 0, 0, 10006, 0, 1]), dim F cap ker = 3
+psi #2: rank 6, gcd of kernel = [0, 0, 0, 0, 10006, 0, 1] (w monic = [0, 0, 0, 0, 10006, 0, 1]), dim F cap ker = 3
+dim S, S^2, S^3 = 3 4 5
+dim Sigma = 4
+dim Sigma0 = Ann(pi0) = 2 ; iota in Sigma0: True
+dim Q0 = 1
+number of g = alpha + beta T (up to scalar, mod k pi0) with dim ker m_g >= 2: 0 []
+gcd of minors in t (g = t + T): [3571, 9018, 1] degree 2
+discriminant is a square mod p: False
+---
+case node seed 1 w [0, 9887, 274, 9782, 85, 9992, 1] pi0 [0, 10006, 1] iota [2202, 2980, 2508, 9958, 6496, 8079] a [0, 8974, 6861, 2248, 3821, 8117]
+dim F^2 = 15 (3n-3 = 15 )
+dim Psi = d = 2 (c-1 = 2 )
+psi #0: rank 6, gcd of kernel = [0, 9887, 274, 9782, 85, 9992, 1] (w monic = [0, 9887, 274, 9782, 85, 9992, 1]), dim F cap ker = 3
+psi #1: rank 6, gcd of kernel = [0, 9887, 274, 9782, 85, 9992, 1] (w monic = [0, 9887, 274, 9782, 85, 9992, 1]), dim F cap ker = 3
+psi #2: rank 6, gcd of kernel = [0, 9887, 274, 9782, 85, 9992, 1] (w monic = [0, 9887, 274, 9782, 85, 9992, 1]), dim F cap ker = 3
+dim S, S^2, S^3 = 3 4 5
+dim Sigma = 4
+dim Sigma0 = Ann(pi0) = 2 ; iota in Sigma0: True
+dim Q0 = 1
+number of g = alpha + beta T (up to scalar, mod k pi0) with dim ker m_g >= 2: 0 []
+gcd of minors in t (g = t + T): [5984, 8791, 1] degree 2
+discriminant is a square mod p: False
+---
+case node seed 2 w [0, 9887, 274, 9782, 85, 9992, 1] pi0 [0, 10006, 1] iota [927, 2018, 4546, 9591, 826, 3033] a [0, 8617, 5482, 3145, 7729, 5048]
+dim F^2 = 15 (3n-3 = 15 )
+dim Psi = d = 2 (c-1 = 2 )
+psi #0: rank 6, gcd of kernel = [0, 9887, 274, 9782, 85, 9992, 1] (w monic = [0, 9887, 274, 9782, 85, 9992, 1]), dim F cap ker = 3
+psi #1: rank 6, gcd of kernel = [0, 9887, 274, 9782, 85, 9992, 1] (w monic = [0, 9887, 274, 9782, 85, 9992, 1]), dim F cap ker = 3
+psi #2: rank 6, gcd of kernel = [0, 9887, 274, 9782, 85, 9992, 1] (w monic = [0, 9887, 274, 9782, 85, 9992, 1]), dim F cap ker = 3
+dim S, S^2, S^3 = 3 4 5
+dim Sigma = 4
+dim Sigma0 = Ann(pi0) = 2 ; iota in Sigma0: True
+dim Q0 = 1
+number of g = alpha + beta T (up to scalar, mod k pi0) with dim ker m_g >= 2: 2 ['g=T+365', 'g=T+7615']
+g=T+365: dim Z = 3, X Z in F: True
+g=T+7615: dim Z = 3, X Z in F: True
+gcd of minors in t (g = t + T): [7536, 2027, 1] degree 2
+discriminant is a square mod p: True
+---
+case node seed 3 w [0, 9887, 274, 9782, 85, 9992, 1] pi0 [0, 10006, 1] iota [3899, 5422, 2723, 6271, 7803, 7802] a [0, 1091, 6780, 6082, 6174, 9894]
+dim F^2 = 15 (3n-3 = 15 )
+dim Psi = d = 2 (c-1 = 2 )
+psi #0: rank 6, gcd of kernel = [0, 9887, 274, 9782, 85, 9992, 1] (w monic = [0, 9887, 274, 9782, 85, 9992, 1]), dim F cap ker = 3
+psi #1: rank 6, gcd of kernel = [0, 9887, 274, 9782, 85, 9992, 1] (w monic = [0, 9887, 274, 9782, 85, 9992, 1]), dim F cap ker = 3
+psi #2: rank 6, gcd of kernel = [0, 9887, 274, 9782, 85, 9992, 1] (w monic = [0, 9887, 274, 9782, 85, 9992, 1]), dim F cap ker = 3
+dim S, S^2, S^3 = 3 4 5
+dim Sigma = 4
+dim Sigma0 = Ann(pi0) = 2 ; iota in Sigma0: True
+dim Q0 = 1
+number of g = alpha + beta T (up to scalar, mod k pi0) with dim ker m_g >= 2: 2 ['g=T+489', 'g=T+5510']
+g=T+489: dim Z = 3, X Z in F: True
+g=T+5510: dim Z = 3, X Z in F: True
+gcd of minors in t (g = t + T): [2507, 4008, 1] degree 2
+discriminant is a square mod p: True
+---

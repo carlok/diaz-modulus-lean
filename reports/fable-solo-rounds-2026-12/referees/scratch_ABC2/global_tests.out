@@ -1,0 +1,59 @@
+== Case A test: <3,4,5>@0 + spatial triple pt@{1,2,-1}, g=4
+  g = 4, eta's = [('x', 1, 2), ('y', 1, 2)], h0(L) = 6 (expect 6), h0(omega) = 4 (expect 4)
+  g' = 0, h0(CL) = 4 (chi = 4)
+  h0(M) = 2 (>=2), h0(CL M^-1) = 3 (>= 1+sum eta = 3)
+  [<3,4,5>@0 + spatial triple pt@{1,2,-1}, g=4] dim X = 2, dim Z = 3, all XZ in N: True
+== Case A test: <3,4,5>@0 + <3,4,5>@1 + cusp@2, g=5 (g'=1)
+  g = 5, eta's = [('x', 1, 2), ('y', 1, 2), ('z', 0, 1)], h0(L) = 7 (expect 7), h0(omega) = 5 (expect 5)
+  g' = 1, h0(CL) = 5 (chi = 5)
+  h0(M) = 2 (>=2), h0(CL M^-1) = 3 (>= 1+sum eta = 3)
+  [<3,4,5>@0 + <3,4,5>@1 + cusp@2, g=5 (g'=1)] dim X = 2, dim Z = 3, all XZ in N: True
+== Case A test: <4,5,6,7>-type single point eta=2? use <4,5,6,7>@0 + cusp@1, g=4
+  g = 4, eta's = [('x', 2, 3), ('z', 0, 1)], h0(L) = 6 (expect 6), h0(omega) = 4 (expect 4)
+  g' = 1, h0(CL) = 5 (chi = 5)
+  h0(M) = 2 (>=2), h0(CL M^-1) = 3 (>= 1+sum eta = 3)
+  [<4,5,6,7>-type single point eta=2? use <4,5,6,7>@0 + cusp@1, g=4] dim X = 2, dim Z = 3, all XZ in N: True
+== Case B test: <4,5,7>@0, g=4
+  g = 4, (eta,t) at x = (1, 2), h0(L) = 6 (expect 6)
+  at x: N_x invertible over B: True;  N_x * w1_x == mL_x: True
+  h0(w1) = 2 (g1 = 2), h0(m_x L) = 5 (chi = 5)
+  h0(w1(-D)) = 2 (>=2), h0(N(D)) = 3 (>=3)
+  [<4,5,7>@0, g=4] dim X = 2, dim Z = 3, all XZ in N: True
+== Case B test: <4,5,7>@0 + cusp@1, g=5, D=pt 5
+  g = 5, (eta,t) at x = (1, 2), h0(L) = 7 (expect 7)
+  at x: N_x invertible over B: True;  N_x * w1_x == mL_x: True
+  h0(w1) = 3 (g1 = 3), h0(m_x L) = 6 (chi = 6)
+  h0(w1(-D)) = 2 (>=2), h0(N(D)) = 3 (>=3)
+  [<4,5,7>@0 + cusp@1, g=5, D=pt 5] dim X = 2, dim Z = 3, all XZ in N: True
+== Case B test: triple pt@{1,2,-1} + <2,5>@3, g=4
+  g = 4, (eta,t) at x = (1, 2), h0(L) = 6 (expect 6)
+  at x: N_x invertible over B: True;  N_x * w1_x == mL_x: True
+  h0(w1) = 2 (g1 = 2), h0(m_x L) = 5 (chi = 5)
+  h0(w1(-D)) = 2 (>=2), h0(N(D)) = 3 (>=3)
+  [triple pt@{1,2,-1} + <2,5>@3, g=4] dim X = 2, dim Z = 3, all XZ in N: True
+== Case B test: triple pt@{1,2,-1} + <2,7>@3, g=5, D=pt 7
+  g = 5, (eta,t) at x = (1, 2), h0(L) = 7 (expect 7)
+  at x: N_x invertible over B: True;  N_x * w1_x == mL_x: True
+  h0(w1) = 3 (g1 = 3), h0(m_x L) = 6 (chi = 6)
+  h0(w1(-D)) = 2 (>=2), h0(N(D)) = 3 (>=3)
+  [triple pt@{1,2,-1} + <2,7>@3, g=5, D=pt 7] dim X = 2, dim Z = 3, all XZ in N: True
+== Case B test: <3,4,5>@0 + <2,5>@1 + cusp@2, g=5, D = pt 4
+  g = 5, (eta,t) at x = (1, 2), h0(L) = 7 (expect 7)
+  at x: N_x invertible over B: True;  N_x * w1_x == mL_x: True
+  h0(w1) = 3 (g1 = 3), h0(m_x L) = 6 (chi = 6)
+  h0(w1(-D)) = 2 (>=2), h0(N(D)) = 3 (>=3)
+  [<3,4,5>@0 + <2,5>@1 + cusp@2, g=5, D = pt 4] dim X = 2, dim Z = 3, all XZ in N: True
+== Prop A test: <4,5,6>@0 + cusp@1, g=5, I at the <4,5,6> point
+Traceback (most recent call last):
+  File "referees/scratch_ABC2/global_tests.py", line 390, in <module>
+    res['P1'] = propA("<4,5,6>@0 + cusp@1, g=5, I at the <4,5,6> point", [('x', [0], O456), ('z', [1], S23)],
+                ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                      {'x': f5}, {"x": [f5, a, series_vec(1, 0, [0]*7 + [1, 0, 2])]})
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "referees/scratch_ABC2/global_tests.py", line 358, in propA
+    colI += length(O, I); colI2 += length(O, J2); colI1 += length(O, J1)
+                                   ~~~~~~^^^^^^^
+  File "referees/scratch_ABC2/lib.py", line 197, in length
+    assert Mbig.contains(Msmall), "not a submodule"
+           ~~~~~~~~~~~~~^^^^^^^^
+AssertionError: not a submodule

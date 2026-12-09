@@ -700,5 +700,6 @@ public import Diaz.Mirror.dalag_prop_12_4
 public import Diaz.Mirror.dalag_prop_12_2_second
 public import Diaz.Mirror.dalag_remark_12_1_4
 public import Diaz.Mirror.dalag_lemma_12_11
+public import Diaz.Mirror.sylvester_hankel_kernel
 
 public section

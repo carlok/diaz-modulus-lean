@@ -1,0 +1,4 @@
+cusps=[0, 1, -1, 2, 3] pts=[5, -2, 4]: h0(omega)=5 (5), h0(omega I')=2 (>=2), h0(omega I'')=3 (>=3), dim N=7 (7), dim(N ∩ h^-1 N)=3 (>=3)
+cusps=[1, -5, 3, -8, 6] pts=[4, -1, 5]: h0(omega)=5 (5), h0(omega I')=2 (>=2), h0(omega I'')=3 (>=3), dim N=7 (7), dim(N ∩ h^-1 N)=3 (>=3)
+cusps=[2, -8, 7, -3, -9] pts=[8, 6, 3]: h0(omega)=5 (5), h0(omega I')=2 (>=2), h0(omega I'')=3 (>=3), dim N=7 (7), dim(N ∩ h^-1 N)=3 (>=3)
+cusps=[-7, -2, 9, 4, -9] pts=[6, 0, -8]: h0(omega)=5 (5), h0(omega I')=2 (>=2), h0(omega I'')=3 (>=3), dim N=7 (7), dim(N ∩ h^-1 N)=3 (>=3)

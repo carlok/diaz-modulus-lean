@@ -2,7 +2,8 @@
 
 Five timed rounds of plain-English mathematics written by one Claude model (Claude Fable 5.2)
 working alone, 6–7 December 2026: 20, 40, 80, 34 (of 128, stopped early) and 60 minutes. No
-Lean, no agents. **Nothing here is refereed or formalised.** Grades are the author's own.
+Lean, no agents. Grades in the notes are the author's own. Theorem D and Proposition A with
+Theorems B and C were refereed on 9 December 2026 (below); nothing else here is refereed.
 
 ## The question
 
@@ -27,6 +28,26 @@ open.
 
 `PROMPT-R3.md` and `PROMPT-R4.md` are the briefs the model wrote for itself between rounds.
 `PROMPT-R4.md` starts with a correction: one of its claims (T3) is false.
+
+## Referees and Lean (9 December 2026)
+
+Four blind referees, independent Claude agents, two per packet (`referees/`). Each saw only its
+packet and the scoring rubric.
+
+| Object | Verdicts | Scores | Tier |
+|---|---|---|---|
+| Theorem D (degree 2n − 4) | correct with fixable gaps, twice | 9 and 8 of 12 | 1, borderline |
+| Proposition A, Theorems B, C | correct with fixable gaps, twice | 7 and 7 of 12 | 2 (routine) |
+
+No mathematical error was found; the gaps are missing citations and short computations left to
+the reader (`referees/VERDICT.md`). The closest prior work, Couvreur–Zémor (arXiv:2408.00183) and
+Tanısalı–Wessel (arXiv:2609.06822), was read in full: both stop at dim S² ≤ 3 dim S − 4, and
+Theorem D was not found in the sources read. The tier-1 label waits until Theorem D is
+formalised.
+
+Lean, stage 1: Sylvester's theorem on Hankel forms, the first step of Theorem D, is proved over
+any field as `Diaz.sylvester_hankel_kernel` (Prove2Me milestone 244). `referees/LEAN_LANDSCAPE.md`
+sizes the rest.
 
 ## Erratum found in the literature
 

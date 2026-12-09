@@ -343,3 +343,4 @@ import Diaz
 #print axioms Diaz.dalag_prop_12_2_second
 #print axioms Diaz.dalag_remark_12_1_4
 #print axioms Diaz.dalag_lemma_12_11
+#print axioms Diaz.sylvester_hankel_kernel

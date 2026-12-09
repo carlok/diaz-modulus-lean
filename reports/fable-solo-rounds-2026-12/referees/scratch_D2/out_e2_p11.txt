@@ -1,0 +1,27 @@
+p=11 seed=4
+E2 n=6 hit 1: w=[3, 4, 1, 6, 7, 2, 1] dimS2=4 S3!=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 2: w=[0, 10, 4, 4, 3, 2, 1] dimS2=4 S3!=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 3: w=[8, 4, 0, 4, 9, 4, 1] dimS2=4 S3!=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 4: w=[3, 1, 6, 3, 10, 10, 1] dimS2=4 S3!=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 5: w=[9, 3, 1, 5, 2, 4, 1] dimS2=4 S3=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 6: w=[9, 3, 1, 5, 2, 4, 1] dimS2=4 S3=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 7: w=[9, 3, 1, 5, 2, 4, 1] dimS2=4 S3=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 8: w=[9, 3, 1, 5, 2, 4, 1] dimS2=4 S3=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 9: w=[9, 3, 1, 5, 2, 4, 1] dimS2=4 S3=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 10: w=[9, 3, 1, 5, 2, 4, 1] dimS2=4 S3=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 11: w=[9, 3, 1, 5, 2, 4, 1] dimS2=4 S3=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 12: w=[9, 3, 1, 5, 2, 4, 1] dimS2=4 S3=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 13: w=[9, 3, 1, 5, 2, 4, 1] dimS2=4 S3=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 14: w=[9, 3, 1, 5, 2, 4, 1] dimS2=4 S3=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 15: w=[9, 3, 1, 5, 2, 4, 1] dimS2=4 S3=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 16: w=[9, 3, 1, 5, 2, 4, 1] dimS2=4 S3=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 17: w=[9, 1, 7, 3, 6, 3, 1] dimS2=4 S3!=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 18: w=[4, 2, 5, 0, 5, 9, 1] dimS2=4 S3!=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 19: w=[7, 10, 5, 6, 8, 3, 1] dimS2=4 S3!=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 2, [1, 0, 5], [0, 1, 5]) t=0.0s
+E2 n=6 hit 20: w=[7, 10, 5, 6, 8, 3, 1] dimS2=4 S3!=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 21: w=[7, 10, 5, 6, 8, 3, 1] dimS2=4 S3!=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 22: w=[7, 10, 5, 6, 8, 3, 1] dimS2=4 S3!=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 23: w=[10, 0, 2, 10, 7, 9, 1] dimS2=4 S3!=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 24: w=[3, 2, 10, 9, 5, 8, 1] dimS2=4 S3!=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 n=6 hit 25: w=[8, 0, 4, 5, 1, 1, 1] dimS2=4 S3!=S2 dimF=6 dimF2=15 (bound 15) config=('deg', 1, [1, 0], [0, 1]) t=0.0s
+E2 summary: {'S3=S2': 12, 'S3!=S2': 13} without config: 0

@@ -12,7 +12,7 @@ Two tiers.
 - **Library** — `Diaz/`: results ported to compile against this repository's pinned
   Mathlib, checked by CI. This checklist tracks it.
 
-As of the latest archived submission (2026-11-30): **739** of 739
+As of the latest archived submission (2026-12-09): **740** of 740
 Proved nodes are in the library. Of the rest, **0** marked high
 priority, **0** normal, **0** low (folklore,
 scaffolding, or an elementary case), **0** skipped as defective.
@@ -632,6 +632,7 @@ write-ups of the Open `FourExp.*` nodes, which accepted reductions import, are k
 | `DiazModulus.strong_six_exponentials_iff_quotient_form` | yes | `Diaz/Mirror/strong_six_exponentials_iff_quotient_form.lean` | done |  |
 | `DiazModulus.strong_six_exponentials_unconditional` | yes | `Diaz/Mirror/strong_six_exponentials_unconditional.lean` | done |  |
 | `DiazModulus.sum_boxHilb_le_boxHilb_iInf` | yes | `Diaz/Mirror/sum_boxHilb_le_boxHilb_iInf.lean` | done |  |
+| `DiazModulus.sylvester_hankel_kernel` | yes | `Diaz/Mirror/sylvester_hankel_kernel.lean` | done |  |
 | `DiazModulus.theorem_D_barrier` | yes | `Diaz/Mirror/theorem_D_barrier.lean` | done |  |
 | `DiazModulus.thetaN_ge_mul_sub` | yes | `Diaz/Mirror/thetaN_ge_mul_sub.lean` | done |  |
 | `DiazModulus.torsion_rational_modulus_unique` | yes | `Diaz/Mirror/torsion_rational_modulus_unique.lean` | done |  |

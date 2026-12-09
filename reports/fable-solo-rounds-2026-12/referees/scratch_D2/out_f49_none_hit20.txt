@@ -1,0 +1,3 @@
+config r=2 X=span([(1, 0), (0, 0), (1, 3)], [(0, 0), (1, 0), (3, 3)]) dimZ=3 F7-rational=False
+config r=2 X=span([(1, 0), (0, 0), (1, 4)], [(0, 0), (1, 0), (3, 4)]) dimZ=3 F7-rational=False
+pencils over F_49 tested: 2452; configurations found: 2 (F_7-rational: 0)

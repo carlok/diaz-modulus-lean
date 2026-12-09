@@ -1,0 +1,15 @@
+CaseB f0=['1']: dimN=6 (g+2=6), dim H0(m_xL)=5 (g+1=5), dim(N∩h^-1N)=3, inside m_xL=3; random deg-2 h control=1
+CaseB f0=['-1', '-4']: dimN=6 (g+2=6), dim H0(m_xL)=5 (g+1=5), dim(N∩h^-1N)=3, inside m_xL=3; random deg-2 h control=1
+CaseB f0=['2', '5', '1', '-2', '-4']: dimN=6 (g+2=6), dim H0(m_xL)=5 (g+1=5), dim(N∩h^-1N)=3, inside m_xL=3; random deg-2 h control=1
+CaseB f0=['1', '4', '-5', '2', '-1']: dimN=6 (g+2=6), dim H0(m_xL)=5 (g+1=5), dim(N∩h^-1N)=3, inside m_xL=3; random deg-2 h control=1
+CaseB g=5: h0(omega_1)=3 (g1=3), h0(omega_1(-D))=2 (>=2)
+CaseB g=5 f0=['1']: dimN=7 (7), dim(N∩h^-1N)=3, inside m_xL=3
+CaseB g=5 f0=['-5', '-5', '-5']: dimN=7 (7), dim(N∩h^-1N)=3, inside m_xL=3
+CaseB g=5 f0=['1', '5']: dimN=7 (7), dim(N∩h^-1N)=3, inside m_xL=3
+CaseA f0=['1']: dimN=6 (6), dim(N∩h^-1N)=3 (>= 1+Σeta = 3)
+CaseA f0=['1', '-5', '3']: dimN=6 (6), dim(N∩h^-1N)=3 (>= 1+Σeta = 3)
+CaseA f0=['2', '2', '3']: dimN=6 (6), dim(N∩h^-1N)=3 (>= 1+Σeta = 3)
+CaseA f0=['-2', '2', '-1']: dimN=6 (6), dim(N∩h^-1N)=3 (>= 1+Σeta = 3)
+CaseA(2 pts) f0=['1']: dimN=6 (6), dim(N∩T^-1 N)=3 (>=3)
+CaseA(2 pts) f0=['1', '3']: dimN=6 (6), dim(N∩T^-1 N)=3 (>=3)
+CaseA(2 pts) f0=['-3', '5']: dimN=6 (6), dim(N∩T^-1 N)=3 (>=3)
