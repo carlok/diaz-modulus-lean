@@ -1,0 +1,21 @@
+{
+ "theorem_id": "546c209c-f628-5805-aa74-a52471636bab",
+ "theorem_name": "DiazModulus.sylvester_hankel_kernel",
+ "theorem_title": "Sylvester's theorem on Hankel forms: the kernel of (f, g) ↦ ψ(fg) on polynomials of degree ≤ m is w·P_{m−ρ} with deg w ≤ ρ, the rank, and ψ vanishes on w·P_{2m−ρ} (any field)",
+ "status": "Proved",
+ "formal_statement": "open Polynomial\n\nnamespace DiazModulus\n\n/-- **Sylvester's theorem on Hankel forms** (dehomogenised, over any field).\nLet `ψ` be a linear form on `k[X]` and `K` the kernel of the Hankel form `(f, g) ↦ ψ (f * g)`\non polynomials of degree `≤ m`. If `K ≠ 0` and `ρ = m + 1 - dim K` is the rank of the form,\nthen `K = w · P_{m-ρ}` for a nonzero `w` of degree `≤ ρ`, and `ψ` vanishes on `w · P_{2m-ρ}`.\nHere `P_j = degreeLT k (j + 1)`. -/\ntheorem sylvester_hankel_kernel {k : Type*} [Field k] (ψ : k[X] →ₗ[k] k) (m ρ : ℕ)\n    (K : Submodule k k[X])\n    (hK : ∀ f : k[X], f ∈ K ↔\n      f ∈ degreeLT k (m + 1) ∧ ∀ g ∈ degreeLT k (m + 1), ψ (f * g) = 0)\n    (hne : K ≠ ⊥) (hρ : ρ + Module.finrank k K = m + 1) :\n    ∃ w : k[X], w ≠ 0 ∧ w.natDegree ≤ ρ ∧\n      (∀ f : k[X], f ∈ K ↔ ∃ z ∈ degreeLT k (m + 1 - ρ), f = w * z) ∧\n      ∀ z ∈ degreeLT k (2 * m + 1 - ρ), ψ (w * z) = 0 := by\n  sorry\n\nend DiazModulus\n",
+ "natural_language_statement": "Let $k$ be a field, $m \\ge 0$, and $\\psi : k[X] \\to k$ a $k$-linear form. For $j \\ge 0$ let $P_j$ be the space of polynomials of degree at most $j$. Let\n$$K = \\{ f \\in P_m : \\psi(fg) = 0 \\text{ for all } g \\in P_m \\}$$\nbe the kernel of the Hankel form $(f, g) \\mapsto \\psi(fg)$ on $P_m$, and suppose $K \\neq 0$. Let $\\rho = m + 1 - \\dim_k K$ be the rank of the form. Then there is a nonzero polynomial $w$ of degree at most $\\rho$ such that\n$$K = w \\cdot P_{m - \\rho} \\quad\\text{and}\\quad \\psi(w z) = 0 \\text{ for all } z \\in P_{2m - \\rho}.$$",
+ "created_at": "2026-12-09T10:02:37.670679+00:00",
+ "tags": [
+  "diaz-modulus-lean",
+  "linear-algebra",
+  "polynomial"
+ ],
+ "preamble": "import Mathlib",
+ "source": "J. J. Sylvester's theorem on binary forms (1851), in the Hankel-kernel form: the kernel of the catalecticant of a binary form of degree 2m is the multiples of a single form of degree ρ, the rank. Dehomogenised (polynomials of degree ≤ m, so w may have degree < ρ when it has a root at ∞) and over any field. See A. Iarrobino and V. Kanev, Power Sums, Gorenstein Algebras, and Determinantal Loci, Lecture Notes in Mathematics 1721, Springer, 1999, Chapter 1. Step 1 of the degree 2n − 4 configuration theorem of the Diaz modulus mission. Formal proof: Diaz modulus mission, 9 December 2026 (C. Perassi).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "public",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+ "readback": null
+}

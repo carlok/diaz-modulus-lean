@@ -8,8 +8,8 @@ no option to change it. This rewrites the DOT source that blueprint/web/dep_grap
   `style="rounded,filled"`). Definitions keep plain boxes.
 - Nodes whose entry in blueprint/nodes/*.toml has `novelty = "not-routine"` (not found in the sources read, and not
   a routine consequence of them; see the chapter "Results not found in the sources read") get a double border.
-The legend is updated to match; it has a double-border entry only when some node is marked (none is, since
-22 November 2026). Run it after `leanblueprint web`; it exits 1 if the page no longer has the expected
+The legend is updated to match; it has a double-border entry only when some node is marked (none was from
+22 November to 9 December 2026; since then Theorem D of the solo rounds is). Run it after `leanblueprint web`; it exits 1 if the page no longer has the expected
 form, or a marked node is missing from the graph, so a change cannot pass silently.
 """
 import pathlib

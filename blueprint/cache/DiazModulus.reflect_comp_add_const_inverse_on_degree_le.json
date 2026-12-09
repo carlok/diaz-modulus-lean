@@ -1,0 +1,21 @@
+{
+ "theorem_id": "5411369c-6e43-59e6-8b9d-2351f5734f50",
+ "theorem_name": "DiazModulus.reflect_comp_add_const_inverse_on_degree_le",
+ "theorem_title": "T_a f = reversal in degree a of f(X + t) and S_a g = (reversal in degree a of g)(X − t) are inverse bijections of P_a",
+ "status": "Proved",
+ "formal_statement": "open Polynomial\n\nnamespace DiazModulus\n\n/-- `T_a` and `S_a g = (reflect a g)(X − t)` are inverse bijections of `P_a`. -/\ntheorem reflect_comp_add_const_inverse_on_degree_le {k : Type*} [Field k] (t : k) (a : ℕ) :\n    (∀ f : k[X], f.natDegree ≤ a →\n      (Polynomial.reflect a (f.comp (X + C t))).natDegree ≤ a ∧\n      (Polynomial.reflect a (Polynomial.reflect a (f.comp (X + C t)))).comp (X - C t) = f) ∧\n    (∀ g : k[X], g.natDegree ≤ a →\n      ((Polynomial.reflect a g).comp (X - C t)).natDegree ≤ a ∧\n      Polynomial.reflect a (((Polynomial.reflect a g).comp (X - C t)).comp (X + C t)) = g) := by\n  sorry\n\nend DiazModulus\n",
+ "natural_language_statement": "For $j \\ge 0$, $P_j$ is the space of polynomials of degree at most $j$. Let $k$ be a field, $t \\in k$ and $a \\ge 0$. For $f \\in P_a$ let $T_a f$ be the reversal in degree $a$ of $f(X + t)$, and for $g \\in P_a$ let $S_a g$ be the reversal in degree $a$ of $g$, evaluated at $X - t$. Then $T_a f, S_a g \\in P_a$, $S_a(T_a f) = f$ and $T_a(S_a g) = g$.",
+ "created_at": "2026-12-09T13:24:58.289665+00:00",
+ "tags": [
+  "diaz-modulus-lean",
+  "linear-algebra",
+  "polynomial"
+ ],
+ "preamble": "import Mathlib",
+ "source": "Standard; the inverse of the change of variable of Theorem D (degree 2n − 4) of C. Perassi, research note on configurations in spaces of polynomials (2026), §1. Formal proof: Diaz modulus mission, 9 December 2026 (C. Perassi).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "public",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+ "readback": null
+}

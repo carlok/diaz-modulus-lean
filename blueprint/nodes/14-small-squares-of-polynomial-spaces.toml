@@ -1,0 +1,613 @@
+# Chapter 14. Read by scripts/gen_blueprint.py; see its docstring for the format.
+# Theorem D of the December 2026 solo rounds (reports/fable-solo-rounds-2026-12/), formalised on 9 December 2026.
+# Statements from the Prove2Me pages (written from the Lean statements); sketches from the accepted proofs.
+
+[chapter]
+title = "Spaces of polynomials with a small square"
+text = '''
+This chapter proves Theorem~\ref{thm:two_by_three_configuration_of_degree_2n_sub_4_of_finrank_sq_le}, called Theorem~D in the notes of the solo rounds of December 2026 (\texttt{reports/fable-solo-rounds-2026-12/} in the repository); it is not the Theorem~D of Chapter~\ref{chap:10-rank-one-configurations}. The question comes from the configurations of Chapter~\ref{chap:10-rank-one-configurations}, now over an arbitrary field and with no point $u$: which spaces of polynomials carry a $2\times3$ configuration, and how small can the square of a space be that carries none? With $n=\dim F$, the function-field versions of Freiman's $3k-4$ theorem \cite{BCZ18,CZ24,TW26} describe the spaces with $\dim F^{2}\le 3n-4$. Theorem~D goes one step further in one degree: a space of polynomials of degree at most $2n-4$ with $\dim F^{2}\le 3n-3$ always carries a configuration.
+
+\textbf{Notation, used in every statement below.} $k$ is a field and $P_j$ the space of polynomials of degree at most $j$ in $k[X]$. A \emph{configuration} in a subspace $F\subseteq k[X]$ is a pair of linearly independent $x_1,x_2$ and three linearly independent $y_1,y_2,y_3$ in $k[X]$ with all six products $x_iy_j$ in $F$. $F^{2}$ is the span of the products $fg$, $f,g\in F$. The \emph{Hankel kernel} on $P_m$ of a linear form $\psi:k[X]\to k$ is $\{f\in P_m:\psi(fg)=0\text{ for all }g\in P_m\}$, the kernel of the Hankel form $(f,g)\mapsto\psi(fg)$. For $w\neq0$, $A=k[X]/(w)$ and $\bar u$ is the class of $u$. For $f_0$ prime to $w$, $S=\{s\in A:s\bar f_0=\bar f\text{ for some }f\in F\}$ is the image of $F/f_0$ in $A$, and for a subalgebra $B\subseteq A$, $N=\{f\in P_m:\bar f\in B\bar f_0\}$. The \emph{residue pairing} on $A$ is $\langle\bar u,\bar v\rangle=$ the coefficient of $X^{\rho-1}$ in the remainder of $uv$ modulo $w$, $\rho=\deg w$; $B^{\perp}$ is the orthogonal of $B$. For $t\in k$, $T_af$ is the reversal in degree $a$ of $f(X+t)$, that is $X^{a}f(t+1/X)$ when $\deg f\le a$. A pair $(w,\rho)$ is a \emph{fixed scheme} of $F\subseteq P_m$ if $w\neq0$, $\deg w\le\rho$, $\rho+2\le m$, $w\cdot P_{2m-\rho}\subseteq F^{2}$, and some linear form vanishing on $F^{2}$ has Hankel kernel $w\cdot P_{m-\rho}$.
+
+\textbf{The proof.} Put $m=2n-4$ and suppose $F$ has no configuration. A common zero, or no element of exact degree $m$, puts $F$ (after division) in degree $2n-5$, where the pencil $(1,X)$ gives a configuration (Lemma~\ref{lem:two_by_three_configuration_of_common_root_or_degree_lt}). \emph{Steps 1--3} (Proposition~\ref{prop:exists_fixed_scheme_of_not_two_by_three_configuration}) take a linear form of maximal Hankel rank $\rho$ vanishing on $F^{2}$: Sylvester's theorem (Lemma~\ref{lem:sylvester_hankel_kernel}, \cite{Syl1851}, \cite[Ch.~1]{IK99}) writes its kernel as $w\cdot P_{m-\rho}$; two such forms with non-proportional $w$ would give a configuration, and a semicontinuity argument then shows that every form vanishing on $F^{2}$ vanishes on $w\cdot P_{2m-\rho}$, so $w\cdot P_{2m-\rho}\subseteq F^{2}$. \emph{The change of variable} $f\mapsto X^{m}f(t+1/X)$ at a $t$ with $w(t)\neq0$ (the notes' projective change of $T$, made explicit) keeps every hypothesis and gives $w$ the exact degree $\rho$. \emph{Steps 3--7} (Proposition~\ref{prop:two_by_three_configuration_of_fixed_scheme_of_natDegree_eq}) work in $A=k[X]/(w)$ with $S$ and a non-degenerate form $\psi_0$ on $A$ that kills $S^{2}$. If $S^{2}=S$, or $S^{3}=S^{2}$, the space $S$ or $S^{2}$ is a subalgebra $B$ of codimension $p\ge2$ and Corollary~T4 (Corollary~\ref{cor:exists_pencil_finrank_ker_ge_of_le_subalgebra_mul}) gives a configuration. Otherwise Lemma~K (Lemma~\ref{lem:exists_codim_two_ideal_of_finrank_sq_eq_succ}) and orthogonality make $k[S]$ a subalgebra of codimension $n-5$ (Step~6): T4 again for $n\ge7$, and for $n=6$ Step~7 finds the configuration through the conductor of $k[S]$ and a determinant that vanishes on a pencil (Lemma~\ref{lem:exists_quadratic_divisor_pencil_of_finrank_eq_six}), which is where $k$ must be algebraically closed.
+
+\textbf{Lemma G without curves.} In the notes, Corollary~T4 rests on Lemmas~H and~G, which use the singular curve $C(w,B)$ of arithmetic genus $p$ and its dualizing sheaf \cite[Ch.~IV]{Ser59}. The Lean proof replaces both by linear algebra in $A$ over any field: the function is the ratio $q_2/q_1$ of two independent polynomials of degree at most $\rho-p$ whose classes lie in $B^{\perp}$ (Lemma~\ref{lem:two_le_finrank_residue_orthogonal_degreeLT}), and Proposition~U (Lemma~\ref{lem:finrank_pencil_ker_subalgebra_mul_add_ge}) bounds the pencil by one duality count. In curve language this is Lemma~G with its $p-2$ auxiliary points placed at infinity.
+
+\textbf{What changed on the way.} The plan had 53 statements, frozen before any proof. Two were false as frozen and were dropped: the two-kernel lemma of Step~2 failed for $n\le1$ (its form for $n\ge2$ is proved inside Lemma~\ref{lem:hankel_ker_generators_dependent_of_not_two_by_three_configuration}, its only user), and the linear step of Lemma~H had $N$ and $F$ exchanged in its conclusion (the corrected form is proved inside Corollary~\ref{cor:exists_pencil_finrank_ker_ge_of_le_subalgebra_mul}). A third, the equivalence of configurations over $k(X)$ and over $k[X]$, is off the path and was not proved: every configuration the proof builds is polynomial. The other 50 were proved by Claude agents on 9 December 2026, published on Prove2Me (the headline as milestone 245, with milestones 246--249 for Steps 1--3, Corollary~T4, Lemma~K and Step~7), and assembled into the headline, which uses only Lean's three standard axioms. Lemma~\ref{lem:hankel_form_eq_zero_on_degreeLT_iff}, on the zero Hankel form, is proved but no step needs it.
+
+\textbf{Status.} Theorem~D was not found in the sources read: Couvreur--Z\'emor \cite{CZ24}, Tan\i sal\i--Wessel \cite{TW26} (both read in full) and Bachoc--Couvreur--Z\'emor \cite{BCZ18}; all three stop at $\dim F^{2}\le3n-4$. Two blind referees, independent Claude agents, found the notes' proof correct with fixable gaps and scored it $9$ and $8$ of $12$. It is in the first group of Chapter~\ref{chap:15-not-found-in-the-sources}. The other statements of this chapter are steps of its proof.
+'''
+
+# --- Configurations ------------------------------------------------------------------------
+
+[[node]]
+platform = "DiazModulus.two_by_three_configuration_of_pencil_kernel"
+section = "Configurations"
+title = "A pencil with a three-dimensional kernel"
+statement = '''
+Let $F\subseteq k[X]$ be a subspace, $a,b\in k[X]$ linearly independent, and $Z\subseteq k[X]$ a subspace of dimension at least $3$ with $az,bz\in F$ for every $z\in Z$. Then $F$ has a configuration.
+'''
+source = '''Elementary.'''
+sketch = '''
+Take three linearly independent $y_1,y_2,y_3$ in $Z$ and $x=(a,b)$.
+'''
+
+[[node]]
+platform = "DiazModulus.two_by_three_configuration_of_mul_common_factor"
+title = "A common factor"
+statement = '''
+Let $g\in k[X]$ be non-zero and $F'\subseteq k[X]$ a subspace with a configuration. Then $gF'$ has a configuration.
+'''
+source = '''Elementary.'''
+sketch = '''
+If $x_1,x_2$ and $y_1,y_2,y_3$ form a configuration in $F'$, then $x_1,x_2$ and $gy_1,gy_2,gy_3$ form one in $gF'$; multiplication by $g\neq0$ is injective.
+'''
+
+[[node]]
+platform = "DiazModulus.two_by_three_configuration_of_degree_add_five_le_two_mul_finrank"
+title = "Low degree"
+statement = '''
+Let $F\subseteq P_m$ be a subspace of dimension $n$ with $m+5\le2n$. Then $F$ has a configuration.
+'''
+source = '''Theorem~D of the solo rounds, \S1 (``a space of degree $\le2n-5$ has one'').'''
+sketch = '''
+Use the pencil $(1,X)$. The $z\in F\cap P_{m-1}$ with $Xz\in F$ form the kernel of $z\mapsto Xz\bmod F$, a map from a space of dimension at least $n-1$ to $P_m/F$, of dimension $m+1-n$. So the kernel has dimension at least $2n-m-2\ge3$; apply Lemma~\ref{lem:two_by_three_configuration_of_pencil_kernel}.
+'''
+
+[[node]]
+platform = "DiazModulus.two_by_three_configuration_of_common_root_or_degree_lt"
+title = "The reduction to degree exactly 2n-4"
+statement = '''
+Let $n\ge6$ and $F\subseteq P_{2n-4}$ a subspace of dimension $n$. If all elements of $F$ vanish at some $x\in k$, or no element of $F$ has degree exactly $2n-4$, then $F$ has a configuration.
+'''
+source = '''Theorem~D of the solo rounds, \S1.'''
+sketch = '''
+In the first case $F=(X-x)F'$ with $F'\subseteq P_{2n-5}$ of dimension $n$; in the second $F\subseteq P_{2n-5}$. Lemma~\ref{lem:two_by_three_configuration_of_degree_add_five_le_two_mul_finrank} gives a configuration of $F'$ or $F$, and Lemma~\ref{lem:two_by_three_configuration_of_mul_common_factor} carries it to $F$.
+'''
+
+[[node]]
+platform = "DiazModulus.two_by_three_configuration_of_mul_degreeLT_four_le"
+title = "A multiple of the cubics"
+statement = '''
+Let $F\subseteq k[X]$ be a subspace and $w\neq0$ with $wz\in F$ for every $z\in P_3$. Then $F$ has a configuration.
+'''
+source = '''Theorem~D of the solo rounds, Step~5.'''
+sketch = '''
+Take $x=(1,X)$ and $y=(w,wX,wX^{2})$: the products are the $wX^{i}$, $i\le3$.
+'''
+
+# --- Hankel forms ----------------------------------------------------------------------------
+
+[[node]]
+platform = "DiazModulus.sylvester_hankel_kernel"
+section = "Hankel forms: Steps 1--3"
+title = "Sylvester's theorem on Hankel forms"
+lean = ["Diaz.sylvester_hankel_kernel"]
+statement = '''
+Let $\psi:k[X]\to k$ be a linear form and $m\ge0$, and suppose the Hankel form $(f,g)\mapsto\psi(fg)$ on $P_m$ is degenerate, of rank $\rho$. Then there is $w\neq0$ with $\deg w\le\rho$ such that the Hankel kernel of $\psi$ on $P_m$ is $w\cdot P_{m-\rho}$, and $\psi$ vanishes on $w\cdot P_{2m-\rho}$.
+'''
+source = '''Sylvester \cite{Syl1851}; in the language of apolarity, \cite[Ch.~1]{IK99}. Over any field. Prove2Me milestone 244.'''
+sketch = '''
+Let $w$ be an element of least degree in the kernel. Shifting by $X$ keeps elements of the kernel in it as long as the degree stays at most $m$, so $w\cdot P_{m-\deg w}$ lies in the kernel, and a leading-coefficient comparison shows that every element of the kernel is such a multiple. Counting dimensions gives $\deg w\le\rho$ and the kernel $w\cdot P_{m-\rho}$; the same shifting argument, one degree at a time, gives $\psi(w\cdot P_{2m-\rho})=0$.
+'''
+
+[[node]]
+platform = "DiazModulus.hankel_form_eq_zero_on_degreeLT_iff"
+root = true
+title = "The zero Hankel form"
+statement = '''
+For a linear form $\psi:k[X]\to k$ and $m\ge0$: $\psi(fg)=0$ for all $f,g\in P_m$ if and only if $\psi$ vanishes on $P_{2m}$.
+'''
+source = '''Elementary. Proved for the plan; no step of the proof uses it.'''
+sketch = '''
+Each $X^{i}$ with $i\le2m$ is a product $X^{a}X^{b}$ with $a,b\le m$.
+'''
+
+[[node]]
+platform = "DiazModulus.sq_le_degreeLT_of_le_degreeLT"
+title = "Degree of a square"
+statement = '''
+If $F\subseteq P_m$, then $F^{2}\subseteq P_{2m}$.
+'''
+source = '''Elementary.'''
+sketch = '''
+A product of two polynomials of degree at most $m$ has degree at most $2m$, and $P_{2m}$ is a subspace.
+'''
+
+[[node]]
+platform = "DiazModulus.mem_of_forall_dual_apply_eq_zero"
+title = "Biduality in k[X]"
+statement = '''
+Let $W\subseteq k[X]$ be a subspace and $g\in k[X]$. If every linear form $k[X]\to k$ vanishing on $W$ vanishes on $g$, then $g\in W$.
+'''
+source = '''Elementary.'''
+sketch = '''
+If $g\notin W$, a linear form on $k[X]/W$ that is non-zero at the class of $g$, composed with the quotient map, vanishes on $W$ but not at $g$.
+'''
+
+[[node]]
+platform = "DiazModulus.two_mul_finrank_le_finrank_inf_hankel_ker_add_of_isotropic"
+title = "Step 1: the kernel meets F"
+statement = '''
+Let $F\subseteq P_m$, $\psi$ a linear form vanishing on $F^{2}$ and $K$ its Hankel kernel on $P_m$. Then $2\dim F\le\dim(F\cap K)+m+1$.
+'''
+source = '''Theorem~D of the solo rounds, Step~1.'''
+sketch = '''
+Send $f\in F$ to the form $g\mapsto\psi(fg)$ on $P_m$. It vanishes on $F$, so the map lands in the annihilator of $F$, of dimension $m+1-\dim F$, and its kernel is $F\cap K$.
+'''
+
+[[node]]
+platform = "DiazModulus.two_mul_finrank_le_two_mul_finrank_inf_hankel_ker_add_rank"
+title = "Step 1: isotropy"
+statement = '''
+Let $F\subseteq P_m$, $\psi$ a linear form vanishing on $F^{2}$ and $K$ its Hankel kernel on $P_m$. Then $2\dim F\le2\dim(F\cap K)+(m+1-\dim K)$.
+'''
+source = '''Theorem~D of the solo rounds, Step~1.'''
+sketch = '''
+The Hankel form induces a non-degenerate symmetric form on $P_m/K$, of dimension $m+1-\dim K$. The image of $F$ is isotropic, so its dimension $\dim F-\dim(F\cap K)$ is at most half of that.
+'''
+
+[[node]]
+platform = "DiazModulus.finite_setOf_hankel_ker_finrank_lt_along_line"
+title = "Semicontinuity of the Hankel rank"
+statement = '''
+For linear forms $\psi_0,\psi$ on $k[X]$ and $m\ge0$, the Hankel kernel of $\psi_0+t\psi$ on $P_m$ is larger than that of $\psi_0$ for only finitely many $t\in k$.
+'''
+source = '''Elementary.'''
+sketch = '''
+A non-zero minor of maximal size of the Hankel matrix of $\psi_0$ is a polynomial in $t$ for $\psi_0+t\psi$, non-zero at $t=0$, and it vanishes wherever the rank drops.
+'''
+
+[[node]]
+platform = "DiazModulus.hankel_ker_generators_dependent_of_not_two_by_three_configuration"
+title = "Step 2: two kernels"
+statement = '''
+Let $n\ge6$, $m=2n-4$, $\rho\le m$, and $F\subseteq P_m$ of dimension $n$ with no configuration. If two linear forms vanishing on $F^{2}$ have Hankel kernels $w_1\cdot P_{m-\rho}$ and $w_2\cdot P_{m-\rho}$ on $P_m$, $w_1,w_2\neq0$, then $w_1$ and $w_2$ are linearly dependent.
+'''
+source = '''Theorem~D of the solo rounds, Step~2. The plan's separate lemma for this count was false for $n\le1$ as frozen; its case $n\ge2$ is proved here.'''
+sketch = '''
+Let $K_i=\{z\in P_{m-\rho}:w_iz\in F\}$. By Lemma~\ref{lem:two_mul_finrank_le_two_mul_finrank_inf_hankel_ker_add_rank}, $\dim K_i\ge n-\lfloor\rho/2\rfloor$; both lie in $P_{m-\rho}$, of dimension $2n-3-\rho$, so $\dim(K_1\cap K_2)\ge3$. If $w_1,w_2$ were independent, Lemma~\ref{lem:two_by_three_configuration_of_pencil_kernel} would give a configuration.
+'''
+
+[[node]]
+platform = "DiazModulus.annihilator_sq_vanishes_on_mul_degreeLT_of_max_hankel_rank"
+title = "Step 3: every form vanishes on the scheme"
+statement = '''
+Let $k$ be infinite, $n\ge6$, $m=2n-4$, $\rho\le m$, and $F\subseteq P_m$ of dimension $n$ with no configuration. Let $\psi_0$ vanish on $F^{2}$ with Hankel kernel of least dimension among the forms vanishing on $F^{2}$, equal to $w\cdot P_{m-\rho}$, $w\neq0$. Then every linear form vanishing on $F^{2}$ vanishes on $w\cdot P_{2m-\rho}$.
+'''
+source = '''Theorem~D of the solo rounds, Step~3 (``the forms of rank $\rho$ are dense'').'''
+sketch = '''
+Let $\psi$ vanish on $F^{2}$. For all but finitely many $t$, $\psi_0+t\psi$ has rank $\rho$ (Lemma~\ref{lem:finite_setOf_hankel_ker_finrank_lt_along_line}); Sylvester's theorem gives its kernel $w_t\cdot P_{m-\rho}$ and its vanishing on $w_t\cdot P_{2m-\rho}$, and by Step~2 $w_t$ is a multiple of $w$. Since $k$ is infinite, some such $t$ is non-zero, and $t\psi=(\psi_0+t\psi)-\psi_0$ vanishes on $w\cdot P_{2m-\rho}$.
+'''
+
+[[node]]
+platform = "DiazModulus.exists_fixed_scheme_of_not_two_by_three_configuration"
+env = "proposition"
+title = "Steps 1--3: a fixed scheme"
+statement = '''
+Let $k$ be infinite, $n\ge6$, $m=2n-4$, and $F\subseteq P_m$ of dimension $n$ with $\dim F^{2}\le3n-3$ and no configuration. Then $F$ has a fixed scheme $(w,\rho)$.
+'''
+source = '''Theorem~D of the solo rounds, Steps~1--3. Prove2Me milestone 246.'''
+sketch = '''
+Take $\psi_0$ vanishing on $F^{2}$ with the smallest Hankel kernel; one exists because $\dim F^{2}\le3n-3<2m+1$. By Lemma~\ref{lem:two_mul_finrank_le_finrank_inf_hankel_ker_add_of_isotropic} the kernel has dimension at least $2n-m-1=3$, so Lemma~\ref{lem:sylvester_hankel_kernel} writes it as $w\cdot P_{m-\rho}$ with $\deg w\le\rho\le m-2$. Lemma~\ref{lem:annihilator_sq_vanishes_on_mul_degreeLT_of_max_hankel_rank} and biduality (Lemma~\ref{lem:mem_of_forall_dual_apply_eq_zero}) give $w\cdot P_{2m-\rho}\subseteq F^{2}$.
+'''
+
+# --- The change of variable ------------------------------------------------------------------
+
+[[node]]
+platform = "DiazModulus.reflect_comp_add_const_mul"
+section = "The change of variable"
+title = "The change of variable is multiplicative"
+statement = '''
+For $\deg f\le a$ and $\deg g\le b$: $T_{a+b}(fg)=T_af\cdot T_bg$.
+'''
+source = '''Elementary. It makes explicit the notes' ``projective change of $T$''.'''
+sketch = '''
+Translation is a degree-preserving ring homomorphism, and the reversal in degree $a+b$ of a product is the product of the reversals in degrees $a$ and $b$.
+'''
+
+[[node]]
+platform = "DiazModulus.reflect_comp_add_const_inverse_on_degree_le"
+title = "Its inverse"
+statement = '''
+Let $t\in k$, $a\ge0$, and for $g\in P_a$ let $S_ag$ be the reversal of $g$ in degree $a$, evaluated at $X-t$. Then $T_a$ and $S_a$ map $P_a$ into itself and are inverse to each other there.
+'''
+source = '''Elementary.'''
+sketch = '''
+Translations by $t$ and $-t$ are inverse and preserve degrees; the reversal in degree $a$ is an involution of $P_a$.
+'''
+
+[[node]]
+platform = "DiazModulus.finrank_reflect_comp_add_const_image_eq"
+title = "Dimension"
+statement = '''
+For $F\subseteq P_m$ and $F'=T_mF$: $F'\subseteq P_m$ and $\dim F'=\dim F$.
+'''
+source = '''Elementary.'''
+sketch = '''
+$T_m$ maps $P_m$ to itself and is injective there by Lemma~\ref{lem:reflect_comp_add_const_inverse_on_degree_le}.
+'''
+
+[[node]]
+platform = "DiazModulus.finrank_sq_reflect_comp_add_const_image_eq"
+title = "Dimension of the square"
+statement = '''
+For $F\subseteq P_m$ and $F'=T_mF$: $\dim F'^{2}=\dim F^{2}$.
+'''
+source = '''Elementary.'''
+sketch = '''
+By Lemma~\ref{lem:reflect_comp_add_const_mul}, $T_{2m}$ maps $F^{2}$ onto $F'^{2}$, and it is injective on $P_{2m}\supseteq F^{2}$.
+'''
+
+[[node]]
+platform = "DiazModulus.reflect_comp_add_const_image_base_point_free_of_natDegree"
+title = "Degree m is kept"
+statement = '''
+Let $F\subseteq P_m$ have no common zero in $k$ and an element of degree exactly $m$. Then $T_mF$ has the same two properties.
+'''
+source = '''Elementary.'''
+sketch = '''
+For $\deg f\le m$, the coefficient of $X^{m}$ in $T_mf$ is $f(t)$, $T_mf(x)=x^{m}f(t+1/x)$ for $x\neq0$, and $T_mf(0)$ is the coefficient of $X^{m}$ in $f$.
+'''
+
+[[node]]
+platform = "DiazModulus.reflect_comp_add_const_image_fixed_scheme"
+title = "The fixed scheme is kept"
+statement = '''
+Let $F\subseteq P_m$, $t\in k$ and $F'=T_mF$. If $(w,\rho)$ is a fixed scheme of $F$ and $w(t)\neq0$, then $(T_\rho w,\rho)$ is a fixed scheme of $F'$ and $\deg T_\rho w=\rho$.
+'''
+source = '''Elementary.'''
+sketch = '''
+Put $\psi'=\psi\circ S_{2m}$. By multiplicativity $\psi'(T_mf\cdot T_mg)=\psi(fg)$, so $\psi'$ vanishes on $F'^{2}$ and its Hankel kernel is $T_\rho w\cdot P_{m-\rho}$; $T_{2m}$ maps $w\cdot P_{2m-\rho}$ onto $T_\rho w\cdot P_{2m-\rho}$. The coefficient of $X^{\rho}$ in $T_\rho w$ is $w(t)\neq0$.
+'''
+
+[[node]]
+platform = "DiazModulus.two_by_three_configuration_of_reflect_comp_add_const_image"
+title = "Configurations pull back"
+statement = '''
+Let $F\subseteq P_m$ and $t\in k$. If $T_mF$ has a configuration, so has $F$.
+'''
+source = '''Elementary.'''
+sketch = '''
+Let $a$ be the larger degree of $x_1,x_2$; the products lie in $P_m$, so $\deg y_j\le m-a$. Then $S_ax_i\cdot S_{m-a}y_j=S_m(x_iy_j)\in F$, and $S_a$, $S_{m-a}$ are injective on $P_a$, $P_{m-a}$.
+'''
+
+# --- Linear algebra in k[X]/(w) ----------------------------------------------------------------
+
+[[node]]
+platform = "DiazModulus.finrank_adjoinRoot_eq_natDegree"
+section = "Step 3: the algebra k[X]/(w)"
+title = "Dimension of k[X]/(w)"
+statement = '''
+For $w\neq0$, $\dim_kk[X]/(w)=\deg w$.
+'''
+source = '''Classical: the power basis.'''
+sketch = '''
+The classes of $1,X,\dots,X^{\deg w-1}$ form a basis.
+'''
+
+[[node]]
+platform = "DiazModulus.exists_mem_isCoprime_of_forall_exists_eval_ne_zero"
+title = "An element prime to w"
+statement = '''
+Let $k$ be algebraically closed, $F\subseteq k[X]$ a subspace with no common zero in $k$, and $w\neq0$. Then some $f_0\in F$ is prime to $w$.
+'''
+source = '''Elementary.'''
+sketch = '''
+For each root $x$ of $w$, the elements of $F$ vanishing at $x$ form a proper subspace; $F$ is not a finite union of proper subspaces over the infinite field $k$.
+'''
+
+[[node]]
+platform = "DiazModulus.finrank_ratio_mod_add_finrank_mul_mem_eq"
+title = "The dimension of S"
+statement = '''
+Let $F\subseteq P_m$, $\deg w=\rho$ and $f_0$ prime to $w$, and $K_w=\{z\in P_{m-\rho}:wz\in F\}$. Then $\dim S+\dim K_w=\dim F$.
+'''
+source = '''Theorem~D of the solo rounds, Step~3.'''
+sketch = '''
+The map $F\to A$, $f\mapsto\bar f\bar f_0^{-1}$, has image $S$ and kernel $wK_w$.
+'''
+
+[[node]]
+platform = "DiazModulus.finrank_sq_ratio_mod_add_of_mul_degreeLT_le_sq"
+title = "The dimension of the square of S"
+statement = '''
+Let $F\subseteq P_m$, $\deg w=\rho\le2m$, $f_0$ prime to $w$ and $w\cdot P_{2m-\rho}\subseteq F^{2}$. Then $\dim S^{2}+(2m-\rho+1)=\dim F^{2}$.
+'''
+source = '''Theorem~D of the solo rounds, Step~3.'''
+sketch = '''
+$u\mapsto\bar u\bar f_0^{-2}$ maps $F^{2}\subseteq P_{2m}$ onto $S^{2}$ with kernel $w\cdot P_{2m-\rho}$.
+'''
+
+[[node]]
+platform = "DiazModulus.exists_nondegenerate_trace_form_of_hankel_rank_eq_natDegree"
+title = "The form on k[X]/(w)"
+statement = '''
+Let $\rho\le m$, $F\subseteq P_m$, $\deg w=\rho$, $f_0$ prime to $w$, $w\cdot P_{2m-\rho}\subseteq F^{2}$, and $\psi$ a linear form vanishing on $F^{2}$ with Hankel kernel $w\cdot P_{m-\rho}$. Then some linear form $\psi_0:A\to k$ vanishes on $S^{2}$ and the pairing $(x,y)\mapsto\psi_0(xy)$ on $A$ is non-degenerate.
+'''
+source = '''Theorem~D of the solo rounds, Step~3.'''
+sketch = '''
+$\psi$ on $P_{2m}$ vanishes on $w\cdot P_{2m-\rho}$, the kernel of $P_{2m}\to A$, so it descends to $\tilde\psi$ on $A$; put $\psi_0(u)=\tilde\psi(u\bar f_0^{2})$. If $\psi_0(xy)=0$ for all $y$, a lift of degree below $\rho$ of $x\bar f_0^{2}$ lies in the Hankel kernel $w\cdot P_{m-\rho}$, so it is $0$.
+'''
+
+[[node]]
+platform = "DiazModulus.two_mul_finrank_isotropic_le_of_trace_form_nondegenerate"
+title = "Isotropic subspaces"
+statement = '''
+Let $A$ be a finite-dimensional commutative $k$-algebra and $\psi_0:A\to k$ linear with $(x,y)\mapsto\psi_0(xy)$ non-degenerate. If $\psi_0$ vanishes on $S^{2}$ for a subspace $S$, then $2\dim S\le\dim A$.
+'''
+source = '''Elementary.'''
+sketch = '''
+$S$ lies in its own orthogonal, of dimension $\dim A-\dim S$.
+'''
+
+[[node]]
+platform = "DiazModulus.finrank_add_finrank_le_of_trace_form_orthogonal"
+title = "Orthogonal subspaces"
+statement = '''
+With $A$ and $\psi_0$ as in Lemma~\ref{lem:two_mul_finrank_isotropic_le_of_trace_form_nondegenerate}, if $\psi_0(xy)=0$ for all $x\in I$, $y\in J$, then $\dim I+\dim J\le\dim A$.
+'''
+source = '''Elementary.'''
+sketch = '''
+$x\mapsto\psi_0(x\,\cdot)$ is injective and maps $I$ into the annihilator of $J$.
+'''
+
+[[node]]
+platform = "DiazModulus.exists_subalgebra_of_one_mem_of_mul_le"
+title = "Subspaces closed under products"
+statement = '''
+A subspace $T$ of a commutative $k$-algebra with $1\in T$ and $T\cdot T\subseteq T$ is the underlying subspace of a subalgebra.
+'''
+source = '''Elementary.'''
+sketch = '''
+$T$ contains the scalars and is closed under multiplication.
+'''
+
+# --- Lemma G without curves ---------------------------------------------------------------------
+
+[[node]]
+platform = "DiazModulus.residue_pairing_degreeLT_nondegenerate"
+section = "Lemma G without curves: Corollary T4"
+title = "The residue pairing"
+statement = '''
+Let $\deg w=\rho\ge1$ and $g\in P_{\rho-1}$. If the coefficient of $X^{\rho-1}$ in the remainder of $fg$ modulo $w$ is $0$ for every $f\in P_{\rho-1}$, then $g=0$.
+'''
+source = '''Elementary.'''
+sketch = '''
+If $g\neq0$ has degree $d<\rho$, take $f=X^{\rho-1-d}$: $fg$ has degree $\rho-1$ and is its own remainder.
+'''
+
+[[node]]
+platform = "DiazModulus.finrank_residue_orthogonal_subalgebra_eq_codim"
+title = "The orthogonal of a subalgebra"
+statement = '''
+Let $\deg w=\rho\ge1$ and $B\subseteq A$ a subalgebra of codimension $p$. The $g\in P_{\rho-1}$ with $\bar g\in B^{\perp}$ form a space of dimension $p$, and $B^{\perp}$ is a $B$-module.
+'''
+source = '''Elementary.'''
+sketch = '''
+The residue pairing is perfect (Lemma~\ref{lem:residue_pairing_degreeLT_nondegenerate}), so $\dim B^{\perp}=\rho-\dim B=p$; and $\tau(\beta b\cdot b')=\tau(\beta\cdot bb')=0$ for $\beta\in B^{\perp}$, $b,b'\in B$.
+'''
+
+[[node]]
+platform = "DiazModulus.finrank_ker_mul_adjoinRoot_mk_le_natDegree"
+title = "Annihilators"
+statement = '''
+For $w,\delta\neq0$, the kernel of multiplication by $\bar\delta$ on $A=k[X]/(w)$ has dimension at most $\deg\delta$.
+'''
+source = '''Elementary.'''
+sketch = '''
+The kernel has the dimension of the cokernel $k[X]/(w,\delta)$, a quotient of $k[X]/(\delta)$.
+'''
+
+[[node]]
+platform = "DiazModulus.two_le_finrank_residue_orthogonal_degreeLT"
+title = "Lemma Q: two low-degree polynomials orthogonal to B"
+statement = '''
+Let $\deg w=\rho$ and $B\subseteq A$ a subalgebra of codimension $p\ge2$. Then $Q=\{q\in P_{\rho-p}:\bar q\in B^{\perp}\}$ has dimension at least $2$.
+'''
+source = '''The elementary proof of Lemma~G (\texttt{LEMMA\_G\_ELEMENTARY.md} of the referees' folder, \S3). In curve language, $q\,dX/w$ is a regular differential on $C(w,B)$ vanishing to order $p-2$ at infinity.'''
+sketch = '''
+$P_{\rho-p}$ embeds in the hyperplane $H$ of $A$ on which the residue form vanishes. $B^{\perp}\subseteq H$ because $1\in B$, of codimension $\rho-1-p$ in $H$ (Lemma~\ref{lem:finrank_residue_orthogonal_subalgebra_eq_codim}). So $\dim Q\ge(\rho-p+1)-(\rho-1-p)=2$.
+'''
+
+[[node]]
+platform = "DiazModulus.finrank_degreeLT_mk_mem_subalgebra_mul_eq"
+title = "The dimension of N"
+statement = '''
+Let $w\neq0$ with $\deg w\le m+1$, $f_0$ prime to $w$, and $B\subseteq A$ a subalgebra of codimension $p$. Then $\dim N+p=m+1$.
+'''
+source = '''Theorem~D of the solo rounds, \S3.1, there as $h^{0}$ of an invertible sheaf on $C(w,B)$.'''
+sketch = '''
+$N$ is the preimage of $B$ under $P_m\to A$, $f\mapsto\bar f\bar f_0^{-1}$, which is onto because $\deg w\le m+1$.
+'''
+
+[[node]]
+platform = "DiazModulus.finrank_pencil_ker_subalgebra_mul_add_ge"
+title = "Proposition U"
+statement = '''
+Let $\deg w=\rho\ge1$, $f_0$ prime to $w$, and $B\subseteq A$ a subalgebra of codimension $p$. Let $q_1,q_2$ be linearly independent of degree at most $r$ with $\bar q_1,\bar q_2\in B^{\perp}$, and $q_i=\delta q_i'$ with $q_1',q_2'$ coprime. Then
+\[m+1+\rho\le\dim\{x\in k[X]:q_1'x\in N,\ q_2'x\in N\}+r+3p.\]
+'''
+source = '''The elementary proof of Lemma~G, \S4. It replaces Lemmas~H and~G of the notes, with the bound $r+2p-\rho\le p$ in place of $a(h)\le p$.'''
+sketch = '''
+Let $V=\{y\in A:\bar q_1'y,\bar q_2'y\in B\}$, the kernel of $\varphi:A\to(A/B)^{2}$. Identifying $(A/B)^{*}$ with $B^{\perp}$, the codimension of $V$ is the dimension of the image $\bar q_1'B^{\perp}+\bar q_2'B^{\perp}$ of the transpose. The pairs $(\bar q_2b,-\bar q_1b)$, $b\in B$, lie in the kernel of the transpose, and by Bezout for $q_1',q_2'$ the map $b\mapsto(\bar q_2b,-\bar q_1b)$ has kernel inside the annihilator of $\bar\delta$ (Lemma~\ref{lem:finrank_ker_mul_adjoinRoot_mk_le_natDegree}). So $\operatorname{codim}V\le3p-\rho+\deg\delta$, and the $x$ of degree at most $m-r+\deg\delta$ with $\bar x\bar f_0^{-1}\in V$ give the bound.
+'''
+
+[[node]]
+platform = "DiazModulus.exists_pencil_finrank_ker_subalgebra_mul_ge"
+title = "Lemma G without curves"
+statement = '''
+Let $w\neq0$ with $\deg w\le m+1$, $f_0$ prime to $w$, $B\subseteq A$ a subalgebra of codimension $p\ge2$. Then some linearly independent $a,b\in k[X]$ have $m+1\le\dim\{z:az\in N,\ bz\in N\}+2p$.
+'''
+source = '''The elementary proof of Lemma~G, \S4. The notes prove the matching statement with the dualizing sheaf of $C(w,B)$ \cite[Ch.~IV]{Ser59}.'''
+sketch = '''
+Lemma~\ref{lem:two_le_finrank_residue_orthogonal_degreeLT} gives $q_1,q_2$ of degree at most $\rho-p$; divide by their gcd and apply Lemma~\ref{lem:finrank_pencil_ker_subalgebra_mul_add_ge} with $r=\rho-p$. The pencil is $(q_1',q_2')$, that is, the function $q_2/q_1$.
+'''
+
+[[node]]
+platform = "DiazModulus.exists_pencil_finrank_ker_ge_of_le_subalgebra_mul"
+env = "corollary"
+title = "Corollary T4, pencil form"
+statement = '''
+Let $w\neq0$ with $\deg w\le m+1$, $f_0$ prime to $w$, $B\subseteq A$ a subalgebra of codimension $p\ge2$, and $F\subseteq N$ of dimension $n$. Then some linearly independent $a,b\in k[X]$ have $2n\le\dim\{z:az\in F,\ bz\in F\}+m+1$.
+'''
+source = '''Theorem~D of the solo rounds, Corollary~T4; here over any field. Prove2Me milestone 247.'''
+sketch = '''
+Lemma~\ref{lem:exists_pencil_finrank_ker_subalgebra_mul_ge} gives $a,b$ and $U=\{z:az,bz\in N\}$ with $\dim U+2p\ge m+1$. The map $U\to N/F\times N/F$, $z\mapsto(az,bz)$, has kernel $\{z:az,bz\in F\}$, and $\dim N/F=m+1-p-n$ by Lemma~\ref{lem:finrank_degreeLT_mk_mem_subalgebra_mul_eq}. (This is the notes' Lemma~H in one map; the plan's statement of it had $N$ and $F$ exchanged and was dropped.)
+'''
+
+[[node]]
+platform = "DiazModulus.two_by_three_configuration_of_le_subalgebra_mul"
+title = "Corollary T4 in degree 2n-4"
+statement = '''
+Let $n\ge6$, $w\neq0$ with $\deg w\le2n-3$, $f_0$ prime to $w$, $B\subseteq A$ a subalgebra of codimension $p\ge2$, and $F\subseteq P_{2n-4}$ of dimension $n$ with $\bar f\in B\bar f_0$ for every $f\in F$. Then $F$ has a configuration.
+'''
+source = '''Theorem~D of the solo rounds, Corollary~T4.'''
+sketch = '''
+With $m=2n-4$, Corollary~\ref{cor:exists_pencil_finrank_ker_ge_of_le_subalgebra_mul} gives a pencil with a kernel of dimension $2n-m-1=3$; apply Lemma~\ref{lem:two_by_three_configuration_of_pencil_kernel}.
+'''
+
+# --- Lemma K and Step 6 ---------------------------------------------------------------------
+
+[[node]]
+platform = "DiazModulus.exists_algHom_of_mul_sub_smul_mem"
+section = "Lemma K and Step 6"
+title = "A character"
+statement = '''
+Let $A$ be a commutative $k$-algebra, $M\subseteq A$ a subalgebra and $a\in A\setminus M$, with $xa-ca\in M$ for some $c\in k$ for every $x\in M$. Then $c=\varepsilon(x)$ for a $k$-algebra homomorphism $\varepsilon:M\to k$.
+'''
+source = '''Elementary.'''
+sketch = '''
+The scalar is unique because $a\notin M$; uniqueness makes $\varepsilon$ linear and multiplicative.
+'''
+
+[[node]]
+platform = "DiazModulus.exists_mul_mem_ker_of_mul_sub_smul_mem"
+title = "Lying over"
+statement = '''
+Let $A$ be finite-dimensional and commutative, $M\subseteq A$ a subalgebra, $\varepsilon:M\to k$ a homomorphism and $a\in A$ with $xa-\varepsilon(x)a\in M$ for all $x\in M$. If $\varepsilon(x)=0$, then $xa\in M$ and $\varepsilon(xa)=0$.
+'''
+source = '''Lying over for the integral extension $M\subseteq A$.'''
+sketch = '''
+$\ker\varepsilon$ is a maximal ideal of $M$, the contraction of a maximal ideal $\mathfrak n$ of $A$; then $xa\in\mathfrak n\cap M=\ker\varepsilon$.
+'''
+
+[[node]]
+platform = "DiazModulus.finrank_multiplier_add_one_of_finrank_sq_eq_succ"
+title = "Lemma K: the multipliers"
+statement = '''
+Let $A$ be finite-dimensional and commutative and $S\subseteq A$ a subspace with $1\in S$, $\dim S^{2}=\dim S+1$ and $S^{3}\neq S^{2}$. Then $M=\{x\in S:xS\subseteq S\}$ has $\dim M+1=\dim S$.
+'''
+source = '''Theorem~D of the solo rounds, proof of Lemma~K (the form $b$ has rank one).'''
+sketch = '''
+Write $S^{2}=S\oplus ke$ and $ss'\equiv b(s,s')e$ modulo $S$. Some $y_0\in S$ has $y_0e\notin S^{2}$, and associativity gives $b(s,s')\,y_0e\equiv b(s',y_0)\,se$ modulo $S^{2}$. So the kernel of $b(\cdot,y_0)\neq0$ consists of multipliers, and it is $M$.
+'''
+
+[[node]]
+platform = "DiazModulus.exists_codim_two_ideal_of_finrank_sq_eq_succ"
+title = "Lemma K"
+statement = '''
+Let $A$ be finite-dimensional and commutative and $S\subseteq A$ a subspace with $1\in S$, $\dim S^{2}=\dim S+1$ and $S^{3}\neq S^{2}$, and $k[S]$ the subalgebra it generates. Then some $I\subseteq S$ with $\dim I+2=\dim S$ is an ideal of $k[S]$, and $\dim I+4\le\dim k[S]$.
+'''
+source = '''Theorem~D of the solo rounds, Lemma~K. Prove2Me milestone 248.'''
+sketch = '''
+$M$ is a hyperplane of $S$ (Lemma~\ref{lem:finrank_multiplier_add_one_of_finrank_sq_eq_succ}) and a subalgebra. For $a\in S\setminus M$, $xa=\varepsilon(x)a+\delta(x)$ with $\varepsilon$ a character of $M$ (Lemma~\ref{lem:exists_algHom_of_mul_sub_smul_mem}); $I=\ker\varepsilon$ satisfies $Ia\subseteq I$ (Lemma~\ref{lem:exists_mul_mem_ker_of_mul_sub_smul_mem}), so it is an ideal of $k[S]=M[a]$. As $a^{2}\notin S$ and $a^{3}\notin S^{2}$, the chain $I\subset I+k\subset\dots\subset I+k+ka+ka^{2}+ka^{3}$ is strict.
+'''
+
+[[node]]
+platform = "DiazModulus.exists_subalgebra_codim_sub_two_of_isotropic_finrank_sq_eq_succ"
+title = "Step 6"
+statement = '''
+Let $A$ be commutative of dimension $2c$, $\psi_0:A\to k$ with $(x,y)\mapsto\psi_0(xy)$ non-degenerate, and $S\subseteq A$ with $1\in S$, $\psi_0(S^{2})=0$, $\dim S=c$, $\dim S^{2}=c+1$, $S^{3}\neq S^{2}$. Then some subalgebra $B\supseteq S$ has codimension $c-2$, and some $I\subseteq S$ with $\dim I+2=c$ has $IB\subseteq I$.
+'''
+source = '''Theorem~D of the solo rounds, Step~6.'''
+sketch = '''
+Lemma~K gives $I$ and $B=k[S]$ with $\dim B\ge c+2$. $IB\subseteq I\subseteq S^{2}$, so $\psi_0(IB)=0$ and $\dim I+\dim B\le2c$ (Lemma~\ref{lem:finrank_add_finrank_le_of_trace_form_orthogonal}): $\dim B=c+2$.
+'''
+
+# --- Step 7 -------------------------------------------------------------------------------
+
+[[node]]
+platform = "DiazModulus.codim_one_subalgebra_adjoinRoot_eq_scalars_sup_conductor"
+section = "Step 7: six-dimensional spaces"
+title = "Subalgebras of codimension one"
+statement = '''
+Let $w\neq0$ and $B\subseteq A=k[X]/(w)$ a subalgebra of codimension $1$. Then $B=k+\bar\pi_0A$ for some $\pi_0\mid w$ of degree $2$.
+'''
+source = '''Theorem~D of the solo rounds, Step~7; $\bar\pi_0A$ is the conductor of $B$.'''
+sketch = '''
+For $a\notin B$, $xa-\varepsilon(x)a\in B$ defines a character $\varepsilon$ of $B$ (Lemma~\ref{lem:exists_algHom_of_mul_sub_smul_mem}). Its kernel $\{x\in B:xA\subseteq B\}$ is an ideal of $A$, hence $\bar\pi_0A$ with $\pi_0\mid w$, and $B=k+\bar\pi_0A$; dimensions give $\deg\pi_0=2$.
+'''
+
+[[node]]
+platform = "DiazModulus.mul_eq_zero_of_isotropic_eigenvector_of_mul_mem"
+title = "The element of the ideal kills the conductor"
+statement = '''
+Let $A$ be finite-dimensional and commutative, $\psi_0:A\to k$ with $(x,y)\mapsto\psi_0(xy)$ non-degenerate, $B\subseteq A$ a subalgebra, and $\iota,\pi\in A$ with $\psi_0(\iota)=0$, $\iota B\subseteq k\iota$ and $\pi A\subseteq B$. Then $\iota\pi=0$.
+'''
+source = '''Theorem~D of the solo rounds, Step~7.'''
+sketch = '''
+For every $y$, $\pi y\in B$, so $\iota\pi y\in k\iota$ and $\psi_0(\iota\pi y)=0$.
+'''
+
+[[node]]
+platform = "DiazModulus.exists_pencil_member_finrank_ker_ge"
+title = "A singular member of a pencil"
+statement = '''
+Let $k$ be algebraically closed, $V_0\subseteq V$ of codimension $2$, $W_0\subseteq W$ with $\dim W_0\le1$ and either $W_0=0$ or $\dim W\le\dim W_0+2$, and $\varphi_1,\varphi_2:V\to W$ linear with $\varphi_i(V_0)\subseteq W_0$. Then some $(u,v)\neq(0,0)$ has $\dim\ker(u\varphi_1+v\varphi_2)\ge\dim V_0$.
+'''
+source = '''Theorem~D of the solo rounds, Step~7 (the determinant). The hypothesis on $W$ is needed: a generic $4\times2$ pencil stays injective.'''
+sketch = '''
+If $W_0=0$ every member kills $V_0$. Otherwise the induced maps $V/V_0\to W/W_0$ are at most $2\times2$ and linear in $(u,v)$; their determinant is a binary quadratic form, which has a non-trivial zero. For it some $v\notin V_0$ has $L(v)\in W_0$, so $L$ maps $V_0+kv$ into a line.
+'''
+
+[[node]]
+platform = "DiazModulus.exists_quadratic_divisor_pencil_of_finrank_eq_six"
+title = "Step 7"
+statement = '''
+Let $k$ be algebraically closed, $\deg w=6$, $\psi_0:A\to k$ with $(x,y)\mapsto\psi_0(xy)$ non-degenerate, and $S\subseteq A$ with $1\in S$, $\psi_0(S^{2})=0$, $\dim S=3$, $\dim S^{2}=4$ and $S^{3}\neq S^{2}$. Then there are $\pi_0\mid w$ of degree $2$ and $g$ of degree at most $2$, linearly independent of $\pi_0$, with $\dim\{\zeta\in A:\bar\pi_0\zeta\in S,\ \bar g\zeta\in S\}\ge2$.
+'''
+source = '''Theorem~D of the solo rounds, Step~7. Prove2Me milestone 249.'''
+sketch = '''
+Step~6 with $c=3$ gives $B=k[S]$ of codimension $1$ and $I=k\iota$. By Lemma~\ref{lem:codim_one_subalgebra_adjoinRoot_eq_scalars_sup_conductor} $B=k+\bar\pi_0A$, and $\iota\bar\pi_0=0$ (Lemma~\ref{lem:mul_eq_zero_of_isotropic_eigenvector_of_mul_mem}). Then $\Sigma=\{\zeta:\bar\pi_0\zeta\in S\}$ has dimension $4$, $\Sigma_0=\operatorname{Ann}(\bar\pi_0)$ dimension $2$, and $(\Sigma_0+S)/S$ dimension at most $1$ since $\iota\in\Sigma_0\cap S$. The maps $\zeta\mapsto\bar g\zeta$, $\Sigma\to A/S$, form a pencil in $g\in P_2/k\pi_0$; Lemma~\ref{lem:exists_pencil_member_finrank_ker_ge} gives $g$.
+'''
+
+[[node]]
+platform = "DiazModulus.two_by_three_configuration_of_degree_le_eight_of_pencil"
+title = "Step 7: back to polynomials"
+statement = '''
+Let $F\subseteq P_8$ have dimension $6$, $\deg w=6$ with $w\cdot P_2\subseteq F$, $f_0$ prime to $w$, and $\pi_0,g$ linearly independent of degree at most $2$ with $\dim\{\zeta\in A:\bar\pi_0\zeta\in S,\ \bar g\zeta\in S\}\ge2$. Then $F$ has a configuration.
+'''
+source = '''Theorem~D of the solo rounds, Step~7.'''
+sketch = '''
+$\dim S=3$ (Lemma~\ref{lem:finrank_ratio_mod_add_finrank_mul_mem_eq}), so $F$ is the full preimage of $S$ in $P_8$. The $z\in P_6$ whose image lies in the given plane form a space $Z$ of dimension at least $3$, since $P_6\to A$ is onto with kernel $kw$; $\pi_0Z,gZ\subseteq F$.
+'''
+
+# --- Theorem D ---------------------------------------------------------------------------------
+
+[[node]]
+platform = "DiazModulus.two_by_three_configuration_of_fixed_scheme_of_natDegree_eq"
+section = "Theorem D"
+env = "proposition"
+title = "Steps 3--7"
+statement = '''
+Let $k$ be algebraically closed, $n\ge6$, $m=2n-4$, and $F\subseteq P_m$ of dimension $n$, with no common zero in $k$, an element of degree exactly $m$, and $\dim F^{2}\le3n-3$. If $F$ has a fixed scheme $(w,\rho)$ with $\deg w=\rho$, then $F$ has a configuration.
+'''
+source = '''Theorem~D of the solo rounds, Steps~3--7, with Corollary~T4 proved as in this chapter.'''
+sketch = '''
+Take $f_0\in F$ prime to $w$ and put $c=n-3$. Then $\dim S\ge\rho-c$, $\dim S^{2}=\dim F^{2}-(2m-\rho+1)\le\dim S+1$, and $2\dim S\le\rho$ by the form of Lemma~\ref{lem:exists_nondegenerate_trace_form_of_hankel_rank_eq_natDegree}. If $S^{2}=S$, $S$ is a subalgebra of codimension at least $c-1\ge2$: Lemma~\ref{lem:two_by_three_configuration_of_le_subalgebra_mul}. Otherwise $w\cdot P_{m-\rho}\subseteq F$; if $\rho\le2c-1$, Lemma~\ref{lem:two_by_three_configuration_of_mul_degreeLT_four_le}; if $\rho=2c$ and $S^{3}=S^{2}$, T4 for $S^{2}$; if $S^{3}\neq S^{2}$, Step~6 and T4 for $n\ge7$, Step~7 for $n=6$.
+'''
+
+[[node]]
+platform = "DiazModulus.two_by_three_configuration_of_degree_2n_sub_4_of_finrank_sq_le"
+root = true
+env = "theorem"
+novelty = "not-routine"
+title = "Theorem D"
+statement = '''
+Let $k$ be an algebraically closed field, $n\ge6$, and $F\subseteq P_{2n-4}$ a subspace of dimension $n$ with $\dim F^{2}\le3n-3$. Then $F$ has a configuration.
+'''
+source = '''Theorem~D of the solo rounds (Note R3, 6 December 2026). Not found in the sources read: \cite{CZ24,TW26,BCZ18} stop at $\dim F^{2}\le3n-4$ (Chapter~\ref{chap:15-not-found-in-the-sources}). Algebraic closure is needed only in Step~7 and for $f_0$; over $\mathbb F_7$ a space is known whose configuration exists only over $\mathbb F_{49}$. Prove2Me milestone 245.'''
+sketch = '''
+If $F$ has a common zero or no element of degree $2n-4$, Lemma~\ref{lem:two_by_three_configuration_of_common_root_or_degree_lt}. Otherwise suppose $F$ has no configuration. Proposition~\ref{prop:exists_fixed_scheme_of_not_two_by_three_configuration} gives a fixed scheme $(w,\rho)$. For $t$ with $w(t)\neq0$, $F'=T_mF$ has the dimensions of $F$ and $F^{2}$, degree $m$, and the fixed scheme $(T_\rho w,\rho)$ of exact degree $\rho$; Proposition~\ref{prop:two_by_three_configuration_of_fixed_scheme_of_natDegree_eq} gives a configuration of $F'$, which pulls back to $F$ (Lemma~\ref{lem:two_by_three_configuration_of_reflect_comp_add_const_image}).
+'''

@@ -1,0 +1,21 @@
+{
+ "theorem_id": "08e9a65d-211e-526d-b831-f31d1281b219",
+ "theorem_name": "DiazModulus.exists_pencil_finrank_ker_ge_of_le_subalgebra_mul",
+ "theorem_title": "Corollary T4, pencil form, over any field: if F ⊆ N(w, B, f₀), B of codimension p ≥ 2 and dim F = n, some independent a, b have dim{z : az, bz ∈ F} ≥ 2n − m − 1",
+ "status": "Proved",
+ "formal_statement": "open Polynomial\n\nnamespace DiazModulus\n\n/-- Corollary T4 (pencil form): `F ⊆ N(w, B, f₀)`, `dim F = n`, `p ≥ 2` give a pencil with\n`dim {z : az, bz ∈ F} ≥ 2n − m − 1`. -/\ntheorem exists_pencil_finrank_ker_ge_of_le_subalgebra_mul {k : Type*} [Field k] (n m p : ℕ) (w f₀ : k[X]) (hw : w ≠ 0)\n    (hρ : w.natDegree ≤ m + 1) (hf₀ : IsCoprime f₀ w) (B : Subalgebra k (AdjoinRoot w))\n    (hp : Module.finrank k (AdjoinRoot w) = Module.finrank k B + p) (hp2 : 2 ≤ p)\n    (N : Submodule k k[X]) (hN : ∀ f : k[X], f ∈ N ↔ f ∈ degreeLT k (m + 1) ∧\n      ∃ b ∈ B, AdjoinRoot.mk w f = b * AdjoinRoot.mk w f₀)\n    (F : Submodule k k[X]) (hFN : F ≤ N) (hdim : Module.finrank k F = n) :\n    ∃ a b : k[X], LinearIndependent k ![a, b] ∧\n      2 * n ≤ Module.finrank k ↥(F.comap (LinearMap.mulLeft k a) ⊓ F.comap (LinearMap.mulLeft k b)) + (m + 1) := by\n  sorry\n\nend DiazModulus\n",
+ "natural_language_statement": "For $j \\ge 0$, $P_j$ is the space of polynomials of degree at most $j$. For $w \\ne 0$, $A = k[X]/(w)$ and $\\bar u$ is the class of $u \\in k[X]$. Let $k$ be a field, $m, n, p \\ge 0$, $w$ nonzero with $\\deg w \\le m + 1$, $f_0$ coprime to $w$, $B \\subseteq A$ a $k$-subalgebra with $\\dim A = \\dim B + p$ and $p \\ge 2$, $N = \\{f \\in P_m : \\bar f = b \\bar f_0 \\text{ for some } b \\in B\\}$, and $F \\subseteq N$ a subspace of dimension $n$. Then there are linearly independent $a, b \\in k[X]$ with $2n \\le \\dim\\{z \\in k[X] : az \\in F,\\ bz \\in F\\} + m + 1$.",
+ "created_at": "2026-12-09T13:23:54.509776+00:00",
+ "tags": [
+  "diaz-modulus-lean",
+  "linear-algebra",
+  "polynomial"
+ ],
+ "preamble": "import Mathlib",
+ "source": "Corollary T4 of Theorem D (degree 2n − 4) of C. Perassi, research note on configurations in spaces of polynomials (2026) (τ(F) ≥ 2n − m − 1), in pencil form; its Lemmas G and H are replaced by linear algebra in k[X]/(w) over any field, instead of glued curves and Riemann–Roch. Proved from DiazModulus.finrank_degreeLT_mk_mem_subalgebra_mul_eq and DiazModulus.exists_pencil_finrank_ker_subalgebra_mul_ge. Formal proof: Diaz modulus mission, 9 December 2026 (C. Perassi).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "public",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+ "readback": null
+}

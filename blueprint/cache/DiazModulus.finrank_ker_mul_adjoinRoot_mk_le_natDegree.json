@@ -1,0 +1,21 @@
+{
+ "theorem_id": "4dea5fa8-4f6c-5e8f-93d3-7a8ac0cb6684",
+ "theorem_name": "DiazModulus.finrank_ker_mul_adjoinRoot_mk_le_natDegree",
+ "theorem_title": "The annihilator of δ mod w in k[X]/(w) has dimension at most deg δ",
+ "status": "Proved",
+ "formal_statement": "open Polynomial\n\nnamespace DiazModulus\n\n/-- Elementary Lemma G, (L6): `dim Ann_A(δ mod w) ≤ deg δ` (it is `deg gcd(δ, w)`). -/\ntheorem finrank_ker_mul_adjoinRoot_mk_le_natDegree {k : Type*} [Field k] (w δ : k[X]) (hw : w ≠ 0) (hδ : δ ≠ 0) :\n    Module.finrank k (LinearMap.ker (LinearMap.mulLeft k (AdjoinRoot.mk w δ))) ≤ δ.natDegree := by\n  sorry\n\nend DiazModulus\n",
+ "natural_language_statement": "Let $k$ be a field, $w, \\delta \\in k[X]$ nonzero, and $A = k[X]/(w)$. Then the kernel of multiplication by the class of $\\delta$ on $A$ has dimension at most $\\deg \\delta$.",
+ "created_at": "2026-12-09T13:24:20.875889+00:00",
+ "tags": [
+  "diaz-modulus-lean",
+  "linear-algebra",
+  "polynomial"
+ ],
+ "preamble": "import Mathlib",
+ "source": "(L6) of the elementary proof of Lemma G of C. Perassi, research note on configurations in spaces of polynomials (2026), by linear algebra in k[X]/(w) over any field (the annihilator has dimension deg gcd(δ, w)). Standard. Proved from DiazModulus.finrank_adjoinRoot_eq_natDegree. Formal proof: Diaz modulus mission, 9 December 2026 (C. Perassi).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "public",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+ "readback": null
+}

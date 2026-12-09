@@ -1,0 +1,21 @@
+{
+ "theorem_id": "a87198da-6e6d-55d3-9751-b36ab73088df",
+ "theorem_name": "DiazModulus.finrank_adjoinRoot_eq_natDegree",
+ "theorem_title": "dim_k k[X]/(w) = deg w for every nonzero polynomial w over a field k",
+ "status": "Proved",
+ "formal_statement": "open Polynomial\n\nnamespace DiazModulus\n\n/-- `dim k[X]/(w) = deg w` (via `AdjoinRoot.powerBasis`). -/\ntheorem finrank_adjoinRoot_eq_natDegree {k : Type*} [Field k] (w : k[X]) (hw : w ≠ 0) :\n    Module.finrank k (AdjoinRoot w) = w.natDegree := by\n  sorry\n\nend DiazModulus\n",
+ "natural_language_statement": "Let $k$ be a field and $w \\in k[X]$ nonzero. Then $\\dim_k k[X]/(w) = \\deg w$.",
+ "created_at": "2026-12-09T13:24:15.995467+00:00",
+ "tags": [
+  "diaz-modulus-lean",
+  "linear-algebra",
+  "polynomial"
+ ],
+ "preamble": "import Mathlib",
+ "source": "Standard (the power basis of k[X]/(w), as in Mathlib's AdjoinRoot.powerBasis). Formal proof: Diaz modulus mission, 9 December 2026 (C. Perassi).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "public",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+ "readback": null
+}

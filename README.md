@@ -6,16 +6,17 @@ has algebraic modulus.
 
 It began as a study of that conjecture. Most of it is now the theory itself: the auxiliary-function
 method of Gel'fond and Schneider, Siegel's lemma and Liouville's inequality, a Schwarz lemma for Cartesian products, zero counts for
-exponential polynomials, and the theorems they prove. All 740 results build in CI and depend only on Lean's three
+exponential polynomials, and the theorems they prove. All 790 results build in CI and depend only on Lean's three
 standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 The proofs are engineered as well as checked: cut into small results that later proofs import, with
 shared tools stated for general use, and with the size of every proof kept down. See [Proof engineering](docs/proof-engineering.md).
 
 No new transcendence theorem is claimed. The library does have results of its own:
-[chapter 14 of the blueprint](https://carlok.github.io/diaz-modulus-lean/chap-14-not-found-in-the-sources.html)
-lists those not found in the sources read; all of them are routine. Not found is not a claim
-that they are new. The classical results are attributed below, and so are the Lean proofs written by others. The results about Diaz's conjecture are mostly negative: they show which methods
+[chapter 15 of the blueprint](https://carlok.github.io/diaz-modulus-lean/chap-15-not-found-in-the-sources.html)
+lists those not found in the sources read. All but one are routine; the exception is Theorem D of
+the December solo rounds (blueprint chapter 14, proved in Lean on 9 December 2026), on spaces of
+polynomials whose square is small. Not found is not a claim that they are new. The classical results are attributed below, and so are the Lean proofs written by others. The results about Diaz's conjecture are mostly negative: they show which methods
 cannot settle it.
 
 ## Contents
@@ -30,7 +31,7 @@ The documentation is in [`docs/`](docs/); it was split from this README on 18 No
 - Results, round by round:
   - [classical developments](docs/results-classical.md): four exponentials in transcendence degree one, Waldschmidt 1973, Baker, Roy's theorem, five exponentials;
   - [Roy's rank bounds and DALAG §11–12](docs/results-roy-rank.md): *Variations*, *Further variations*, the linear algebra of DALAG §12.1, Fischler 2001;
-  - [results on Diaz's conjecture](docs/results-diaz.md): configurations, hulls, barriers and dichotomies.
+  - [results on Diaz's conjecture](docs/results-diaz.md): configurations, hulls, barriers and dichotomies, and Theorem D of the solo rounds on spaces of polynomials with a small square.
 - [The companion note](docs/companion-note.md) and [the backup of the Prove2Me nodes](docs/prove2me-backup.md).
 - [Design notes](docs/design-notes.md): why this model, and how it is realised in `ℂ`.
 - [Method](docs/method.md): who wrote what, and what Lean does and does not check.

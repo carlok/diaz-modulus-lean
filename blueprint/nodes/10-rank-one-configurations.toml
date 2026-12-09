@@ -9,7 +9,7 @@ The first sections answer the question in small dimension. Generic data carry no
 
 The other sections are about five-dimensional spaces, where a configuration can escape the four-dimensional extensions. The section on five-dimensional extensions gives the first such spaces, $H_0+\Qbar z+\Qbar\bar z$ (Theorem~\ref{thm:circle_point_conjugate_pair_configuration_invisible_to_four_dimensional_extensions}). When the six products span only four dimensions (Case~I), the configuration is a geometric progression \cite[Lemma 4]{BSZ17}: two poles and every Möbius involution of the $u$-line give such spaces, and a progression whose ratio is rational in $u$ lies in a space that contains $u^{2}$, $u^{-2}$ or some $1/(u-b)$, or in an involution space (Theorem~\ref{thm:progression_space_contains_square_or_reciprocal_or_eq_involution_pencil_space}). When the products span the whole space (Case~II), the conjugation-stable spaces with a factor of degree one are the real pencil spaces (Theorem~\ref{thm:conj_equivariant_degree_one_space_eq_real_pencil_space}); the last section shows that a factor of degree two can occur without one of degree one (Theorems~\ref{thm:laurent_cubic_configuration_invisible_to_four_dimensional_extensions} and~\ref{thm:laurent_cubic_space_no_mobius_ratio_configuration}), that no factor of higher degree can (Theorem~\ref{thm:progression_pair_span_ratio_degree_le_two}), and which real pencil spaces with Laurent data the four-dimensional extensions see (Theorem~\ref{thm:laurent_real_pencil_configuration_invisible_to_four_dimensional_extensions} and Proposition~\ref{prop:laurent_real_pencil_space_contains_square_of_root}). The section on Case II beyond degree one ends with a formal member of each of the three families of conjugation-stable invisible spaces with a factor of degree two that the research notes classify, for every involution of the $u$-line that commutes with conjugation: two orbits fixed by conjugation (Proposition~\ref{prop:conj_stable_two_orbit_space}), two orbits exchanged by it (Theorem~\ref{thm:laurent_cubic_configuration_invisible_to_four_dimensional_extensions}, where they are $0$ and $\infty$, and Theorem~\ref{thm:conj_swapped_two_orbit_configuration_invisible_to_four_dimensional_extensions}), and a cyclic family (Theorem~\ref{thm:cyclic_pair_configuration_invisible_to_four_dimensional_extensions}). All the members use the involution $u\mapsto-u$, their configurations are those of \cite[Théorème 7(1)]{Dia07} at $v=u$, and the classification itself is not formalised. The section on polynomial hulls finds that $\Qbar+\Qbar u+\Qbar\bar u+\Qbar P(u)+\Qbar\overline{P(u)}$ carries a configuration exactly when $\deg P\in\{2,3\}$ (Theorem~\ref{thm:polynomial_hull_two_by_three_configuration_iff}), real polynomials in $\operatorname{Re}u$ and $\operatorname{Im}u$ carry none (Corollary~\ref{cor:real_polynomial_hull_no_two_by_three_configuration}), and adjoining to $\widetilde{\mathcal L}$ a point of a circle that is transcendental over its field keeps Roy's theorem true (Theorem~\ref{thm:logAlgTilde_adjoin_circle_point_no_two_by_three_configuration}). The section on degree-one spaces says when Theorem~B sees a degree-one space $\Qbar+\Qbar u+\Qbar\bar u+\Qbar g+\Qbar ug$, which always carries a configuration: exactly when $u\,R(u)\,g$ is a polynomial in $u$ of degree at most $3$ for some non-zero $R$ of degree at most $2$ (Theorem~\ref{thm:degree_one_space_visible_to_four_dimensional_extensions_iff_cubic_over_quadratic}). For rational data this is a bound on degrees, which decides every pencil space $W(\lambda,f)$ with rational $f$ (Theorem~\ref{thm:rational_pencil_space_visible_to_four_dimensional_extensions_iff_natDegree_le}). The section on polynomials in $u$ and $\bar u$ classifies the conjugation hulls of the polynomials $z$ in $u$ and $\bar u$ (Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}, called Theorem~E): $\Qbar+\Qbar u+\Qbar\bar u+\Qbar z+\Qbar\bar z$ carries a configuration exactly when it is five-dimensional and in one of three disjoint classes, (P), (Q) and (R), and for exponents within $\pm3$ the criterion is explicit in the coefficients (Corollary~\ref{cor:cubic_window_conj_hull_two_by_three_configuration_iff_criterion}). The section on what the classical theorems cannot refute proves the rest of Theorem~D of the research note (Theorem~\ref{thm:logAlg_adjoin_circle_point_theorem_D}): at a point $u$ of a circle transcendental over the field of $\widetilde{\mathcal L}$, the space $\mathcal L+\Q u+\Q\bar u$ has the properties of Baker, Hermite–Lindemann, Gel'fond–Schneider, six and four exponentials and (relative to $\widetilde{\mathcal L}$) Roy, so these theorems, used as properties of $(\mathcal L,\widetilde{\mathcal L})$, cannot prove Diaz's conjecture (Corollary~\ref{cor:theorem_D_barrier}). The last section asks the question of Theorem~E for every $z$ rational in $u$ (Theorem~\ref{thm:rational_conj_hull_two_by_three_configuration_iff}, called Theorem~F): the conjugation hull $H_0+\Qbar z+\Qbar\bar z$ carries a configuration exactly when it is four-dimensional with $z\in H_0+\Qbar(u-a)^{-1}$ for some $a$ with $a\bar a=u\bar u$, or five-dimensional and of one of three types, given by a normal form for the configurations whose ratio $x_2/x_1$ is a rational function of $u$ of degree two (Theorem~\ref{thm:degree_two_configuration_normal_form}, called Theorem~NF). For $z$ a polynomial in $u$ and $\bar u$ with a five-dimensional hull, the hull has one of the three types exactly when it is in one of the classes of Theorem~E (Corollary~\ref{cor:laurent_conj_hull_configuration_shape_iff_class}); in the setting of Theorem~NF, the products $x_0y_j$ of a configuration with ratio $h=x_1/x_0$ span exactly the $f\in W$ with $hf\in W$ (Proposition~\ref{prop:degree_two_configuration_multiplier_space_eq}); and at a candidate, under Roy's theorem, Theorem~F's criterion excludes $z$ from $\widetilde{\mathcal L}$ (Corollary~\ref{cor:candidate_rational_conj_hull_criterion_not_mem_logAlgTilde}). The section on invisible degree-two spaces answers four questions of the research notes (Q1.4--Q1.7) about the two-orbit and cyclic shapes of Theorem~NF: such a space is visible to the four-dimensional extensions exactly when a numerator $S_i$ vanishes at a point of its orbit on the projective line (Theorems~\ref{thm:two_orbit_space_visible_to_four_dimensional_extensions_iff_common_zero} and~\ref{thm:cyclic_space_visible_to_four_dimensional_extensions_iff_common_zero}); an invisible one keeps only $\Qbar+\Qbar u^{-1}$ under multiplication by $u$, so it has no degree-one configuration (Propositions~\ref{prop:invisible_two_orbit_space_u_multiplier_space_eq} and~\ref{prop:invisible_cyclic_space_u_multiplier_space_eq}); every configuration in it has a ratio that is a Möbius function of $P(u)/Q(u)$, so its involution is unique (Theorems~\ref{thm:invisible_two_orbit_space_configuration_ratio_mobius} and~\ref{thm:invisible_cyclic_space_configuration_ratio_mobius}); and if it is stable under conjugation $\sigma$, then $\sigma\tau\sigma=\tau$ (Corollary~\ref{cor:conj_stable_invisible_quadratic_space_conj_ratio_mobius}). The proofs run on divisibility of binary forms; all of it is routine, and no novelty is claimed. The last section is a classical result placed here because its proof uses the stability of $\widetilde{\mathcal L}$ under complex conjugation (Lemma~\ref{lem:logAlgTilde_conj_stable}): Waldschmidt's \cite[Cor.~2.13]{Wal05a}, with the corrected hypothesis of \cite[Cor.~6.3]{Wal05c} and signs added to the matrix of its printed proof (Corollary~\ref{cor:variations_cor_2_13_corrected}).
 
-Chapter~\ref{chap:14-not-found-in-the-sources} says which of these results were not found in the sources read, and what is printed nearby.
+Chapter~\ref{chap:15-not-found-in-the-sources} says which of these results were not found in the sources read, and what is printed nearby.
 '''
 
 # --- Generic data ------------------------------------------------------------------------
@@ -23,7 +23,7 @@ title = "No configuration on generic data"
 statement = '''
 Let $u\neq0$ with $u\bar u$ algebraic, and let $w_1,\dots,w_m\in\C$ be such that $u,w_1,\dots,w_m$ are algebraically independent over $\Qbar$. Then there are no $x_1,x_2$, linearly independent over $\Qbar$, and $y_1,y_2,y_3$, linearly independent over $\Qbar$, with all six products $x_iy_j$ in $\Qbar+\Qbar u+\Qbar\bar u+\sum_j\Qbar w_j$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). The case $m=0$ is \cite[Theorem 3.4]{Roy95} and \cite[Lemma 12.16 and Exercise 12.10]{Wal00}; see also \cite[\S3.2]{Roy95} and \cite[p.~186]{Fis01}. The general statement was not found in the sources read. It follows from Theorem~\ref{thm:rank_one_config_separation} and the bound $p+q\le4$ in the hull (Corollary~\ref{cor:generic_circle_point_config_is_two_by_two}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). The case $m=0$ is \cite[Theorem 3.4]{Roy95} and \cite[Lemma 12.16 and Exercise 12.10]{Wal00}; see also \cite[\S3.2]{Roy95} and \cite[p.~186]{Fis01}. The general statement was not found in the sources read. It follows from Theorem~\ref{thm:rank_one_config_separation} and the bound $p+q\le4$ in the hull (Corollary~\ref{cor:generic_circle_point_config_is_two_by_two}).'''
 sketch = '''
 Multiply by $u$. Since $\bar u=\rho/u$ with $\rho$ algebraic, every element of the space times $u$ is the value at $(u,w)$ of a polynomial over $\Qbar$ of total degree at most two that is constant once its first variable $X_0$ is set to $0$, and evaluation at $(u,w)$ is injective. A configuration therefore gives a rank-one $2\times3$ matrix of such polynomials, which factors as $(h,g)\otimes(c_0,c_1,c_2)$ with both factors free. Total degrees add, and $X_0\mapsto0$ is a ring map; each case puts two free vectors in a line or three in a plane.
 '''
@@ -87,7 +87,7 @@ title = "The four-dimensional extensions that carry a configuration"
 statement = '''
 Let $u\in\C\setminus\Qbar$ with $u\bar u$ algebraic, put $H_0=\Qbar+\Qbar u+\Qbar\bar u$, and let $z\notin H_0$. There are $x_1,x_2$, linearly independent over $\Qbar$, and $y_1,y_2,y_3$, linearly independent over $\Qbar$, with all six products $x_iy_j$ in $H_0+\Qbar z$ if and only if $z\in H_0+\Qbar w$ for $w=u^{2}$, $w=\bar u^{2}$, or $w=1/(u-a)$ with $a\in\Qbar$, $a\neq0$.
 '''
-source = '''Not found in these terms in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). With Roy's strong six exponentials theorem \cite{Roy92}, the ``if'' direction gives at a candidate the exclusions of \cite[Corollaire 5(1) and 5(4)]{Dia07}; every configuration has the shape of \cite[Lemma 6.1]{Fis01} and \cite[Théorème 7(2)]{Dia07}. Its key step, Lemma~\ref{lem:two_by_three_configuration_forces_progression}, is \cite[Lemma 4]{BSZ17}. The step that makes $u$ a M\"obius function of the ratio is the structure of rank-three quadrics through a rational normal curve: \cite[Theorem 1.2(2)]{Par24}, \cite[Theorem 1.1]{PS25} and \cite[\S2]{AH81}.'''
+source = '''Not found in these terms in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). With Roy's strong six exponentials theorem \cite{Roy92}, the ``if'' direction gives at a candidate the exclusions of \cite[Corollaire 5(1) and 5(4)]{Dia07}; every configuration has the shape of \cite[Lemma 6.1]{Fis01} and \cite[Théorème 7(2)]{Dia07}. Its key step, Lemma~\ref{lem:two_by_three_configuration_forces_progression}, is \cite[Lemma 4]{BSZ17}. The step that makes $u$ a M\"obius function of the ratio is the structure of rank-three quadrics through a rational normal curve: \cite[Theorem 1.2(2)]{Par24}, \cite[Theorem 1.1]{PS25} and \cite[\S2]{AH81}.'''
 sketch = '''
 If $z\in H_0+\Qbar w$ and $z\notin H_0$, then $H_0+\Qbar z=H_0+\Qbar w$, which carries a configuration by Proposition~\ref{prop:circle_point_extension_carries_two_by_three_configuration}. Conversely, Lemma~\ref{lem:two_by_three_configuration_forces_progression} writes $H_0+\Qbar z$ as $b(\Qbar+\Qbar h+\Qbar h^{2}+\Qbar h^{3})$ with $h\notin\Qbar$, and Lemma~\ref{lem:circle_hull_progression_contains_square_or_reciprocal} puts $u^{2}$, $\bar u^{2}$ or some $1/(u-a)$ in it. That element is not in $H_0$, since $u$ is transcendental, so $z\in H_0+\Qbar w$.
 
@@ -128,7 +128,7 @@ title = "Configurations invisible to the four-dimensional extensions"
 statement = '''
 With $u$, $a$ and $z$ as in Proposition~\ref{prop:circle_point_conjugate_pair_extension_carries_two_by_three_configuration}, put $H_0=\Qbar+\Qbar u+\Qbar\bar u$ and $W=H_0+\Qbar z+\Qbar\bar z$. Then $W$ carries a configuration, but for no $w\in W\setminus H_0$ does $H_0+\Qbar w$ carry one.
 '''
-source = '''Not found in the sources read, but routine (Chapter~\ref{chap:14-not-found-in-the-sources}). The shape of the configuration is printed; see Proposition~\ref{prop:circle_point_conjugate_pair_extension_carries_two_by_three_configuration}.'''
+source = '''Not found in the sources read, but routine (Chapter~\ref{chap:15-not-found-in-the-sources}). The shape of the configuration is printed; see Proposition~\ref{prop:circle_point_conjugate_pair_extension_carries_two_by_three_configuration}.'''
 sketch = '''
 The configuration is Proposition~\ref{prop:circle_point_conjugate_pair_extension_carries_two_by_three_configuration}. If $H_0+\Qbar w$ carried one, Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff} would give $w\in H_0+\Qbar t$ with $t$ one of $u^{2}$, $\bar u^{2}$, $1/(u-b)$. Since $w\notin H_0$, exchange puts $t$ in $H_0+\Qbar w\subseteq W$, against Lemma~\ref{lem:circle_point_conjugate_pair_extension_excludes_squares_and_reciprocals}. The configuration does not need all of $W$: its six products span the odd part $\Qbar u+\Qbar\bar u+\Qbar z+\Qbar\bar z$.
 '''
@@ -192,7 +192,7 @@ title = "Configurations in the power hulls"
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $k\ge1$. There are $x_1,x_2$, linearly independent over $\Qbar$, and $y_1,y_2,y_3$, linearly independent over $\Qbar$, with all six products $x_iy_j$ in $\Qbar u^{-k}+\Qbar u^{-1}+\Qbar+\Qbar u+\Qbar u^{k}$ if and only if $k=2$ or $k=3$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). For $k=2,3$ the configurations are geometric progressions of four elements, which \cite[Théorème 7(2)]{Dia07} excludes from $\widetilde{\mathcal L}$ with Roy's theorem (\cite[Lemma 6.1]{Fis01} excludes them from $\mathcal L$ with the six exponentials theorem); at a candidate they give \cite[Corollaire 5(1) and 5(2)]{Dia07}. The direction ``only for $k=2,3$'' was not found; Diaz remarks that inside that theorem one cannot hope to go very far \cite[p.~390]{Dia07}. It is the case $S=\{0,\pm1,\pm k\}$ of Theorem~\ref{thm:laurent_hull_config_iff}; it concerns a single power $u^{k}$ through its hull, and Proposition~\ref{prop:power_pair_hull_two_by_three_iff} still excludes pairs of higher powers.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). For $k=2,3$ the configurations are geometric progressions of four elements, which \cite[Théorème 7(2)]{Dia07} excludes from $\widetilde{\mathcal L}$ with Roy's theorem (\cite[Lemma 6.1]{Fis01} excludes them from $\mathcal L$ with the six exponentials theorem); at a candidate they give \cite[Corollaire 5(1) and 5(2)]{Dia07}. The direction ``only for $k=2,3$'' was not found; Diaz remarks that inside that theorem one cannot hope to go very far \cite[p.~390]{Dia07}. It is the case $S=\{0,\pm1,\pm k\}$ of Theorem~\ref{thm:laurent_hull_config_iff}; it concerns a single power $u^{k}$ through its hull, and Proposition~\ref{prop:power_pair_hull_two_by_three_iff} still excludes pairs of higher powers.'''
 sketch = '''
 For $k=2$ take $(1,u)\otimes(u^{-1},1,u)$, and for $k=3$ take $(u,u^{-1})\otimes(1,u^{-2},u^{2})$. Conversely, multiply by $u^{k}$: the products become polynomials in $u$ supported on $\{0,k-1,k,k+1,2k\}$, and since $u$ is transcendental a rank-one $2\times3$ matrix of them, with free rows and columns, has rows that differ by a fixed non-zero shift of the orders at $0$. For $k=1$ and for $k\ge4$ no shift keeps three exponents of that set inside it.
 '''
@@ -207,7 +207,7 @@ title = 'Separation for one number'
 statement = '''
 Let $K\subseteq F$ be subfields of $\C$, $V_0\subseteq F$ a $K$-space and $w$ transcendental over $F$. If $x_1,x_2$ and $y_1,y_2$ are each linearly independent over $K$ and every $x_iy_j$ lies in $V_0+Kw$, then every $x_iy_j$ lies in $V_0$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Write $x_iy_j=c_{ij}+\ell_{ij}w$ with $c_{ij}\in V_0$, $\ell_{ij}\in K$. Since $w$ is transcendental over $F$ and $\det(C+wL)=0$, $\det L=0$. A non-zero column $j$ of $L$ gives $z=\ell_{2j}x_1-\ell_{1j}x_2\neq0$ with $zy_1,zy_2\in F$; comparing coefficients of $w$ in $(zy_1)(x_iy_2)=(zy_2)(x_iy_1)$ gives $z(\ell_{i2}y_1-\ell_{i1}y_2)=0$, so $L=0$ by the independence of $y$.
 '''
@@ -222,7 +222,7 @@ A $p\times q$ \emph{configuration over $K$} in a $K$-space $V\subseteq\C$ is a p
 
 Let $K\subseteq F$ be subfields of $\C$, $V_0\subseteq F$ a $K$-space and $w_1,\dots,w_m$ algebraically independent over $F$. Every $p\times q$ configuration over $K$ with $p,q\ge2$ in $V_0+Kw_1+\dots+Kw_m$ lies in $V_0$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). It contains the separation steps of Theorems~\ref{thm:generic_circle_point_no_two_by_three_configuration} and~\ref{thm:generic_period_never_enters}, which are over $\Qbar$. Its case $V_0=K=\Qbar$ follows from \cite[Proposition 12.2 and the Remark on p.~424]{Wal00}, whose argument it extends.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). It contains the separation steps of Theorems~\ref{thm:generic_circle_point_no_two_by_three_configuration} and~\ref{thm:generic_period_never_enters}, which are over $\Qbar$. Its case $V_0=K=\Qbar$ follows from \cite[Proposition 12.2 and the Remark on p.~424]{Wal00}, whose argument it extends.'''
 sketch = '''
 Induction on $m$, over $F(w_1,\dots,w_{m-1})$: every entry lies in a $2\times2$ block, to which Lemma~\ref{lem:rank_one_config_separation_two} applies.
 '''
@@ -258,7 +258,7 @@ title = 'Configurations in a space of rational functions'
 statement = '''
 Let $u$ be transcendental over a subfield $K\subseteq\C$ and $V_0\subseteq K(u)$ a finite-dimensional $K$-space. Every $p\times q$ configuration over $K$ in $V_0$ has $p+q\le\dim V_0+1$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Clear denominators: $g(u)x_iy_j=A_{ij}(u)$ with $A_{i1}A_{1j}=A_{11}A_{ij}$ in $K[X]$; the spans of the $A_{i1}$ and of the $A_{1j}$ have dimensions $p$ and $q$, and Lemma~\ref{lem:polynomial_submodule_mul_finrank_ge} bounds the span of their products, which embeds in $V_0$.
 '''
@@ -270,7 +270,7 @@ title = 'At most $2\times2$ near a point of a circle'
 statement = '''
 Let $u$ be transcendental over a subfield $K\subseteq\C$ with $\rho=u\bar u\in K$. Every $p\times q$ configuration over $K$ in $K+Ku+K\bar u$ has $p+q\le4$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). Over $\Qbar$ it is a case of a lemma of Roy, \cite[Lemma 12.16]{Wal00} (not the lemma of Chapter~\ref{chap:08-roy-lemma}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). Over $\Qbar$ it is a case of a lemma of Roy, \cite[Lemma 12.16]{Wal00} (not the lemma of Chapter~\ref{chap:08-roy-lemma}).'''
 sketch = '''
 $K+Ku+K\bar u\subseteq K(u)$ has dimension $3$; Proposition~\ref{prop:rank_one_config_card_le_finrank_add_one}.
 '''
@@ -282,7 +282,7 @@ title = 'Generic numbers never enter'
 statement = '''
 Let $u,w_1,\dots,w_m$ be algebraically independent over a subfield $K\subseteq\C$, with $\rho=u\bar u\in K$. Every $p\times q$ configuration over $K$ with $p,q\ge2$ in $K+Ku+K\bar u+Kw_1+\dots+Kw_m$ is $2\times2$ and lies in $K+Ku+K\bar u$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). For $K=\Qbar$ it contains Theorem~\ref{thm:generic_circle_point_no_two_by_three_configuration}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). For $K=\Qbar$ it contains Theorem~\ref{thm:generic_circle_point_no_two_by_three_configuration}.'''
 sketch = '''
 Theorem~\ref{thm:rank_one_config_separation} with $F=K(u)$, then Corollary~\ref{cor:circle_point_config_card_le_four}.
 '''
@@ -295,7 +295,7 @@ title = 'The normal form'
 statement = '''
 Let $u$ be transcendental over a subfield $K\subseteq\C$ with $\rho=u\bar u\in K$. Then $x_1,x_2$ and $y_1,y_2$ form a $2\times2$ configuration over $K$ in $K+Ku+K\bar u$ if and only if $x_i=\mu(P_{i1}+P_{i2}u)$ and $y_j=\mu^{-1}(Q_{1j}+Q_{2j}\bar u)$ for some $\mu\neq0$ and invertible $P,Q\in K^{2\times2}$: the configurations form the orbit of $(1,u)\otimes(1,\bar u)$ under $\mathrm{GL}_2(K)\times\mathrm{GL}_2(K)$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). It extends the two-dimensional critical-pair lemma of \cite[Lemmas 4 and 5]{BSZ17}; the configuration $(1,u)\otimes(1,\bar u)$ itself is \cite[p.~431]{Wal00}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). It extends the two-dimensional critical-pair lemma of \cite[Lemmas 4 and 5]{BSZ17}; the configuration $(1,u)\otimes(1,\bar u)$ itself is \cite[p.~431]{Wal00}.'''
 sketch = '''
 $ux_iy_j=A_{ij}(u)$ with $\deg A_{ij}\le2$, and the vanishing minor factors $A_{ij}=a_ib_j$ in $K[X]$ (extract a gcd). Neither the $a_i$ nor the $b_j$ are both constant, so all have degree at most $1$; then $x_i=\mu a_i(u)$ and $y_j=\mu^{-1}b_j(u)/u$, with $1/u=\bar u/\rho$.
 '''
@@ -307,7 +307,7 @@ title = 'The constant terms form an invertible matrix'
 statement = '''
 In the setting of Corollary~\ref{cor:generic_circle_point_config_is_two_by_two}, for every $2\times2$ configuration there is an invertible $c\in K^{2\times2}$ with $x_iy_j-c_{ij}\in Ku+K\bar u$. In particular no $2\times2$ configuration lies in $Ku+K\bar u+Kw_1+\dots+Kw_m$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). It sharpens \texttt{Diaz.generic\_qbar\_homogeneous\_four\_exp\_barrier}, the homogeneous barrier of the companion note.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). It sharpens \texttt{Diaz.generic\_qbar\_homogeneous\_four\_exp\_barrier}, the homogeneous barrier of the companion note.'''
 sketch = '''
 Corollary~\ref{cor:generic_circle_point_config_is_two_by_two}, then Theorem~\ref{thm:circle_point_two_by_two_normal_form}: $c=P\,\mathrm{diag}(1,\rho)\,Q$, of determinant $\rho\det P\det Q\neq0$.
 '''
@@ -345,7 +345,7 @@ title = 'Not a matrix of logarithms'
 statement = '''
 Let $u$ be a candidate with $u,w_1,\dots,w_m$ algebraically independent over $\Qbar$. In every $2\times2$ configuration over $\Qbar$ in $\Qbar+\Qbar u+\Qbar\bar u+\Qbar w_1+\dots+\Qbar w_m$, each row and each column has an entry outside $\Qbar\mathcal L$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Corollary~\ref{cor:circle_point_config_constant_matrix_det_ne_zero} with $K=\Qbar$: an entry with $c_{ij}\neq0$ in $\Qbar\mathcal L$ would put $c_{ij}$ in $\Qbar\mathcal L$, as $u,\bar u\in\mathcal L$; Lemma~\ref{lem:algebraic_mem_span_logAlg_eq_zero}.
 '''
@@ -375,7 +375,7 @@ A $p\times q$ \emph{configuration over $K$} in a $K$-space $V\subseteq\C$ is a p
 
 Let $u$ be transcendental over a subfield $K\subseteq\C$ and $S\subseteq\Z$ finite. The $K$-span of the $u^s$, $s\in S$, carries a $p\times q$ configuration ($p,q\ge1$) if and only if $A+B\subseteq S$ for some $|A|=p$, $|B|=q$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). Theorem~\ref{thm:power_hull_strong_six_exp_configuration_iff} is the case $S=\{0,\pm1,\pm k\}$; the nearest printed result is \cite[Lemma 6.1]{Fis01}. Its proof is the valuation method of \cite[\S7]{BSZ17}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). Theorem~\ref{thm:power_hull_strong_six_exp_configuration_iff} is the case $S=\{0,\pm1,\pm k\}$; the nearest printed result is \cite[Lemma 6.1]{Fis01}. Its proof is the valuation method of \cite[\S7]{BSZ17}.'''
 sketch = '''
 Distinct powers of $u$ are independent. Conversely, $P_{ij}(u)=u^Nx_iy_j$ with $P_{ij}$ supported on $S+N$; the spans of the $P_{i1}$ and the $P_{1j}$ have $p$ and $q$ orders at $0$ (Lemma~\ref{lem:polynomial_submodule_trailing_degrees_card}), and $fg=P_{11}h$ puts their sums, shifted, in $S$.
 '''
@@ -400,7 +400,7 @@ title = 'Pairs of powers'
 statement = '''
 Let $u$ be transcendental over a subfield $K\subseteq\C$ and $4\le k<l$. The span of the $u^s$, $s\in\{0,\pm1,\pm k,\pm l\}$, carries a $2\times3$ configuration if and only if $l\in\{k+1,k+2,2k-1,2k,2k+1,3k\}$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). The exclusions it gives at a candidate are substitutions in \cite{Dia07} (Corollary~\ref{cor:candidate_power_pair_not_both_mem_logAlgTilde}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). The exclusions it gives at a candidate are substitutions in \cite{Dia07} (Corollary~\ref{cor:candidate_power_pair_not_both_mem_logAlgTilde}).'''
 sketch = '''
 Theorem~\ref{thm:laurent_hull_config_iff}, Lemma~\ref{lem:two_sumset_iff_difference_count} and Lemma~\ref{lem:power_pair_difference_count_iff}.
 '''
@@ -413,7 +413,7 @@ title = 'The powers $u^{4^j}$'
 statement = '''
 Let $u$ be transcendental over a subfield $K\subseteq\C$. The span of the $u^s$, $s\in\{0,\pm1\}\cup\{\pm4^j:j\ge1\}$, carries no $2\times3$ configuration. So at a candidate, Roy's theorem used through Laurent hulls cannot exclude $u^{4^j}\in\widetilde{\mathcal L}$ for all $j$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). Not in \cite{Dia07} (p.~390) nor \cite{Fis01}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). Not in \cite{Dia07} (p.~390) nor \cite{Fis01}.'''
 sketch = '''
 Reduce to a finite part. For a pair $s<s+d$ with $M=\max(|s|,|s+d|)$, either $s=-M$, $d=2M$, or $|d-M|\le M/4$ and $s\in\{M-d,-M\}$; distinct non-zero absolute values differ by a factor at least $4$, so no difference occurs three times.
 '''
@@ -466,7 +466,7 @@ title = 'Invisible to four-dimensional extensions'
 statement = '''
 Let $u\in\C\setminus\Qbar$ with $\rho=u\bar u$ algebraic, $a_1\neq a_2$ non-zero algebraic numbers, $z_i=u/(u^{2}-a_i)$ and $W=\Qbar+\Qbar u+\Qbar\bar u+\Qbar z_1+\Qbar z_2$. Then $W$ carries a $2\times3$ configuration, but no $\Qbar+\Qbar u+\Qbar\bar u+\Qbar w$ with $w\in W$ outside $\Qbar+\Qbar u+\Qbar\bar u$ does.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). It drops the conjugation condition of Theorem~\ref{thm:circle_point_conjugate_pair_configuration_invisible_to_four_dimensional_extensions}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). It drops the conjugation condition of Theorem~\ref{thm:circle_point_conjugate_pair_configuration_invisible_to_four_dimensional_extensions}.'''
 sketch = '''
 Proposition~\ref{prop:circle_point_two_pole_extension_carries_two_by_three_configuration}; for the second part, Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff} and exchange would put $u^{2}$, $\bar u^{2}$ or $1/(u-c)$ in $W$, against Lemma~\ref{lem:circle_point_two_pole_extension_excludes_squares_and_reciprocals}.
 '''
@@ -518,7 +518,7 @@ title = 'What the involution spaces do not contain'
 statement = '''
 Let $u\in\C\setminus\Qbar$, let $q_1,q_2\in\Qbar[X]$ be coprime of degree at most $2$, one of degree exactly $2$ (so that $\Qbar q_1+\Qbar q_2$ is the pencil of quadratics vanishing on the orbits of a Möbius involution of the $u$-line), let $l_1,l_2$ be non-zero members of the pencil, and let $W$ be the span of $1,u,u^{-1}$ and of $q_1(u)^{i}q_2(u)^{3-i}/(u\,l_1(u)l_2(u))$, $i=0,\dots,3$. Then $W$ contains none of $u^{2}$, $u^{-2}$ and $1/(u-b)$ with $b\in\Qbar$ non-zero.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 With $\tau(X)=(AX+B)/(\Gamma X-A)$, $D=A^{2}+B\Gamma\neq0$, a cleared membership $N(u)L(u)=(u-\beta)(QL+S)(u)$ also holds at $\tau(u)$; eliminating $S$ forces $\beta$ to be fixed by $\tau$ and then $D=0$.
 '''
@@ -531,7 +531,7 @@ title = 'Every involution is invisible to four-dimensional extensions'
 statement = '''
 Let $u\in\C\setminus\Qbar$, let $q_1,q_2\in\Qbar[X]$ be coprime of degree at most $2$, one of degree exactly $2$ (so that $\Qbar q_1+\Qbar q_2$ is the pencil of quadratics vanishing on the orbits of a Möbius involution of the $u$-line), let $l_1,l_2$ be non-zero members of the pencil, and let $W$ be the span of $1,u,u^{-1}$ and of $q_1(u)^{i}q_2(u)^{3-i}/(u\,l_1(u)l_2(u))$, $i=0,\dots,3$. Suppose $u\bar u$ is algebraic. Then $W$ carries a $2\times3$ configuration, and no $\Qbar+\Qbar u+\Qbar\bar u+\Qbar w$ with $w\in W$ outside $\Qbar+\Qbar u+\Qbar\bar u$ does.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}): it combines Proposition~\ref{prop:involution_pencil_space_carries_two_by_three_configuration}, a printed progression, with Lemma~\ref{lem:involution_pencil_space_excludes_squares_and_reciprocals} and Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff}. For $q_1=X^{2}$, $q_2=1$ it is Theorem~\ref{thm:circle_point_two_pole_configuration_invisible_to_four_dimensional_extensions}. Conversely, every five-dimensional space containing a progression with ratio rational in $u$ and invisible to Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff} is of this form (Theorem~\ref{thm:progression_space_contains_square_or_reciprocal_or_eq_involution_pencil_space}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}): it combines Proposition~\ref{prop:involution_pencil_space_carries_two_by_three_configuration}, a printed progression, with Lemma~\ref{lem:involution_pencil_space_excludes_squares_and_reciprocals} and Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff}. For $q_1=X^{2}$, $q_2=1$ it is Theorem~\ref{thm:circle_point_two_pole_configuration_invisible_to_four_dimensional_extensions}. Conversely, every five-dimensional space containing a progression with ratio rational in $u$ and invisible to Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff} is of this form (Theorem~\ref{thm:progression_space_contains_square_or_reciprocal_or_eq_involution_pencil_space}).'''
 sketch = '''
 Proposition~\ref{prop:involution_pencil_space_carries_two_by_three_configuration}; Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff} and exchange, against Lemma~\ref{lem:involution_pencil_space_excludes_squares_and_reciprocals}.
 '''
@@ -544,7 +544,7 @@ title = 'A configuration that is not a progression'
 statement = '''
 Let $u\in\C\setminus\Qbar$. The products of $(1,u)$ and $(u^{-1},1,u^{3})$ span $\Qbar u^{-1}+\Qbar+\Qbar u+\Qbar u^{3}+\Qbar u^{4}$, which contains none of $u^{2}$, $u^{-2}$ and $1/(u-b)$ ($b\in\Qbar^{\times}$).
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). The space is not stable under conjugation.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). The space is not stable under conjugation.'''
 sketch = '''
 Independence of distinct powers of $u$, and clearing denominators.
 '''
@@ -559,7 +559,7 @@ title = 'The real pencil spaces'
 statement = '''
 Let $u\in\C\setminus\Qbar$, let $s\in\Qbar$ be real with $s^{2}=u\bar u$, let $\lambda\in\Qbar$ with $\lambda\bar\lambda=1$, let $f\in\C$ be real, $g=f/(s+\lambda u)$, and let $W$ be the span of $1,u,\bar u,f,g$. If these five numbers are free, then $W$ is stable under conjugation and carries the configuration $(1,u)\otimes(u^{-1},1,g)$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $\bar g=f/s-g$ and $ug=(f-sg)/\lambda$.
 '''
@@ -572,7 +572,7 @@ title = 'Every conjugation-stable degree-one configuration'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ real with $s^{2}=u\bar u$. If $1,u,\bar u,g,ug$ are free and $\bar g\in\Qbar+\Qbar u+\Qbar ug$, then $\Qbar+\Qbar u+\Qbar\bar u+\Qbar g+\Qbar ug$ is a space of Proposition~\ref{prop:conj_stable_real_pencil_space_carries_two_by_three_configuration}.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Conjugating $\bar g=a+bu+c\,ug$ twice gives $|c|^{2}s^{2}=1$; after $g\mapsto g+q\bar u$, $\bar g=c\,ug$, and $f=g(s+\lambda u)$ with $\lambda=cs$ is real.
 '''
@@ -584,7 +584,7 @@ title = 'A real pencil space without Theorem B elements'
 statement = '''
 Let $u\in\C\setminus\Qbar$, let $s\in\Qbar$ be real with $s^{2}=u\bar u$, $f=u^{2}/s^{2}+s^{2}/u^{2}$, and let $W$ be the span of $1,u,\bar u,f,f/(s+u)$. Then the five numbers are free, and $W$ contains none of $u^{2}$, $\bar u^{2}$ and $1/(u-b)$ with $b\in\Qbar$ non-zero.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 With $v=u/s$, modulo $\Qbar+\Qbar v+\Qbar v^{-1}$ the last generator is $v^{-2}+2/(v+1)$; compare coefficients.
 '''
@@ -597,7 +597,7 @@ title = 'A conjugation-stable invisible space with no progression'
 statement = '''
 Let $u\in\C\setminus\Qbar$, let $s\in\Qbar$ be real with $s^{2}=u\bar u$, $f=u^{2}/s^{2}+s^{2}/u^{2}$, and let $W$ be the span of $1,u,\bar u,f,f/(s+u)$. Then $W$ is stable under conjugation and carries a $2\times3$ configuration, and no $\Qbar+\Qbar u+\Qbar\bar u+\Qbar w$ with $w\in W$ outside $\Qbar+\Qbar u+\Qbar\bar u$ does.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). Its polar divisor has degree $5$, so $W$ contains no progression: the conjugation-stable analogue of Proposition~\ref{prop:laurent_case_two_configuration_invisible}. It is the case $k=2$, $\lambda=1$ of Theorem~\ref{thm:laurent_real_pencil_configuration_invisible_to_four_dimensional_extensions}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). Its polar divisor has degree $5$, so $W$ contains no progression: the conjugation-stable analogue of Proposition~\ref{prop:laurent_case_two_configuration_invisible}. It is the case $k=2$, $\lambda=1$ of Theorem~\ref{thm:laurent_real_pencil_configuration_invisible_to_four_dimensional_extensions}.'''
 sketch = '''
 Proposition~\ref{prop:conj_stable_real_pencil_space_carries_two_by_three_configuration}; Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff} and exchange, against Lemma~\ref{lem:real_pencil_quartic_space_excludes_squares_and_reciprocals}.
 '''
@@ -623,7 +623,7 @@ title = 'Index one is visible'
 statement = '''
 Let $u\in\C\setminus\Qbar$, $h=(\alpha u+\beta)/(\gamma u+\delta)$ with $\alpha,\beta,\gamma,\delta\in\Qbar$, $\alpha\delta-\beta\gamma\neq0$, and $c\neq0$. If $\Qbar+\Qbar u+\Qbar u^{-1}+\sum_{k\le3}\Qbar ch^{k}$ has dimension $5$, it contains $u^{2}$, $u^{-2}$ or some $1/(u-b)$ with $b\in\Qbar$ non-zero.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). With Lemma~\ref{lem:progression_space_ratio_degree_le_two} (the index is $1$ or $2$) and Proposition~\ref{prop:quadratic_ratio_progression_space_eq_involution_pencil_space} (index two) it gives Theorem~\ref{thm:progression_space_contains_square_or_reciprocal_or_eq_involution_pencil_space}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). With Lemma~\ref{lem:progression_space_ratio_degree_le_two} (the index is $1$ or $2$) and Proposition~\ref{prop:quadratic_ratio_progression_space_eq_involution_pencil_space} (index two) it gives Theorem~\ref{thm:progression_space_contains_square_or_reciprocal_or_eq_involution_pencil_space}.'''
 sketch = '''
 The progression spans $c'\,\Qbar[u]_{\le3}$, which meets $\Qbar+\Qbar u+\Qbar u^{-1}$: $c'u\,p(u)=r(u)$ with $\deg p\le3$, $\deg r\le2$. Induction on $\deg p$, cancelling common roots; a root $b$ of $p$ that $r$ does not share gives $1/(u-b)$, and a constant $p$ gives $u^{2}$ or $u^{-2}$.
 '''
@@ -635,7 +635,7 @@ title = 'The ratio has degree at most two'
 statement = '''
 Let $u\in\C\setminus\Qbar$, let $p,q\in\Qbar[X]$ be coprime, $h=p(u)/q(u)$, $c\neq0$, and suppose $W=\Qbar+\Qbar u+\Qbar u^{-1}+\sum_{k\le3}\Qbar ch^{k}$ has dimension $5$. If $\max(\deg p,\deg q)\geq1$, then $\max(\deg p,\deg q)\leq2$.
 '''
-source = '''Standard: two lines from the degree formula $[\Qbar(X):\Qbar(p/q)]=\max(\deg p,\deg q)$ of L\"uroth's theorem, which is printed and in Mathlib, and the tower law; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Standard: two lines from the degree formula $[\Qbar(X):\Qbar(p/q)]=\max(\deg p,\deg q)$ of L\"uroth's theorem, which is printed and in Mathlib, and the tower law; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Two independent elements of $(\Qbar+\Qbar u+\Qbar u^{-1})\cap\sum_k\Qbar ch^{k}$ have a ratio of $u$-degree at most $2$ in $\Qbar(h)$; $[\Qbar(X):\Qbar(p/q)]=\max(\deg p,\deg q)$ (Mathlib, Lüroth's file) and the tower law.
 '''
@@ -647,7 +647,7 @@ title = 'Index two gives the involution spaces'
 statement = '''
 Let $u\in\C\setminus\Qbar$, let $p,q\in\Qbar[X]$ be coprime, $h=p(u)/q(u)$, $c\neq0$, and suppose $W=\Qbar+\Qbar u+\Qbar u^{-1}+\sum_{k\le3}\Qbar ch^{k}$ has dimension $5$. If $\max(\deg p,\deg q)=2$, then $W$ is the space of Theorem~\ref{thm:involution_pencil_configuration_invisible_to_four_dimensional_extensions} for the pencil $\Qbar p+\Qbar q$, for some non-zero $l_1,l_2$ in it.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $cu\,\varphi_i(h)=R_i(u)$ for two independent $\varphi_i$; removing their gcd, coprimality of the associated forms gives $cu\,g(h)=\kappa q(u)$ with $\deg g\le2$, and $g$ splits into $l_1l_2$.
 '''
@@ -660,7 +660,7 @@ title = 'The progression spaces, classified'
 statement = '''
 Let $u\in\C\setminus\Qbar$, let $p,q\in\Qbar[X]$ be coprime, $h=p(u)/q(u)$, $c\neq0$, and suppose $W=\Qbar+\Qbar u+\Qbar u^{-1}+\sum_{k\le3}\Qbar ch^{k}$ has dimension $5$. If $\max(\deg p,\deg q)\geq1$, then $W$ contains $u^{2}$, $u^{-2}$ or some $1/(u-b)$ with $b\in\Qbar$ non-zero, or $W$ is the space of Theorem~\ref{thm:involution_pencil_configuration_invisible_to_four_dimensional_extensions} for the pencil $\Qbar p+\Qbar q$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). The progression step (a configuration spanning four dimensions is a progression) is \cite[Lemma 4]{BSZ17} and is not used: the progression is a hypothesis.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). The progression step (a configuration spanning four dimensions is a progression) is \cite[Lemma 4]{BSZ17} and is not used: the progression is a hypothesis.'''
 sketch = '''
 Lemma~\ref{lem:progression_space_ratio_degree_le_two}; degree $1$ is Theorem~\ref{thm:mobius_progression_space_contains_square_or_reciprocal}, degree $2$ Proposition~\ref{prop:quadratic_ratio_progression_space_eq_involution_pencil_space}.
 '''
@@ -675,7 +675,7 @@ title = 'The Laurent cubic space'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ real with $s^{2}=u\bar u$. Let $F=u^{3}/s^{3}+u^{2}/s^{2}$ and $W_{1}=\Qbar+\Qbar u+\Qbar\bar u+\Qbar F+\Qbar\bar F$. Then $W_{1}$ is five-dimensional and contains none of $u^{2}$, $\bar u^{2}$, $1/(u-b)$ ($b\in\Qbar^{\times}$).
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $s^{3}u^{3}w$ is a polynomial of degree $6$ in $u$; compare coefficients.
 '''
@@ -688,7 +688,7 @@ title = 'A conjugation-stable Case II space invisible to Theorem B'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ real with $s^{2}=u\bar u$. Let $F=u^{3}/s^{3}+u^{2}/s^{2}$ and $W_{1}=\Qbar+\Qbar u+\Qbar\bar u+\Qbar F+\Qbar\bar F$. Then $W_{1}$ is stable under conjugation, the products of $(1,u^{2})$ and $(\bar u,u+s,\bar F)$ span it, and no $\Qbar+\Qbar u+\Qbar\bar u+\Qbar w\subseteq W_{1}$ with $w\notin\Qbar+\Qbar u+\Qbar\bar u$ carries a configuration.
 '''
-source = '''The configuration is printed. Rescaled by $u^{\mp1}$, $(1,u^{2})\otimes(\bar u,u+s,\bar F)$ is the configuration $(v,\bar v)\otimes(1,w,\bar w)$ of \cite[Théorème 7(1)]{Dia07} at $v=u$, $w=u^{2}+su$. So its consequence at a candidate, $F\notin\widetilde{\mathcal L}$, is one substitution there; the same substitution with $w=u^{2}+cu$ excludes $u^{3}+cu^{2}$ for every algebraic $c$. That no four-dimensional extension inside $W_{1}$ carries a configuration was not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''The configuration is printed. Rescaled by $u^{\mp1}$, $(1,u^{2})\otimes(\bar u,u+s,\bar F)$ is the configuration $(v,\bar v)\otimes(1,w,\bar w)$ of \cite[Théorème 7(1)]{Dia07} at $v=u$, $w=u^{2}+su$. So its consequence at a candidate, $F\notin\widetilde{\mathcal L}$, is one substitution there; the same substitution with $w=u^{2}+cu$ excludes $u^{3}+cu^{2}$ for every algebraic $c$. That no four-dimensional extension inside $W_{1}$ carries a configuration was not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Lemma~\ref{lem:laurent_cubic_space_excludes_squares_and_reciprocals}; Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff} and exchange.
 '''
@@ -701,7 +701,7 @@ title = 'No factor of degree one'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ real with $s^{2}=u\bar u$. Let $F=u^{3}/s^{3}+u^{2}/s^{2}$ and $W_{1}=\Qbar+\Qbar u+\Qbar\bar u+\Qbar F+\Qbar\bar F$. Then no configuration in $W_{1}$ has ratio $x_{2}/x_{1}=(\alpha u+\beta)/(\gamma u+\delta)$ with $\alpha\delta-\beta\gamma\neq0$; so $W_{1}$ is none of the spaces of Proposition~\ref{prop:conj_stable_real_pencil_space_carries_two_by_three_configuration}.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $c=\alpha x_{1}-\gamma x_{2}$ gives $t_{j}=cy_{j}$ with $t_{j},ut_{j}\in W_{1}$; such $t$ lie in $\Qbar+\Qbar\bar u$.
 '''
@@ -713,7 +713,7 @@ title = 'The two-orbit spaces'
 statement = '''
 Let $u\in\C\setminus\Qbar$, $a,b,\alpha,\beta,\gamma,\delta\in\Qbar^{\times}$ with $a^{2}\neq b^{2}$, $g_{1}=\alpha/(u-a)+\beta/(u+a)$, $g_{2}=\gamma/(u-b)+\delta/(u+b)$, and $W=\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar g_{1}+\Qbar g_{2}$. Then $W$ is five-dimensional and contains none of $u^{2}$, $u^{-2}$, $1/(u-c)$ ($c\in\Qbar^{\times}$).
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Residues at the five poles $0,\pm a,\pm b$.
 '''
@@ -726,7 +726,7 @@ title = 'Two orbits, a spanning configuration, invisible'
 statement = '''
 Let $u\in\C\setminus\Qbar$, $a,b,\alpha,\beta,\gamma,\delta\in\Qbar^{\times}$ with $a^{2}\neq b^{2}$, $g_{1}=\alpha/(u-a)+\beta/(u+a)$, $g_{2}=\gamma/(u-b)+\delta/(u+b)$, and $W=\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar g_{1}+\Qbar g_{2}$. If $\alpha\neq\beta$ or $\gamma\neq\delta$ and $u\bar u$ is algebraic, the products of $(1,u^{2})$ and $(u^{-1},g_{1},g_{2})$ span $W$, and no $\Qbar+\Qbar u+\Qbar\bar u+\Qbar w\subseteq W$ outside $\Qbar+\Qbar u+\Qbar\bar u$ carries a configuration.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). With $\alpha=\beta$ and $\gamma=\delta$, which its hypothesis excludes, the space is that of Theorem~\ref{thm:circle_point_two_pole_configuration_invisible_to_four_dimensional_extensions}, whose configuration is a progression (Case~I).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). With $\alpha=\beta$ and $\gamma=\delta$, which its hypothesis excludes, the space is that of Theorem~\ref{thm:circle_point_two_pole_configuration_invisible_to_four_dimensional_extensions}, whose configuration is a progression (Case~I).'''
 sketch = '''
 $u^{2}g_{1}=(\alpha+\beta)u+(\alpha-\beta)a+a^{2}g_{1}$; Lemma~\ref{lem:two_orbit_space_excludes_squares_and_reciprocals}; Theorem B and exchange.
 '''
@@ -739,7 +739,7 @@ title = 'Two orbits on the circle'
 statement = '''
 Let $u\in\C\setminus\Qbar$, $a,b,\alpha,\beta,\gamma,\delta\in\Qbar^{\times}$ with $a^{2}\neq b^{2}$, $g_{1}=\alpha/(u-a)+\beta/(u+a)$, $g_{2}=\gamma/(u-b)+\delta/(u+b)$, and $W=\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar g_{1}+\Qbar g_{2}$. Let $s\in\Qbar$ with $s^{2}=u\bar u$. If $a\bar a=b\bar b=s^{2}$ and $\beta/\alpha$, $\delta/\gamma$ are real, $W$ is stable under conjugation.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). With it, the configuration of Theorem~\ref{thm:two_orbit_configuration_invisible_to_four_dimensional_extensions} is printed: rescaled by $u^{\mp1}$, it is the configuration $(v,\bar v)\otimes(1,w,\bar w)$ of \cite[Théorème 7(1)]{Dia07} at $v=u$, for any $w$ with $\Qbar+\Qbar w+\Qbar\bar w=u\,(\Qbar u^{-1}+\Qbar g_{1}+\Qbar g_{2})$.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). With it, the configuration of Theorem~\ref{thm:two_orbit_configuration_invisible_to_four_dimensional_extensions} is printed: rescaled by $u^{\mp1}$, it is the configuration $(v,\bar v)\otimes(1,w,\bar w)$ of \cite[Théorème 7(1)]{Dia07} at $v=u$, for any $w$ with $\Qbar+\Qbar w+\Qbar\bar w=u\,(\Qbar u^{-1}+\Qbar g_{1}+\Qbar g_{2})$.'''
 sketch = '''
 $\overline{1/(u\mp a)}=\mp1/\bar a-(a/\bar a)/(u\mp a)$.
 '''
@@ -751,7 +751,7 @@ title = 'The quadratic relation'
 statement = '''
 Let $u\in\C\setminus\Qbar$, $c\neq0$, and suppose $1,u,u^{-1}$ lie in the $\Qbar$-span of $c,ch,ch^{2},ck,chk$. If $h\notin\Qbar$, then $A(h)u^{2}+B(h)u+C(h)=0$ for some $A,B,C\in\Qbar[X]$, not all zero.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Three vectors in the $\Qbar(h)$-span of $c,ck$; the $2\times2$ minors.
 '''
@@ -764,7 +764,7 @@ title = 'No ratio of degree three or more'
 statement = '''
 Let $u\in\C\setminus\Qbar$, $c\neq0$, and suppose $1,u,u^{-1}$ lie in the $\Qbar$-span of $c,ch,ch^{2},ck,chk$. If $h=p(u)/q(u)$ with $p,q\in\Qbar[X]$ coprime and not both constant, then $\max(\deg p,\deg q)\leq2$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Lemma~\ref{lem:quadratic_over_ratio_of_mem_progression_pair_span}; $[\Qbar(X):\Qbar(p/q)]=\max(\deg p,\deg q)$ (Mathlib, Lüroth's file) is at most $2$.
 '''
@@ -776,7 +776,7 @@ title = 'Laurent $f$: the exclusions'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ real with $s^{2}=u\bar u$. Let $\lambda\in\Qbar$ with $|\lambda|=1$, $f=\sum_{|j|\le k}c_{j}(u/s)^{j}$ with $c_{j}\in\Qbar$, $c_{-j}=\bar c_{j}$, $c_{k}\neq0$, and $W(\lambda,f)=\Qbar+\Qbar u+\Qbar\bar u+\Qbar f+\Qbar f/(s+\lambda u)$. If the five numbers are free and $k\geq3$, or $k=2$ and $f(-\bar\lambda)\neq0$, $W(\lambda,f)$ contains none of $u^{2}$, $\bar u^{2}$, $1/(u-b)$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Clear by $s\,v^{k}(1+\lambda v)$, $v=u/s$; degree, then the values at $0$ and $-\bar\lambda$.
 '''
@@ -789,7 +789,7 @@ title = 'Laurent $f$: invisible'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ real with $s^{2}=u\bar u$. Let $\lambda\in\Qbar$ with $|\lambda|=1$, $f=\sum_{|j|\le k}c_{j}(u/s)^{j}$ with $c_{j}\in\Qbar$, $c_{-j}=\bar c_{j}$, $c_{k}\neq0$, and $W(\lambda,f)=\Qbar+\Qbar u+\Qbar\bar u+\Qbar f+\Qbar f/(s+\lambda u)$. If the five numbers are free and $k\geq3$, or $k=2$ and $f(-\bar\lambda)\neq0$, $W(\lambda,f)$ is invisible to Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff}.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $f$ is real; Proposition~\ref{prop:conj_stable_real_pencil_space_carries_two_by_three_configuration}, Lemma~\ref{lem:laurent_real_pencil_space_excludes_squares_and_reciprocals}, Theorem B and exchange.
 '''
@@ -802,7 +802,7 @@ title = 'Laurent $f$: the visible case'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ real with $s^{2}=u\bar u$. Let $\lambda\in\Qbar$ with $|\lambda|=1$, $f=\sum_{|j|\le k}c_{j}(u/s)^{j}$ with $c_{j}\in\Qbar$, $c_{-j}=\bar c_{j}$, $c_{k}\neq0$, and $W(\lambda,f)=\Qbar+\Qbar u+\Qbar\bar u+\Qbar f+\Qbar f/(s+\lambda u)$. If $k=2$ and $f(-\bar\lambda)=0$, then $u^{2},\bar u^{2}\in W(\lambda,f)$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $v^{2}f$ is divisible by $1+\lambda v$, so $f/(s+\lambda u)$ is a Laurent polynomial with a $v^{-2}$ term.
 '''
@@ -815,7 +815,7 @@ title = 'Two orbits exchanged by conjugation'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ real with $s^{2}=u\bar u$. Let $a,a_{1},a_{2}\in\Qbar^{\times}$ with $a\bar a\neq s^{2}$ and $a_{1}\neq a_{2}$, $g=a_{1}/(u-a)+a_{2}/(u+a)$ and $W=\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar g+\Qbar\bar g$. Then $W$ is stable under conjugation, the products of a configuration span it, and no $\Qbar+\Qbar u+\Qbar\bar u+\Qbar w\subseteq W$ with $w\notin \Qbar+\Qbar u+\Qbar\bar u$ carries a configuration.
 '''
-source = '''The configuration is printed: rescaled by $u^{\mp1}$, it is the configuration $(v,\bar v)\otimes(1,w,\bar w)$ of \cite[Théorème 7(1)]{Dia07} at $v=u$, $w=ug$. That no four-dimensional extension inside $W$ carries a configuration was not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). Conjugation exchanges the orbits $\pm a$ and $\pm s^{2}/\bar a$ of $u\mapsto-u$; Proposition~\ref{prop:conj_stable_two_orbit_space} is the case where it fixes them.'''
+source = '''The configuration is printed: rescaled by $u^{\mp1}$, it is the configuration $(v,\bar v)\otimes(1,w,\bar w)$ of \cite[Théorème 7(1)]{Dia07} at $v=u$, $w=ug$. That no four-dimensional extension inside $W$ carries a configuration was not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). Conjugation exchanges the orbits $\pm a$ and $\pm s^{2}/\bar a$ of $u\mapsto-u$; Proposition~\ref{prop:conj_stable_two_orbit_space} is the case where it fixes them.'''
 sketch = '''
 With $b=s^{2}/\bar a$, $\bar g$ is a constant plus $\gamma/(u-b)+\delta/(u+b)$, $\gamma,\delta\neq0$, and $a^{2}\neq b^{2}$ as $a\bar a+s^{2}>0$; Theorem~\ref{thm:two_orbit_configuration_invisible_to_four_dimensional_extensions}.
 '''
@@ -827,7 +827,7 @@ title = 'The cyclic space'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ real with $s^{2}=u\bar u$. With $v=u/s$, let $G_{1}=1/(v-1)+2/(v+1)$, $G_{2}=1/(v-1)^{2}+1/(v-1)-2/(v+1)^{2}+2/(v+1)$ and $W=\Qbar+\Qbar u+\Qbar\bar u+\Qbar G_{1}+\Qbar G_{2}$. Then $W$ is five-dimensional and contains none of $u^{2}$, $\bar u^{2}$, $1/(u-e)$ ($e\in\Qbar^{\times}$).
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $u(u^{2}-s^{2})^{2}w$ is a polynomial of degree $6$ in $u$; compare coefficients. An element of $W$ with a pole at $s$ has one at $-s$.
 '''
@@ -840,7 +840,7 @@ title = 'The cyclic family: a spanning configuration, invisible'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ real with $s^{2}=u\bar u$. With $v=u/s$, let $G_{1}=1/(v-1)+2/(v+1)$, $G_{2}=1/(v-1)^{2}+1/(v-1)-2/(v+1)^{2}+2/(v+1)$ and $W=\Qbar+\Qbar u+\Qbar\bar u+\Qbar G_{1}+\Qbar G_{2}$. Then $W$ is stable under conjugation, the products of $(1,u^{2})$ and $(\bar u,G_{1},G_{2})$ span it, and no $\Qbar+\Qbar u+\Qbar\bar u+\Qbar w\subseteq W$ with $w\notin \Qbar+\Qbar u+\Qbar\bar u$ carries a configuration.
 '''
-source = '''The configuration is printed: rescaled by $u^{\mp1}$, it is the configuration $(v,\bar v)\otimes(1,w,\bar w)$ of \cite[Théorème 7(1)]{Dia07} at $v=u$, $w=uG_{2}$. That no four-dimensional extension inside $W$ carries a configuration was not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). Modulo $\Qbar+\Qbar u+\Qbar\bar u$, the factor $(1,u^{2})$ acts on $G_{1},G_{2}$ as a Jordan block.'''
+source = '''The configuration is printed: rescaled by $u^{\mp1}$, it is the configuration $(v,\bar v)\otimes(1,w,\bar w)$ of \cite[Théorème 7(1)]{Dia07} at $v=u$, $w=uG_{2}$. That no four-dimensional extension inside $W$ carries a configuration was not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). Modulo $\Qbar+\Qbar u+\Qbar\bar u$, the factor $(1,u^{2})$ acts on $G_{1},G_{2}$ as a Jordan block.'''
 sketch = '''
 $\bar G_{1}=1-G_{1}$, $\bar G_{2}=G_{2}$; $u^{2}G_{1}=3su-s^{2}+s^{2}G_{1}$, $u^{2}G_{2}=s^{2}G_{2}+3su-2s^{2}+2s^{2}G_{1}$; Lemma~\ref{lem:cyclic_pair_space_excludes_squares_and_reciprocals}; Theorem~B and exchange.
 '''
@@ -853,7 +853,7 @@ title = 'The cyclic family: no factor of degree one'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ real with $s^{2}=u\bar u$. With $v=u/s$, let $G_{1}=1/(v-1)+2/(v+1)$, $G_{2}=1/(v-1)^{2}+1/(v-1)-2/(v+1)^{2}+2/(v+1)$ and $W=\Qbar+\Qbar u+\Qbar\bar u+\Qbar G_{1}+\Qbar G_{2}$. Then no configuration in $W$ has ratio $x_{2}/x_{1}=(\alpha u+\beta)/(\gamma u+\delta)$ with $\alpha\delta-\beta\gamma\neq0$; so $W$ is none of the spaces of Proposition~\ref{prop:conj_stable_real_pencil_space_carries_two_by_three_configuration}.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $c=\alpha x_{1}-\gamma x_{2}$ gives $t_{j}=cy_{j}$ with $t_{j},ut_{j}\in W$; such $t$ lie in $\Qbar+\Qbar\bar u$, since multiplication by $u$ changes the sign of the ratio between the leading polar coefficients at $s$ and $-s$.
 '''
@@ -868,7 +868,7 @@ title = 'Degrees of a space of polynomials'
 statement = '''
 Let $K$ be a field and $X\subseteq K[X]$ a finite-dimensional $K$-space. The degrees of the non-zero elements of $X$ take exactly $\dim X$ values.
 '''
-source = '''The degree form of Lemma~\ref{lem:polynomial_submodule_trailing_degrees_card}; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''The degree form of Lemma~\ref{lem:polynomial_submodule_trailing_degrees_card}; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Induction on $\dim X$: remove the largest degree $n_{0}$ through $X\cap\ker(f\mapsto f_{n_{0}})$.
 '''
@@ -880,7 +880,7 @@ title = 'A rigid five-element set'
 statement = '''
 Let $k\geq4$, $2\leq m\leq k$, and $A,B\subseteq\Z$ with $|A|=2$, $|B|=3$ and $A+B\subseteq\{-k,-1,0,1,m\}$. Then $m=2$ and $A+B=\{-1,0,1,2\}$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $A=\{a,a+d\}$: the difference $d$ occurs at three lower ends in $S$; only $d=1$ with $m=2$ does, at $-1,0,1$.
 '''
@@ -892,7 +892,7 @@ title = 'Orders and degrees of a shifted hull'
 statement = '''
 Let $2\leq m\leq k$, $Q_{1}\neq0$ with order $k+m$ at $0$ and degree $2k$, and $Q_{2}$ with $Q_{2}(0)\neq0$ and degree $k-m$. Every non-zero $f$ in the span of $X^{k-1},X^{k},X^{k+1},Q_{1},Q_{2}$ has order at $0$ in $\{0,k-1,k,k+1,k+m\}$ and degree in $\{k-m,k-1,k,k+1,2k\}$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Read the coefficients: only $Q_{2}$ has a constant term, and only $Q_{1}$ reaches degree $2k$.
 '''
@@ -904,7 +904,7 @@ title = 'A configuration as two spaces of polynomials'
 statement = '''
 Let $u\in\C\setminus\Qbar$, $H\subseteq\Qbar[X]$ a subspace and $N\geq0$. If a configuration $x\otimes y$ has $u^{N}x_{i}y_{j}=Q_{ij}(u)$ with $Q_{ij}\in H$, there are free $a_{1},a_{2}$, free $b_{1},b_{2},b_{3}$ and $P_{0}\neq0$ in $\Qbar[X]$ with $fg\in P_{0}H$ for $f$ in the span of the $a_{i}$ and $g$ in that of the $b_{j}$.
 '''
-source = '''Not found in the sources read in this form; it is the normalisation in the proof of Theorem~\ref{thm:laurent_hull_config_iff}; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read in this form; it is the normalisation in the proof of Theorem~\ref{thm:laurent_hull_config_iff}; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $a_{i}=Q_{i1}$, $b_{j}=Q_{1j}$, $P_{0}=Q_{11}$; both sides of $fg=P_{0}h$ agree at the transcendental $u$.
 '''
@@ -916,7 +916,7 @@ title = 'Rank-one polynomial matrices'
 statement = '''
 Let $F$ be a field and $P$ a $2\times3$ matrix over $F[X]$ with non-zero entries and vanishing $2\times2$ minors. Then $P_{ij}=a_{i}b_{j}$ with $a_{1},a_{2}$ coprime.
 '''
-source = '''Standard; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Standard; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $a_{i}=P_{i1}/\gcd(P_{11},P_{21})$; coprimality gives $a_{1}\mid P_{1j}$.
 '''
@@ -928,7 +928,7 @@ title = 'Polynomial hulls of degree at most one or at least four'
 statement = '''
 Let $u\in\C\setminus\Qbar$ with $\rho=u\bar u\in\Qbar$. If $P\in\Qbar[X]$ has degree at most $1$ or at least $4$, then $W_{P}=\Qbar+\Qbar u+\Qbar\bar u+\Qbar P(u)+\Qbar\overline{P(u)}$ carries no $2\times3$ configuration.
 '''
-source = '''For degree at most $1$, $W_{P}$ has dimension $3$ \cite[Theorem 3.4]{Roy95}. For degree at least $4$, not found in the sources read; the method is the valuation count of \cite[\S7]{BSZ17}, at $0$ and $\infty$ together; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). The case $P=X^{k}$ is Theorem~\ref{thm:power_hull_strong_six_exp_configuration_iff}.'''
+source = '''For degree at most $1$, $W_{P}$ has dimension $3$ \cite[Theorem 3.4]{Roy95}. For degree at least $4$, not found in the sources read; the method is the valuation count of \cite[\S7]{BSZ17}, at $0$ and $\infty$ together; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). The case $P=X^{k}$ is Theorem~\ref{thm:power_hull_strong_six_exp_configuration_iff}.'''
 sketch = '''
 Lemma~\ref{lem:config_shifted_polynomial_spans} with $N=\deg P$; Lemmas~\ref{lem:polynomial_submodule_trailing_degrees_card}, \ref{lem:polynomial_submodule_degrees_card}, \ref{lem:shifted_polynomial_hull_orders} and~\ref{lem:five_point_sumset_rigid} make the order sums and the degree sums $\{-1,0,1,2\}$ and $\{-2,-1,0,1\}$ after shifting; a product of order sum $2$ would have its order above its degree.
 '''
@@ -941,7 +941,7 @@ title = 'Polynomial hulls'
 statement = '''
 Let $u\in\C\setminus\Qbar$ with $\rho=u\bar u\in\Qbar$. For $P\in\Qbar[X]$, $W_{P}=\Qbar+\Qbar u+\Qbar\bar u+\Qbar P(u)+\Qbar\overline{P(u)}$ carries a $2\times3$ configuration if and only if $\deg P\in\{2,3\}$. So at a candidate Roy's theorem excludes $P(u)$ from $\widetilde{\mathcal L}$ through its hull exactly in degrees $2$ and $3$.
 '''
-source = '''The configurations of degrees $2$ and $3$ are \cite[Théorème 7(1)]{Dia07} at $v=u$, and already \cite[Théorème 2]{Dia04}; the converse was not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''The configurations of degrees $2$ and $3$ are \cite[Théorème 7(1)]{Dia07} at $v=u$, and already \cite[Théorème 2]{Dia04}; the converse was not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $(1,u)\otimes(\bar u,1,u)$ and $(1,u^{2})\otimes(\bar u,u+c,\bar Q)$, $Q=u^{3}+cu^{2}$; Theorem~\ref{thm:polynomial_hull_no_two_by_three_configuration}.
 '''
@@ -954,7 +954,7 @@ title = 'Real polynomials in Re u and Im u'
 statement = '''
 Let $u\in\C\setminus\Qbar$ with $\rho=u\bar u\in\Qbar$. If $G\in\R[a,b]$ has algebraic coefficients and $z=G(\operatorname{Re}u,\operatorname{Im}u)$, then $\Qbar+\Qbar u+\Qbar\bar u+\Qbar z+\Qbar\bar z$ carries no $2\times3$ configuration.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $z$ is real and a Laurent polynomial in $u$; Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff}.
 '''
@@ -966,7 +966,7 @@ title = 'Adjoining a generic point and its inverse'
 statement = '''
 Let $K\subseteq F$ be subfields of $\C$, $V_{0}\subseteq F$ a $K$-space and $u$ transcendental over $F$. Every $2\times3$ configuration over $K$ in $V_{0}+Ku+Ku^{-1}$ has its products in $V_{0}$.
 '''
-source = '''Not found in the sources read in this form; \cite[Proposition 12.2]{Wal00} treats $V_{0}=K$ without $u^{-1}$, and the factorisation is that of Theorem~\ref{thm:generic_circle_point_no_two_by_three_configuration}; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read in this form; \cite[Proposition 12.2]{Wal00} treats $V_{0}=K$ without $u^{-1}$, and the factorisation is that of Theorem~\ref{thm:generic_circle_point_no_two_by_three_configuration}; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $ux_{i}y_{j}=P_{ij}(u)$ with $\deg P_{ij}\leq2$; Lemma~\ref{lem:rank_one_polynomial_matrix_factor}; the constant and $X^{2}$ coefficients lie in $K$, so a non-zero one makes $x$ or $y$ dependent; then swap $u$ and $u^{-1}$.
 '''
@@ -979,7 +979,7 @@ title = "A barrier for Roy's theorem"
 statement = '''
 Assume Roy's theorem: there is no $2\times3$ configuration in $\widetilde{\mathcal L}$. If $u\bar u\in\Qbar$ and $u$ is transcendental over the field generated by $\widetilde{\mathcal L}$, there is none in $\widetilde{\mathcal L}+\Qbar u+\Qbar\bar u$ either.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $\bar u=\rho u^{-1}$; Proposition~\ref{prop:rank_one_config_inverse_adjoin} with $K=\Qbar$ and $V_{0}=\widetilde{\mathcal L}$.
 '''
@@ -994,7 +994,7 @@ title = 'A coprime fraction over X times a quadratic'
 statement = '''
 Let $K$ be a field and $P,Q\in K[X]$ coprime with $Q\neq0$. There are $R,N\in K[X]$ with $R\neq0$, $\deg R\leq2$, $\deg N\leq3$ and $XRP=NQ$ if and only if $\max(\deg P,\deg Q)\leq2$, or $Q(0)=0$ and $\max(\deg P,\deg Q)\leq3$.
 '''
-source = '''Elementary; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Elementary; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $Q\mid XR$; write $XR=QS$, so $N=SP$; if $Q(0)\neq0$ then $X\mid S$. Conversely take $S=X$, or $S=1$ when $Q(0)=0$.
 '''
@@ -1006,7 +1006,7 @@ title = 'A Theorem B element in a degree-one space'
 statement = '''
 Let $u\in\C\setminus\Qbar$ with $\rho=u\bar u\in\Qbar$. If $W_{g}=\Qbar+\Qbar u+\Qbar\bar u+\Qbar g+\Qbar ug$ contains $u^{2}$, $\bar u^{2}$ or some $1/(u-a)$ with $a\in\Qbar^{\times}$, then $u\,R(u)\,g=N(u)$ for some $R,N\in\Qbar[X]$ with $R\neq0$, $\deg R\leq2$ and $\deg N\leq3$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Write the element in the basis $1,u,\bar u,g,ug$, replace $\bar u$ by $\rho/u$ and clear denominators; $R\neq0$ because $u$ is transcendental.
 '''
@@ -1018,7 +1018,7 @@ title = 'Cubic over quadratic gives a Theorem B element'
 statement = '''
 Let $u\in\C\setminus\Qbar$ with $\rho=u\bar u\in\Qbar$. If $1,u,\bar u,g,ug$ are free and $u\,R(u)\,g=N(u)$ for some $R,N\in\Qbar[X]$ with $R\neq0$, $\deg R\leq2$ and $\deg N\leq3$, then $W_{g}=\Qbar+\Qbar u+\Qbar\bar u+\Qbar g+\Qbar ug$ contains $u^{2}$, $\bar u^{2}$ or some $1/(u-a)$ with $a\in\Qbar^{\times}$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $M\mapsto M(u)/(uR(u))$ maps the polynomials of degree below $5$ onto $W_{g}$ (dimension count). Then $u^{2}$, $\bar u^{2}$ or $1/(u-b)$ is the image of $X^{3}R$, $\rho^{2}R/X$ or $XR/(X-b)$, for a root $b$ of $R$.
 '''
@@ -1031,7 +1031,7 @@ title = 'Which degree-one spaces Theorem B sees'
 statement = '''
 Let $u\in\C\setminus\Qbar$ with $\rho=u\bar u\in\Qbar$. Call a space $W\supseteq H_{0}=\Qbar+\Qbar u+\Qbar\bar u$ visible if some $w\in W\setminus H_{0}$ makes $H_{0}+\Qbar w$ carry a $2\times3$ configuration, that is, if Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff} sees it through a four-dimensional subspace. If $1,u,\bar u,g,ug$ are free, then $W_{g}=\Qbar+\Qbar u+\Qbar\bar u+\Qbar g+\Qbar ug$, which carries the configuration $(1,u)\otimes(\bar u,1,g)$, is visible if and only if $u\,R(u)\,g=N(u)$ for some $R,N\in\Qbar[X]$ with $R\neq0$, $\deg R\leq2$ and $\deg N\leq3$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff} and exchange, with Lemmas~\ref{lem:degree_one_space_cubic_over_quadratic_of_mem_square_or_reciprocal} and \ref{lem:degree_one_space_mem_square_or_reciprocal_of_cubic_over_quadratic}.
 '''
@@ -1043,7 +1043,7 @@ title = 'Rational degree-one spaces'
 statement = '''
 Let $u\in\C\setminus\Qbar$ with $\rho=u\bar u\in\Qbar$. Call a space $W\supseteq H_{0}=\Qbar+\Qbar u+\Qbar\bar u$ visible if some $w\in W\setminus H_{0}$ makes $H_{0}+\Qbar w$ carry a $2\times3$ configuration, that is, if Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff} sees it through a four-dimensional subspace. Let $g=P(u)/Q(u)$ with $P,Q\in\Qbar[X]$ coprime, and $1,u,\bar u,g,ug$ free. Then $W_{g}=\Qbar+\Qbar u+\Qbar\bar u+\Qbar g+\Qbar ug$ is visible if and only if $\max(\deg P,\deg Q)\leq2+[Q(0)=0]$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Theorem~\ref{thm:degree_one_space_visible_to_four_dimensional_extensions_iff_cubic_over_quadratic}; evaluation at $u$ is injective, so the condition is $XRP=NQ$, and Lemma~\ref{lem:coprime_fraction_cubic_over_quadratic_iff_natDegree_le} applies.
 '''
@@ -1056,7 +1056,7 @@ title = 'Pencil spaces with rational data'
 statement = '''
 Let $u\in\C\setminus\Qbar$, $s\in\Qbar$ with $s^{2}=u\bar u$, and $\lambda\in\Qbar$ with $|\lambda|=1$. Call a space $W\supseteq H_{0}=\Qbar+\Qbar u+\Qbar\bar u$ visible if some $w\in W\setminus H_{0}$ makes $H_{0}+\Qbar w$ carry a $2\times3$ configuration, that is, if Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff} sees it through a four-dimensional subspace. Let $f=P(u)/Q(u)$ with $P,Q\in\Qbar[X]$ coprime, and suppose $1,u,\bar u,f,f/(s+\lambda u)$ are free. Then $W(\lambda,f)=\Qbar+\Qbar u+\Qbar\bar u+\Qbar f+\Qbar f/(s+\lambda u)$ is visible if and only if $\max(\deg P,\deg Q+1)\leq2+[Q(0)=0]+[P(-s\bar\lambda)=0]$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). For real $f$ these are the real pencil spaces of Proposition~\ref{prop:conj_stable_real_pencil_space_carries_two_by_three_configuration}; for Laurent $f$ the criterion contains Theorem~\ref{thm:laurent_real_pencil_configuration_invisible_to_four_dimensional_extensions}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). For real $f$ these are the real pencil spaces of Proposition~\ref{prop:conj_stable_real_pencil_space_carries_two_by_three_configuration}; for Laurent $f$ the criterion contains Theorem~\ref{thm:laurent_real_pencil_configuration_invisible_to_four_dimensional_extensions}.'''
 sketch = '''
 With $g=f/(s+\lambda u)$, $W(\lambda,f)=W_{g}$; reduce $P/(Q\cdot(s+\lambda X))$, cancelling $X+s\bar\lambda$ when $P(-s\bar\lambda)=0$, and apply Corollary~\ref{cor:rational_degree_one_space_visible_to_four_dimensional_extensions_iff_natDegree_le}.
 '''
@@ -1071,7 +1071,7 @@ title = 'Coprime pencils of degree at most two'
 statement = '''
 Let $K$ be a field and $a_0,a_1\in K[X]$ coprime with $1\leq\max(\deg a_0,\deg a_1)\leq2$. Then $Ka_0+Ka_1=Kp+Kq$ for a pair $(p,q)$ of one of the forms $(1,X)$; $(1,X^{2}+\alpha X)$ with $\alpha\in K$; $(X,X^{2}+\beta)$ with $\beta\neq0$; $(X+\beta,X^{2}+\gamma X)$ with $\beta\neq0$ and $\gamma\neq\beta$.
 '''
-source = '''Elementary; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Elementary; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Without $X^{2}$ terms the plane is $K+KX$. Otherwise it contains a monic $X^{2}+dX+e$ and a non-zero $r$ of degree at most $1$; $r$ constant, $r\in KX$ and $r\in K(X+\beta)$ with $\beta\neq0$ give the other three forms, the inequalities because $X$, resp. $X+\beta$, is not a common factor.
 '''
@@ -1083,7 +1083,7 @@ title = 'A degree count in a window'
 statement = '''
 Let $K$ be a field, $N\geq0$, $H_N=KX^{N-1}+KX^{N}+KX^{N+1}\subseteq K[X]$ (with $N-1$ read as $0$ when $N=0$), and $M\subseteq K[X]$ a subspace of dimension $2$ whose non-zero elements all have degree at least $N+2$. Then $M$ has a non-zero element $n$ of least degree such that, for all $p,q,y\in K[X]$ with $\deg p<\deg q$: if $py$ and $qy$ lie in $H_N+M$, then $py\in H_N+Kn$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). The degree count is in the manner of the valuation argument of \cite[\S7, proof of Theorem 33]{BSZ17}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). The degree count is in the manner of the valuation argument of \cite[\S7, proof of Theorem 33]{BSZ17}.'''
 sketch = '''
 Write $py=h+m$ and $qy=h'+m'$ with $h,h'\in H_N$ and $m,m'\in M$. If $m\neq0$, then $\deg m=\deg py<\deg qy=\deg m'$, so $m,m'$ span $M$, and the minimality of $\deg n$ in $n=am+bm'$ forces $b=0$.
 '''
@@ -1095,7 +1095,7 @@ title = 'Two pencils with no three free factors'
 statement = '''
 Let $K$ be a field, $N\geq0$, $H_N=KX^{N-1}+KX^{N}+KX^{N+1}\subseteq K[X]$, and $M\subseteq K[X]$ a subspace of dimension $2$ such that every non-zero $f\in M$ has $\ord f+2\leq N$ and $\deg f\geq N+2$, where $\ord f$ is the order of $f$ at $0$ (its trailing degree); call such an $M$ two-sided. Put $W=H_N+M$. There are no $\alpha\in K$ and free $b_0,b_1,b_2\in K[X]$ with $b_j\in W$ and $(X^{2}+\alpha X)b_j\in W$ for all $j$; and there are no $\beta,\gamma\in K$ with $\beta\neq0$ and free $b_0,b_1,b_2\in K[X]$ with $(X+\beta)b_j\in W$ and $(X^{2}+\gamma X)b_j\in W$ for all $j$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 For the pencil $(p,q)$, Lemma~\ref{lem:laurent_window_factor_in_hull_plus_min_degree_line} puts $Y=\sum_jKpb_j$ in $H_N+Kn$, so $\dim(Y\cap H_N)\geq2$. But $py\in H_N$ forces $X^{N-1}\mid y$, then $qy\in H_N$ by the order bound, and $\deg q=2$ leaves $y\in KX^{N-1}$.
 '''
@@ -1107,7 +1107,7 @@ title = 'Three factors for the pencil $(1,X)$'
 statement = '''
 Let $K$ be a field, $N\geq0$, $H_N=KX^{N-1}+KX^{N}+KX^{N+1}\subseteq K[X]$, and $M\subseteq K[X]$ a subspace of dimension $2$ such that every non-zero $f\in M$ has $\ord f+2\leq N$ and $\deg f\geq N+2$, where $\ord f$ is the order of $f$ at $0$ (its trailing degree). Put $W=H_N+M$, and suppose there are free $b_0,b_1,b_2\in K[X]$ with $b_j\in W$ and $Xb_j\in W$ for all $j$. Then there is $G\in W$ with $XG\in W$ such that every $F\in W$ with $XF\in W$ lies in $KX^{N-1}+KX^{N}+KG$, and $W=H_N+KG+KXG$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Kill the coefficients of $X^{N-1}$ and $X^{N}$ in a combination $G$ of the $b_j$. Lemma~\ref{lem:laurent_window_factor_in_hull_plus_min_degree_line} with $(p,q)=(1,X)$ puts every such $F$ in $H_N+Kn$, with no $X^{N+1}$ term when $F\in H_N$; and $n$ and the $M$-part of $XG$ span $M$.
 '''
@@ -1119,7 +1119,7 @@ title = 'Three factors for the pencil $(X,X^{2}+\beta)$'
 statement = '''
 Let $K$ be a field, $N\geq3$, $H_N=KX^{N-1}+KX^{N}+KX^{N+1}\subseteq K[X]$, and $M\subseteq K[X]$ a subspace of dimension $2$ such that no element of $M$ has a term in $X^{N-1}$, $X^{N}$ or $X^{N+1}$, and every non-zero $f\in M$ has $\ord f+2\leq N$ and $\deg f\geq N+2$, where $\ord f$ is the order of $f$ at $0$ (its trailing degree). Put $W=H_N+M$, let $\beta\in K$ be non-zero, and suppose there are free $b_0,b_1,b_2\in K[X]$ with $Xb_j\in W$ and $(X^{2}+\beta)b_j\in W$ for all $j$. Then there are $e,\zeta\in K$ with $e\neq0$ and $M=K(X^{N-2}+eX^{N+2})+K(\beta X^{N-3}+\zeta X^{N+2}+eX^{N+3})$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Lemma~\ref{lem:laurent_window_factor_in_hull_plus_min_degree_line} with $(p,q)=(X,X^{2}+\beta)$. Killing two coefficients in a combination $y$ of the $b_j$ gives $y=aX^{N-2}+cX^{N}$, hence $X^{N-2}+eX^{N+2}\in M$; killing two others gives $y=sX^{N-3}+cX^{N}+seX^{N+1}$, hence the second generator.
 '''
@@ -1131,7 +1131,7 @@ title = 'A configuration factors through a coprime pair'
 statement = '''
 Let $u\in\C\setminus\Qbar$, $H\subseteq\Qbar[X]$ a subspace and $N\geq0$. Let $x_0,x_1\in\C$ be free over $\Qbar$, and $y_0,y_1,y_2\in\C$ too, such that for all $i,j$ there is $Q_{ij}\in H$ with $Q_{ij}(u)=u^{N}x_iy_j$. Then there are coprime $a_0,a_1\in\Qbar[X]$ and free $b_0,b_1,b_2\in\Qbar[X]$ with $a_ib_j\in H$ for all $i,j$ and $x_1a_0(u)=x_0a_1(u)$.
 '''
-source = '''Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). It is the normalisation of Lemma~\ref{lem:config_shifted_polynomial_spans}, sharpened by Lemma~\ref{lem:rank_one_polynomial_matrix_factor}.'''
+source = '''Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). It is the normalisation of Lemma~\ref{lem:config_shifted_polynomial_spans}, sharpened by Lemma~\ref{lem:rank_one_polynomial_matrix_factor}.'''
 sketch = '''
 Evaluation at $u$ is injective, so the $2\times2$ minors of $(Q_{ij})$, which vanish at $u$, vanish; Lemma~\ref{lem:rank_one_polynomial_matrix_factor} gives $Q_{ij}=a_ib_j$, and $b_j(u)$ is a fixed non-zero multiple of $y_j$.
 '''
@@ -1143,7 +1143,7 @@ title = 'The ratio of a configuration has degree at most two'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $W\subseteq\C$ a $\Qbar$-space of dimension at most $5$ containing $1$, $u$ and $u^{-1}$. Let $x_0,x_1$ be free over $\Qbar$, and $y_0,y_1,y_2$ too, with all six $x_iy_j$ in $W$, and let $p,q\in\Qbar[X]$ be coprime with $\max(\deg p,\deg q)\geq1$ and $x_1q(u)=x_0p(u)$. Then $\max(\deg p,\deg q)\leq2$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). When the six products span four dimensions, the step to a progression $t,th,th^{2},th^{3}$ is \cite[Lemma 4]{BSZ17}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). When the six products span four dimensions, the step to a progression $t,th,th^{2},th^{3}$ is \cite[Lemma 4]{BSZ17}.'''
 sketch = '''
 With $h=p(u)/q(u)$ and $Y'=\sum_j\Qbar x_0y_j$, $Y'\cap hY'\neq0$. If $Y'+hY'$ contains $1,u,u^{-1}$, Theorem~\ref{thm:progression_pair_span_ratio_degree_le_two} applies; otherwise $Y'+hY'$ is spanned by a progression $t,th,th^{2},th^{3}$, and Lemma~\ref{lem:progression_space_ratio_degree_le_two} applies.
 '''
@@ -1155,7 +1155,7 @@ title = 'Twisted-symmetric Laurent polynomials'
 statement = '''
 Let $v\in\C\setminus\Qbar$ with $v\bar v=1$. Let $N\geq0$, $F\in\Qbar[X]$ and $g=F(v)/v^{N}$, and let $\gamma\in\Qbar$ with $\gamma\bar\gamma=1$ and $\bar g=\gamma vg$. Then there is $G\in\Qbar[X]$ with $G(0)=0$ and $g-\bigl(G(v)+\bar\gamma\,\overline{vG(v)}\bigr)\in\Qbar+\Qbar\bar v$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Divide $F=A+X^{N}B$ with $\deg A<N$ and put $G=B-B(0)$. As $\bar v=1/v$, $\overline{A(v)/v^{N}}$ is the value of a reflected polynomial, and comparing degrees in $\bar g=\gamma vg$, cleared at the transcendental $v$, gives $\overline{A(v)/v^{N}}=\gamma vG(v)+\gamma B(0)v$.
 '''
@@ -1167,7 +1167,7 @@ title = 'Conjugation-stable involution spaces'
 statement = '''
 Let $v\in\C\setminus\Qbar$ with $v\bar v=1$. Let $e,\beta,\zeta\in\Qbar$ with $\beta\neq0$, and suppose that $S=\Qbar+\Qbar v+\Qbar\bar v+\Qbar(\bar v^{2}+ev^{2})+\Qbar(\beta\bar v^{3}+\zeta v^{2}+ev^{3})$ is stable under complex conjugation. Then $e\bar e=\beta\bar\beta=1$ and $\zeta=-\beta e^{2}\bar\zeta$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Write $\bar n_0$ and $\bar n_1$, for $n_0=\bar v^{2}+ev^{2}$ and $n_1=\beta\bar v^{3}+\zeta v^{2}+ev^{3}$, in the five generators, multiply by $v^{3}$, and compare the coefficients at $v^{\pm3}$ and $v^{\pm2}$ at the transcendental $v$.
 '''
@@ -1191,7 +1191,7 @@ title = 'The configuration of the real pencil normal form'
 statement = '''
 Let $v\in\C\setminus\Qbar$ with $v\bar v=1$. Let $\kappa\in\Qbar$ with $\kappa\bar\kappa=1$, $G\in\Qbar[X]$ with $\deg G\geq1$, and $g=G(v)+\kappa\,\overline{vG(v)}$. Then $1,v$ are free over $\Qbar$, so are $\bar v,1,g$, and the six products of a member of $(1,v)$ with a member of $(\bar v,1,g)$ lie in $\Qbar+\Qbar v+\Qbar\bar v+\Qbar g+\Qbar\bar g$.
 '''
-source = '''Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). It is the configuration of Proposition~\ref{prop:conj_stable_real_pencil_space_carries_two_by_three_configuration}, written for Laurent data.'''
+source = '''Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). It is the configuration of Proposition~\ref{prop:conj_stable_real_pencil_space_carries_two_by_three_configuration}, written for Laurent data.'''
 sketch = '''
 The products are $\bar v,1,g,1,v$ and $vg=\kappa\bar g$. For freeness, $v^{n}\overline{G(v)}$, $n=\deg G$, is the value of a reflected polynomial, so the coefficient of $X^{2n+1}$ in a relation cleared by $v^{n+1}$ is the coordinate of $g$ times the leading coefficient of $G$.
 '''
@@ -1203,7 +1203,7 @@ title = 'Hulls with a polynomial part'
 statement = '''
 Let $v\in\C\setminus\Qbar$ with $v\bar v=1$. Let $z\in\C$ and $W=\Qbar+\Qbar v+\Qbar\bar v+\Qbar z+\Qbar\bar z$. If $v^{2}P(v)\in W$ for some non-zero $P\in\Qbar[X]$, and $W$ carries a $2\times3$ configuration, then $\alpha v^{2}+\beta v^{3}\in W$ for some $\alpha,\beta\in\Qbar$, not both zero.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}), as a consequence of Theorem~\ref{thm:polynomial_hull_two_by_three_configuration_iff}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}), as a consequence of Theorem~\ref{thm:polynomial_hull_two_by_three_configuration_iff}.'''
 sketch = '''
 The hull of $A=v^{2}P(v)$ lies in $W$ and is five-dimensional (the coefficient of $X^{2d+4}$, $d=\deg P$, in a cleared relation), so it is $W$; Theorem~\ref{thm:polynomial_hull_two_by_three_configuration_iff} at $u:=v$ gives $\deg X^{2}P\in\{2,3\}$.
 '''
@@ -1215,7 +1215,7 @@ title = 'Hulls of dimension at most four'
 statement = '''
 Let $v\in\C\setminus\Qbar$ with $v\bar v=1$. Let $k\geq0$, let $c_j\in\Qbar$ for $j\in\Z$, and put $z=\sum_{j=-k}^{k}c_jv^{j}$ and $W=\Qbar+\Qbar v+\Qbar\bar v+\Qbar z+\Qbar\bar z$. If $\dim W\leq4$, then $W$ carries no $2\times3$ configuration.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}), as a consequence of Theorems~\ref{thm:circle_point_extension_two_by_three_configuration_iff} and~\ref{thm:polynomial_hull_no_two_by_three_configuration}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}), as a consequence of Theorems~\ref{thm:circle_point_extension_two_by_three_configuration_iff} and~\ref{thm:polynomial_hull_no_two_by_three_configuration}.'''
 sketch = '''
 If $z\in\Qbar+\Qbar v+\Qbar\bar v$, Theorem~\ref{thm:polynomial_hull_no_two_by_three_configuration} at $P=0$. Otherwise $W=\Qbar+\Qbar v+\Qbar\bar v+\Qbar z$, and Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff} would give $z\equiv\delta w$ with $\delta\neq0$ and $w=v^{2}$, $\bar v^{2}$ or $1/(v-a)$, $a\neq0$: $\bar z\in W$ excludes the first two, and the Laurent form of $z$ the third.
 '''
@@ -1227,7 +1227,7 @@ title = 'The shifted polynomial model'
 statement = '''
 Let $v\in\C\setminus\Qbar$ with $v\bar v=1$. Let $k\geq0$, let $c_j\in\Qbar$ for $j\in\Z$, and put $z=\sum_{j=-k}^{k}c_jv^{j}$ and $W=\Qbar+\Qbar v+\Qbar\bar v+\Qbar z+\Qbar\bar z$. Suppose $\dim W=5$ and $W$ contains no $v^{2}P(v)$ with $P\in\Qbar[X]$ non-zero. Then there are $N\geq3$ and a subspace $M\subseteq\Qbar[X]$ of dimension $2$ such that, with $H_N=\Qbar X^{N-1}+\Qbar X^{N}+\Qbar X^{N+1}$: no element of $M$ has a term in $X^{N-1}$, $X^{N}$ or $X^{N+1}$; every non-zero $f\in M$ has $\ord f+2\leq N$ and $\deg f\geq N+2$, where $\ord f$ is the order of $f$ at $0$ (its trailing degree); a polynomial $F\in\Qbar[X]$ has $F(v)/v^{N}\in W$ if and only if $F\in H_N+M$; and every $w\in W$ is $F(v)/v^{N}$ for some $F\in H_N+M$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $N=k+3$ and the injective map $F\mapsto F(v)/v^{N}$; $M$ is spanned by the polynomials of $z$ and $\bar z$ with their coefficients at $N-1,N,N+1$ deleted, and an element of $M$ breaking a bound would give a non-zero $v^{2}P(v)$ in $W$, directly or after conjugation.
 '''
@@ -1239,7 +1239,7 @@ title = 'Conjugation-stable degree-one Laurent spaces'
 statement = '''
 Let $v\in\C\setminus\Qbar$ with $v\bar v=1$. Let $N\geq0$, $F\in\Qbar[X]$ and $g=F(v)/v^{N}$. Suppose $1,v,\bar v,g,vg$ are free over $\Qbar$ and $\bar g\in\Qbar+\Qbar v+\Qbar vg$, and let $W=\Qbar+\Qbar v+\Qbar\bar v+\Qbar g+\Qbar vg$. Then there are $\kappa\in\Qbar$ with $\kappa\bar\kappa=1$ and $G\in\Qbar[X]$ with $G(0)=0$ such that $\deg G\geq2$ or $v^{2}\in W$, and $W=\Qbar+\Qbar v+\Qbar\bar v+\Qbar h+\Qbar\bar h$ for $h=G(v)+\kappa\,\overline{vG(v)}$.
 '''
-source = '''Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). It is the Laurent form of Theorem~\ref{thm:conj_equivariant_degree_one_space_eq_real_pencil_space}.'''
+source = '''Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). It is the Laurent form of Theorem~\ref{thm:conj_equivariant_degree_one_space_eq_real_pencil_space}.'''
 sketch = '''
 Conjugating $\bar g=a+bv+c\,vg$ twice gives $c\bar c=1$ and $a=-c\bar b$; then $g-\bar b\bar v$ satisfies Lemma~\ref{lem:laurent_conj_twisted_symmetric_normal_form} with $\gamma=c$, and $vh=\kappa\bar h$, $\kappa=\bar c$, exchanges the two spanning families; $\deg G\leq1$ puts $v^{2}$ in $W$.
 '''
@@ -1255,7 +1255,7 @@ Let $v\in\C\setminus\Qbar$ with $v\bar v=1$. Let $k\geq0$, let $c_j\in\Qbar$ for
 \item[(R)] $W=\Qbar+\Qbar v+\Qbar\bar v+\Qbar g+\Qbar\bar g$ with $g=G(v)+\kappa\,\overline{vG(v)}$, for some $\kappa\in\Qbar$ with $\kappa\bar\kappa=1$ and some $G\in\Qbar[X]$ with $G(0)=0$ and $\deg G\geq2$.
 \end{enumerate}
 '''
-source = '''Not found in the sources read; it is most of the ``only if'' half of Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}, and given the lemmas above it is routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; it is most of the ``only if'' half of Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}, and given the lemmas above it is routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Lemmas~\ref{lem:laurent_conj_hull_shifted_polynomial_model} and~\ref{lem:config_shifted_coprime_polynomial_factors} give a coprime pencil, of degree at most $2$ by Lemma~\ref{lem:two_by_three_configuration_ratio_degree_le_two}, so one of the four of Lemma~\ref{lem:coprime_pencil_of_degree_le_two_normal_form}. Lemma~\ref{lem:laurent_window_quadratic_pencils_carry_no_three_factors} excludes two; $(1,X)$ gives (R) by Lemma~\ref{lem:laurent_window_degree_one_pencil_factor_space} and Proposition~\ref{prop:laurent_degree_one_conj_stable_space_real_pencil_normal_form}, and $(X,X^{2}+\beta)$ gives (Q) by Lemmas~\ref{lem:laurent_window_involution_pencil_normal_form} and~\ref{lem:laurent_involution_space_conj_stable_constraints}.
 '''
@@ -1274,7 +1274,7 @@ Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ with $s^{2}=u\bar u$ (so $s=\pm|u|$ i
 \end{enumerate}
 Since $u=sv$ and $\bar u=s\bar v$, the numbers $z$ are exactly the polynomials in $u$ and $\bar u$ with algebraic coefficients, $W$ is the conjugation hull of $z$, and $\Qbar+\Qbar u+\Qbar\bar u=\Qbar+\Qbar v+\Qbar\bar v$. The three classes are pairwise disjoint (Proposition~\ref{prop:laurent_conj_hull_configuration_classes_disjoint}), and each forces $\dim W=5$ (Lemma~\ref{lem:laurent_conj_hull_class_finrank_eq_five}).
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). The ``only if'' half, the classification, was not found in the sources read; its method is partly that of \cite[\S7 and Lemma 4]{BSZ17}. The ``if'' half consists of printed configurations or substitutions in them: class (P) is \cite[Théorème 7(1)]{Dia07}, already in \cite[Théorème 2]{Dia04}; class (Q) is the configuration of the proof of \cite[Théorème 2]{Dia04} at $x=(1,(u+\beta\bar u)/s)$, also \cite[Théorème 4(1)]{Dia07}; class (R) consists of the real pencil spaces of Proposition~\ref{prop:conj_stable_real_pencil_space_carries_two_by_three_configuration}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). The ``only if'' half, the classification, was not found in the sources read; its method is partly that of \cite[\S7 and Lemma 4]{BSZ17}. The ``if'' half consists of printed configurations or substitutions in them: class (P) is \cite[Théorème 7(1)]{Dia07}, already in \cite[Théorème 2]{Dia04}; class (Q) is the configuration of the proof of \cite[Théorème 2]{Dia04} at $x=(1,(u+\beta\bar u)/s)$, also \cite[Théorème 4(1)]{Dia07}; class (R) consists of the real pencil spaces of Proposition~\ref{prop:conj_stable_real_pencil_space_carries_two_by_three_configuration}.'''
 sketch = '''
 With $v=u/s$ every space moves between $u$ and $v$. Only if: Lemma~\ref{lem:laurent_conj_hull_finrank_le_four_no_two_by_three_configuration} gives $\dim W=5$; then Lemma~\ref{lem:laurent_conj_hull_with_polynomial_part_configuration_class} gives (P) when $W$ contains a non-zero $v^{2}P(v)$, and Proposition~\ref{prop:laurent_conj_hull_without_polynomial_part_configuration_classes} gives (Q) or (R) otherwise. If: in class (P), $W$ contains the hull of $\alpha u^{2}+\beta u^{3}$, which carries a configuration by Theorem~\ref{thm:polynomial_hull_two_by_three_configuration_iff}; (Q) and (R) carry those of Lemmas~\ref{lem:laurent_involution_space_carries_two_by_three_configuration} and~\ref{lem:laurent_real_pencil_normal_form_carries_two_by_three_configuration}.
 '''
@@ -1287,7 +1287,7 @@ title = 'The three classes are disjoint'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ with $s^{2}=u\bar u$ (so $s=\pm|u|$ is real), and put $v=u/s$, so that $\bar v=1/v$. For every $\Qbar$-subspace $W\subseteq\C$, no two of the conditions (P), (Q) and (R) of Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff} hold.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Relations in $v$ and $1/v$ clear to polynomial identities at the transcendental $v$: the coefficients at $1,v,v^{5},v^{6}$ separate (P) from (Q); for (R), with $H(v)=v^{n}\overline{G(v)}$, $n=\deg G$, and $H(0)\neq0$, evaluation at $0$ kills the coordinates of $g$ and $\bar g$.
 '''
@@ -1299,7 +1299,7 @@ title = 'The classes are five-dimensional'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ with $s^{2}=u\bar u$ (so $s=\pm|u|$ is real), and put $v=u/s$, so that $\bar v=1/v$. Let $k\geq0$, let $c_j\in\C$ for $j\in\Z$ (they need not be algebraic), and put $z=\sum_{j=-k}^{k}c_jv^{j}$ and $W=\Qbar+\Qbar u+\Qbar\bar u+\Qbar z+\Qbar\bar z$. If $W$ is in one of the classes (P), (Q) and (R) of Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}, then $\dim W=5$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 In (P), $W$ contains $m=\alpha u^{2}+\beta u^{3}$ and $\bar m$, and $1,u,\bar u,m,\bar m$ are free (clear by $v^{3}$); in (Q) the generators are free in the same way, as $\beta\neq0$; in (R), with $H(v)=v^{n}\overline{G(v)}$ and $H(0)\neq0$, evaluation at $0$ of a cleared relation kills the coordinates of $g$ and $\bar g$.
 '''
@@ -1312,7 +1312,7 @@ title = 'Corollary E(a): exponents of absolute value at least four'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ with $s^{2}=u\bar u$ (so $s=\pm|u|$ is real), and put $v=u/s$, so that $\bar v=1/v$. Let $k\geq0$, let $c_j\in\Qbar$ for $j\in\Z$, and put $z=\sum_{j=-k}^{k}c_jv^{j}$ and $W=\Qbar+\Qbar u+\Qbar\bar u+\Qbar z+\Qbar\bar z$. If $c_j\neq0$ for some $j$ with $4\leq|j|\leq k$, then $W$ carries a $2\times3$ configuration if and only if $W$ is in class (R) of Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}), given Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}), given Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}.'''
 sketch = '''
 If: Lemma~\ref{lem:laurent_conj_hull_class_finrank_eq_five} and Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}. Only if: in (Q), and in (P), where the hull of $\alpha u^{2}+\beta u^{3}$ is five-dimensional by the same lemma and so equals $W$, $z$ lies in $\sum_{|j|\leq3}\Qbar v^{j}$, so $c_j=0$ for $|j|\geq4$.
 '''
@@ -1324,7 +1324,7 @@ title = 'The polynomial class of a cubic window'
 statement = '''
 Let $v\in\C\setminus\Qbar$ with $v\bar v=1$. Let $a,b,c,d\in\Qbar$ and $z\in\C$ with $z-(a\bar v^{3}+b\bar v^{2}+cv^{2}+dv^{3})\in\Qbar+\Qbar v+\Qbar\bar v$, and let $W=\Qbar+\Qbar v+\Qbar\bar v+\Qbar z+\Qbar\bar z$ have dimension $5$. Then $\alpha v^{2}+\beta v^{3}\in W$ for some $\alpha,\beta\in\Qbar$, not both zero, if and only if $a\bar c-b\bar d=0$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $W=\Qbar+\Qbar v+\Qbar\bar v+\Qbar m+\Qbar\bar m$ with $m=a\bar v^{3}+b\bar v^{2}+cv^{2}+dv^{3}$; an element $x_0+x_1v+x_2\bar v+xm+y\bar m$ lies in $\Qbar v^{2}+\Qbar v^{3}$ only if $xa+y\bar d=xb+y\bar c=0$, and Cramer's rule; conversely take $(x,y)=(\bar d,-a)$, or $(\bar c,-b)$ when $a=d=0$.
 '''
@@ -1336,7 +1336,7 @@ title = 'The involution class of a cubic window'
 statement = '''
 Let $v\in\C\setminus\Qbar$ with $v\bar v=1$. Let $a,b,c,d\in\Qbar$ and $z\in\C$ with $z-(a\bar v^{3}+b\bar v^{2}+cv^{2}+dv^{3})\in\Qbar+\Qbar v+\Qbar\bar v$, and let $W=\Qbar+\Qbar v+\Qbar\bar v+\Qbar z+\Qbar\bar z$ have dimension $5$. Then $W=\Qbar+\Qbar v+\Qbar\bar v+\Qbar(\bar v^{2}+ev^{2})+\Qbar(\beta\bar v^{3}+\zeta v^{2}+ev^{3})$ for some $e,\beta,\zeta\in\Qbar$ with $e\bar e=\beta\bar\beta=1$ and $\zeta=-\beta e^{2}\bar\zeta$ if and only if $a\bar a-d\bar d=0$ and $(a,d)\neq(0,0)$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 The coefficients of $\bar v^{3}$ and $v^{3}$ in $m$ give $a=x\beta$ and $d=xe$. Conversely, $p_{12}=a\bar c-b\bar d$ and $p_{13}=a\bar b-c\bar d$ are non-zero, $e=p_{13}/p_{12}$, $\beta=ea/d$ and $\zeta=e(c-be)/d$ give the normal form, and Lemma~\ref{lem:laurent_involution_space_conj_stable_constraints} the constraints.
 '''
@@ -1348,7 +1348,7 @@ title = 'The real pencil class of a cubic window'
 statement = '''
 Let $v\in\C\setminus\Qbar$ with $v\bar v=1$. Let $a,b,c,d\in\Qbar$ and $z\in\C$ with $z-(a\bar v^{3}+b\bar v^{2}+cv^{2}+dv^{3})\in\Qbar+\Qbar v+\Qbar\bar v$, and let $W=\Qbar+\Qbar v+\Qbar\bar v+\Qbar z+\Qbar\bar z$, of any dimension. Then $W=\Qbar+\Qbar v+\Qbar\bar v+\Qbar g+\Qbar\bar g$ with $g=G(v)+\kappa\,\overline{vG(v)}$, for some $\kappa\in\Qbar$ with $\kappa\bar\kappa=1$ and some $G\in\Qbar[X]$ with $G(0)=0$ and $\deg G\geq2$, if and only if $|a\bar c-b\bar d|^{2}=(a\bar a-d\bar d)^{2}$ and $a\bar a-d\bar d\neq0$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Clearing $g\in W$ at the transcendental $v$ makes $G$ a cubic with $f_{3}=0$, $f_{-3}=\kappa\bar f_{2}$ and $f_{2}\neq0$, where $f_{j}$ are the coefficients of the part of $g$ outside $\Qbar+\Qbar v+\Qbar\bar v$; the Plücker identities then give $p_{14}=a\bar a-d\bar d\neq0$ and $p_{12}\bar p_{12}=p_{14}^{2}$, $p_{12}=a\bar c-b\bar d$. Conversely $\kappa=p_{14}/p_{12}$ and $G=G_{1}X+\bar p_{12}X^{2}$.
 '''
@@ -1361,7 +1361,7 @@ title = 'Corollary E(b): exponents within $\pm3$'
 statement = '''
 Let $u\in\C\setminus\Qbar$ and $s\in\Qbar$ with $s^{2}=u\bar u$ (so $s=\pm|u|$ is real), and put $v=u/s$, so that $\bar v=1/v$. Let $A,B,C,D\in\Qbar$, let $z\in\C$ with $z-(A\bar u^{3}+B\bar u^{2}+Cu^{2}+Du^{3})\in\Qbar+\Qbar u+\Qbar\bar u$, and let $W=\Qbar+\Qbar u+\Qbar\bar u+\Qbar z+\Qbar\bar z$ have dimension $5$. Put $\Delta=A\bar C-B\bar D$ and $N=A\bar A-D\bar D$. Then, for the classes (P), (Q) and (R) of Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}: $W$ is in (P) if and only if $\Delta=0$; in (Q) if and only if $N=0$ and $(A,D)\neq(0,0)$; in (R) if and only if $|\Delta|^{2}=s^{2}N^{2}$ and $N\neq0$. So $W$ carries a $2\times3$ configuration if and only if $N\Delta\,(|\Delta|^{2}-s^{2}N^{2})=0$, where $s^{2}=|u|^{2}$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}), given Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}), given Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}.'''
 sketch = '''
 With $a=As^{3}$, $b=Bs^{2}$, $c=Cs^{2}$, $d=Ds^{3}$, $z\equiv a\bar v^{3}+b\bar v^{2}+cv^{2}+dv^{3}$, $a\bar c-b\bar d=s^{5}\Delta$ and $a\bar a-d\bar d=s^{6}N$. Lemmas~\ref{lem:cubic_window_hull_polynomial_class_iff}, \ref{lem:cubic_window_hull_involution_class_iff} and~\ref{lem:cubic_window_hull_real_pencil_class_iff} give the classes, and Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff} at $k=3$ the configuration, since $A=D=0$ forces $\Delta=0$.
 '''
@@ -1374,7 +1374,7 @@ title = 'The three classes at a candidate'
 statement = '''
 Assume Roy's strong six exponentials theorem: there is no $2\times3$ configuration in $\widetilde{\mathcal L}$, the $\Qbar$-span of $1$ and the logarithms of algebraic numbers. Let $u$ be a candidate: $u\neq0$, $|u|$ algebraic and $e^{u}$ algebraic. Let $s\in\Qbar$ with $s^{2}=u\bar u$, put $v=u/s$, let $k\geq0$ and $c_j\in\Qbar$ for $j\in\Z$, and put $z=\sum_{j=-k}^{k}c_jv^{j}$ and $W=\Qbar+\Qbar u+\Qbar\bar u+\Qbar z+\Qbar\bar z$. If $W$ is in one of the classes (P), (Q) and (R) of Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}, then $z\notin\widetilde{\mathcal L}$.
 '''
-source = '''Each instance is a substitution in Roy's strong six exponentials theorem \cite[Corollary 2]{Roy92}; for class (Q) it is also one in \cite[Théorème 2]{Dia04}. Not found in the sources read as a family; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). It concerns candidates, so it is vacuous if Diaz's conjecture holds.'''
+source = '''Each instance is a substitution in Roy's strong six exponentials theorem \cite[Corollary 2]{Roy92}; for class (Q) it is also one in \cite[Théorème 2]{Dia04}. Not found in the sources read as a family; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). It concerns candidates, so it is vacuous if Diaz's conjecture holds.'''
 sketch = '''
 Theorem~\ref{thm:hermite_lindemann_holds} gives $u\notin\Qbar$; Lemma~\ref{lem:laurent_conj_hull_class_finrank_eq_five} and Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff} put a configuration in $W$, and $z\in\widetilde{\mathcal L}$ would put $W$ in $\widetilde{\mathcal L}$ (Lemmas~\ref{lem:logAlg_conj_stable} and~\ref{lem:logAlgTilde_conj_stable}), against Roy's theorem.
 '''
@@ -1413,7 +1413,7 @@ title = 'The hyperbola step'
 statement = '''
 Let $F$ be a subfield of $\C$, $u\in\C$ transcendental over $F$ with $u\bar u\in F$, and $c_1,c_2\in F$. If $c_1+u$ and $c_2+\bar u$ are algebraically dependent over $\Q$, then $c_1$ and $c_2$ are algebraic.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $e_1=c_1+u$ is transcendental (Lemma~\ref{lem:transcendental_add_mul_add_mul_conj}), so $e_2=c_2+\bar u$ is algebraic over $\Q[e_1]$ (Lemma~\ref{lem:isAlgebraic_adjoin_of_not_algebraicIndependent_pair}): $\sum_{k\leq K}g_k(e_1)e_2^{k}=0$ with $g_K(e_1)\neq0$. As $c_2u+\rho=ue_2$, $\rho=u\bar u$, the polynomial $R(T)=\sum_kg_k(c_1+T)(c_2T+\rho)^{k}T^{K-k}$ over $F$ vanishes at $u$, so $R=0$ and $R(0)=g_K(c_1)\rho^{K}=0$; the same with $\bar u$ for $c_2$.
 '''
@@ -1462,7 +1462,7 @@ title = "Baker's theorem over a number-field basis, for $\\mathcal L_u$"
 statement = '''
 Let $\mathcal L$ be the set of logarithms of algebraic numbers, the $z\in\C$ with $e^{z}$ algebraic, and $\widetilde{\mathcal L}$ the $\Qbar$-span of $1$ and $\mathcal L$. Let $F$ be the field generated by $\widetilde{\mathcal L}$, let $u\in\C$ be transcendental over $F$ with $u\bar u$ algebraic, and put $\mathcal L_u=\mathcal L+\Q u+\Q\bar u$. Let $K\subseteq\C$ be a number field, $(\beta_k)$ a basis of $K$ over $\Q$, and $\ell_k\in\mathcal L_u$. If $\sum_k\beta_k\ell_k$ is algebraic, then $\ell_k=0$ for every $k$.
 '''
-source = '''Restates Baker's theorem \cite{Bak66,Bak67} in the form of \cite[Theorem 4.5]{Wal00} (Theorem~\ref{thm:baker_number_field_basis}), with $\mathcal L$ replaced by $\mathcal L_u$; the $\mathcal L_u$ form was not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Restates Baker's theorem \cite{Bak66,Bak67} in the form of \cite[Theorem 4.5]{Wal00} (Theorem~\ref{thm:baker_number_field_basis}), with $\mathcal L$ replaced by $\mathcal L_u$; the $\mathcal L_u$ form was not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Write $\ell_k=c_k+p_ku+q_k\bar u$ (Lemma~\ref{lem:mem_logAlg_adjoin_circle_point_iff}); Lemma~\ref{lem:transcendental_add_mul_add_mul_conj} forces $\sum_k\beta_kp_k=\sum_k\beta_kq_k=0$, so every $p_k$ and $q_k$ is $0$, and Theorem~\ref{thm:baker_number_field_basis} applies to the $c_k\in\mathcal L$.
 '''
@@ -1474,7 +1474,7 @@ title = "Baker's theorem for $\\mathcal L_u$"
 statement = '''
 Let $\mathcal L$ be the set of logarithms of algebraic numbers, the $z\in\C$ with $e^{z}$ algebraic, and $\widetilde{\mathcal L}$ the $\Qbar$-span of $1$ and $\mathcal L$. Let $F$ be the field generated by $\widetilde{\mathcal L}$, let $u\in\C$ be transcendental over $F$ with $u\bar u$ algebraic, and put $\mathcal L_u=\mathcal L+\Q u+\Q\bar u$. Let $l_1,\dots,l_n\in\mathcal L_u$ be linearly independent over $\Q$, and let $b_0,b_1,\dots,b_n$ be algebraic numbers, not all zero. Then $b_0+\sum_{i=1}^{n}b_il_i\neq0$.
 '''
-source = '''Restates Baker's theorem \cite{Bak66,Bak67}, \cite[Theorem 1.6]{Wal00} (Theorem~\ref{thm:baker_linear_forms_in_logarithms}), with $\mathcal L$ replaced by $\mathcal L_u$, derived from the form of \cite[Theorem 4.5]{Wal00} as in \cite[\S4.2.5]{Wal00}; the $\mathcal L_u$ form was not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Restates Baker's theorem \cite{Bak66,Bak67}, \cite[Theorem 1.6]{Wal00} (Theorem~\ref{thm:baker_linear_forms_in_logarithms}), with $\mathcal L$ replaced by $\mathcal L_u$, derived from the form of \cite[Theorem 4.5]{Wal00} as in \cite[\S4.2.5]{Wal00}; the $\mathcal L_u$ form was not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 As in \cite[\S4.2.5]{Wal00}: write $b_j=\sum_ic_{ji}\beta_i$ in a $\Q$-basis $(\beta_i)$ of $\Q(b_1,\dots,b_n)$; Proposition~\ref{prop:logAlg_adjoin_circle_point_baker_number_field_basis} gives $\sum_jc_{ji}l_j=0$ for every $i$, so $c=0$, every $b_j=0$, and then $b_0=0$.
 '''
@@ -1486,7 +1486,7 @@ title = "Hermite–Lindemann and Gel'fond–Schneider for $\\mathcal L_u$"
 statement = '''
 Let $\mathcal L$ be the set of logarithms of algebraic numbers, the $z\in\C$ with $e^{z}$ algebraic, and $\widetilde{\mathcal L}$ the $\Qbar$-span of $1$ and $\mathcal L$. Let $F$ be the field generated by $\widetilde{\mathcal L}$, let $u\in\C$ be transcendental over $F$ with $u\bar u$ algebraic, and put $\mathcal L_u=\mathcal L+\Q u+\Q\bar u$. Then $0$ is the only algebraic element of $\mathcal L_u$ (Hermite–Lindemann), and if $l_0\neq0$ and $\beta l_0$ lie in $\mathcal L_u$ with $\beta$ algebraic, then $\beta\in\Q$ (Gel'fond–Schneider).
 '''
-source = '''Restates the Hermite–Lindemann theorem \cite{Her1873,Lin1882} (Theorem~\ref{thm:hermite_lindemann_holds}) and the Gel'fond–Schneider theorem \cite{Gel34,Sch34} (Theorem~\ref{thm:gelfond_schneider}), with $\mathcal L$ replaced by $\mathcal L_u$, both derived from Baker's theorem for $\mathcal L_u$; the $\mathcal L_u$ form was not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Restates the Hermite–Lindemann theorem \cite{Her1873,Lin1882} (Theorem~\ref{thm:hermite_lindemann_holds}) and the Gel'fond–Schneider theorem \cite{Gel34,Sch34} (Theorem~\ref{thm:gelfond_schneider}), with $\mathcal L$ replaced by $\mathcal L_u$, both derived from Baker's theorem for $\mathcal L_u$; the $\mathcal L_u$ form was not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Proposition~\ref{prop:logAlg_adjoin_circle_point_baker_linear_forms} with $n=1$ and the form $-z+1\cdot z$; and with $n=2$, $b_0=0$ and the form $\beta\cdot l_0-1\cdot(\beta l_0)$, where $l_0$ and $\beta l_0$ are linearly independent over $\Q$ unless $\beta\in\Q$.
 '''
@@ -1498,7 +1498,7 @@ title = 'The six exponentials theorem for $\mathcal L_u$'
 statement = '''
 Let $\mathcal L$ be the set of logarithms of algebraic numbers, the $z\in\C$ with $e^{z}$ algebraic, and $\widetilde{\mathcal L}$ the $\Qbar$-span of $1$ and $\mathcal L$. Let $F$ be the field generated by $\widetilde{\mathcal L}$, let $u\in\C$ be transcendental over $F$ with $u\bar u$ algebraic, and put $\mathcal L_u=\mathcal L+\Q u+\Q\bar u$. Then there are no $x_1,x_2$, linearly independent over $\Q$, and $y_1,y_2,y_3$, linearly independent over $\Q$, with all six products $x_iy_j$ in $\mathcal L_u$.
 '''
-source = '''Restates the six exponentials theorem \cite[Ch.~II]{Lang66}, \cite{Ram68}, \cite[Theorem 1.12]{Wal00} (Theorem~\ref{thm:six_exponentials}), with $\mathcal L$ replaced by $\mathcal L_u$; the dependent cases use Baker's theorem \cite{Bak66,Bak67}. The $\mathcal L_u$ form, and a route to it that avoids Roy's strong six exponentials theorem \cite{Roy92}, were not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Restates the six exponentials theorem \cite[Ch.~II]{Lang66}, \cite{Ram68}, \cite[Theorem 1.12]{Wal00} (Theorem~\ref{thm:six_exponentials}), with $\mathcal L$ replaced by $\mathcal L_u$; the dependent cases use Baker's theorem \cite{Bak66,Bak67}. The $\mathcal L_u$ form, and a route to it that avoids Roy's strong six exponentials theorem \cite{Roy92}, were not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Proposition~\ref{prop:logAlg_adjoin_circle_point_baker_linear_forms} makes both families linearly independent over $\Qbar$. As $\bar u=(u\bar u)u^{-1}$, Proposition~\ref{prop:rank_one_config_inverse_adjoin} with $K=\Qbar$ and $V_0=\widetilde{\mathcal L}$ puts the six products in $\widetilde{\mathcal L}\subseteq F$, Lemma~\ref{lem:transcendental_add_mul_add_mul_conj} then puts them in $\mathcal L$, and Theorem~\ref{thm:six_exponentials} applies. Roy's theorem is not used.
 '''
@@ -1510,7 +1510,7 @@ title = 'In transcendence degree one, ${\Q[S]}$ meets $\mathcal L$ only in $0$'
 statement = '''
 Let $\mathcal L$ be the set of logarithms of algebraic numbers, the $z\in\C$ with $e^{z}$ algebraic, and $\widetilde{\mathcal L}$ the $\Qbar$-span of $1$ and $\mathcal L$. Let $F$ be the field generated by $\widetilde{\mathcal L}$, let $u\in\C$ be transcendental over $F$ with $u\bar u$ algebraic, and put $\mathcal L_u=\mathcal L+\Q u+\Q\bar u$. Let $S\subseteq\C$ be a set such that $\Q[S]$, the $\Q$-algebra generated by $S$, has transcendence degree at most $1$, and suppose that $c+pu+q\bar u\in\Q[S]$ for some $c\in\mathcal L$ and $p,q\in\Q$, not both zero. Then $0$ is the only element of $\mathcal L$ in $\Q[S]$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $e=c+pu+q\bar u$ is transcendental over $F$ (Lemma~\ref{lem:transcendental_add_mul_add_mul_conj}), and every element of $\Q[S]$ is algebraic over $\Q(e)$; so $w\in\mathcal L\cap\Q[S]$, which lies in $F$, is algebraic (Lemma~\ref{lem:isAlgebraic_of_mem_of_isAlgebraic_adjoin_transcendental}), and Theorem~\ref{thm:hermite_lindemann_holds} gives $w=0$.
 '''
@@ -1522,7 +1522,7 @@ title = 'The hyperbola case'
 statement = '''
 Let $\mathcal L$ be the set of logarithms of algebraic numbers, the $z\in\C$ with $e^{z}$ algebraic, and $\widetilde{\mathcal L}$ the $\Qbar$-span of $1$ and $\mathcal L$. Let $F$ be the field generated by $\widetilde{\mathcal L}$, let $u\in\C$ be transcendental over $F$ with $u\bar u$ algebraic, and put $\mathcal L_u=\mathcal L+\Q u+\Q\bar u$. Let $S\subseteq\mathcal L_u$ be such that $\Q[S]$, the $\Q$-algebra generated by $S$, has transcendence degree at most $1$, and let $c_1,c_2\in\mathcal L$ with $c_1+u$ and $c_2+\bar u$ in $\Q[S]$. Then $S\subseteq\Q u+\Q\bar u$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 The pair $(c_1+u,c_2+\bar u)$ is algebraically dependent, so $c_1,c_2$ are algebraic (Lemma~\ref{lem:isAlgebraic_of_hyperbola_pair_not_algebraicIndependent}) and $0$ (Theorem~\ref{thm:hermite_lindemann_holds}); then $u\in\Q[S]$, and Lemma~\ref{lem:logAlg_adjoin_circle_point_trdeg_le_one_logAlg_part_eq_zero} kills the part $c\in\mathcal L$ of each $z=c+pu+q\bar u\in S$ (Lemma~\ref{lem:mem_logAlg_adjoin_circle_point_iff}).
 '''
@@ -1534,7 +1534,7 @@ title = 'The trichotomy in transcendence degree one'
 statement = '''
 Let $\mathcal L$ be the set of logarithms of algebraic numbers, the $z\in\C$ with $e^{z}$ algebraic, and $\widetilde{\mathcal L}$ the $\Qbar$-span of $1$ and $\mathcal L$. Let $F$ be the field generated by $\widetilde{\mathcal L}$, let $u\in\C$ be transcendental over $F$ with $u\bar u$ algebraic, and put $\mathcal L_u=\mathcal L+\Q u+\Q\bar u$. Let $S\subseteq\mathcal L_u$ be such that $\Q[S]$, the $\Q$-algebra generated by $S$, has transcendence degree at most $1$. Then $S\subseteq\mathcal L$, or $S\subseteq\Q e$ for some $e\in\C$, or $S\subseteq\Q u+\Q\bar u$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Write each $z\in S$ as $c+pu+q\bar u$ (Lemma~\ref{lem:mem_logAlg_adjoin_circle_point_iff}). If some $z_0\notin\mathcal L$ and some $z_1$ have non-parallel $(p_0,q_0)$ and $(p_1,q_1)$, two rational combinations of them are $c_1'+u$ and $c_2'+\bar u$, and Lemma~\ref{lem:logAlg_adjoin_circle_point_trdeg_le_one_hyperbola_case} applies; otherwise each $z-rz_0$, $r\in\Q$, lies in $\mathcal L\cap\Q[S]$, and Lemma~\ref{lem:logAlg_adjoin_circle_point_trdeg_le_one_logAlg_part_eq_zero} makes it $0$.
 '''
@@ -1585,7 +1585,7 @@ title = 'Four exponentials in transcendence degree one, for $\mathcal L_u$'
 statement = '''
 Let $\mathcal L$ be the set of logarithms of algebraic numbers, the $z\in\C$ with $e^{z}$ algebraic, and $\widetilde{\mathcal L}$ the $\Qbar$-span of $1$ and $\mathcal L$. Let $F$ be the field generated by $\widetilde{\mathcal L}$, let $u\in\C$ be transcendental over $F$ with $u\bar u$ algebraic, and put $\mathcal L_u=\mathcal L+\Q u+\Q\bar u$. Let $\ell_{11},\ell_{12},\ell_{21},\ell_{22}\in\mathcal L_u$ be non-zero with $\ell_{11}\ell_{22}=\ell_{12}\ell_{21}$ and $\trdeg_{\Q}\Q[\ell_{11},\ell_{12},\ell_{21},\ell_{22}]\leq1$. Then the two rows, or the two columns, of $\begin{pmatrix}\ell_{11}&\ell_{12}\\\ell_{21}&\ell_{22}\end{pmatrix}$ are linearly dependent over $\Q$.
 '''
-source = '''Restates the four exponentials theorem in transcendence degree one \cite[Cor.~4]{W73}, \cite[Cor.~7]{Bro74} (Theorem~\ref{thm:four_exponentials_trdeg_one}), with $\mathcal L$ replaced by $\mathcal L_u$; the $\mathcal L_u$ form was not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Restates the four exponentials theorem in transcendence degree one \cite[Cor.~4]{W73}, \cite[Cor.~7]{Bro74} (Theorem~\ref{thm:four_exponentials_trdeg_one}), with $\mathcal L$ replaced by $\mathcal L_u$; the $\mathcal L_u$ form was not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 Lemma~\ref{lem:logAlg_adjoin_circle_point_trdeg_le_one_trichotomy}: entries in $\mathcal L$ are Theorem~\ref{thm:four_exponentials_trdeg_one}; entries on a line $\Q e$ give proportional rows; entries in $\Q u+\Q\bar u$ are Lemma~\ref{lem:four_exp_barrier_of_no_quadratic_relation} at $(u,\bar u)$, since $au^{2}+bu\bar u+c\bar u^{2}=0$, times $u^{2}$, is a quadratic relation with algebraic coefficients for the transcendental $u^{2}$ (Lemma~\ref{lem:quadratic_coeffs_eq_zero_of_transcendental}).
 '''
@@ -1608,7 +1608,7 @@ Let $\mathcal L$ be the set of logarithms of algebraic numbers, the $z\in\C$ wit
 \end{itemize}
 Then $\mathcal L\subseteq\mathcal L_u$, $u\in\mathcal L_u$, $u\notin\Qbar$, $u\neq0$ and $|u|$ is algebraic, and $\mathcal L_u$ has the Theorem~D properties; for it, $\widetilde L=\widetilde{\mathcal L}+\Qbar u+\Qbar\bar u$ (Lemma~\ref{lem:mem_logAlg_adjoin_circle_point_iff}). The Roy clause is an implication, so the statement is unconditional, and $e^{u}$ is not involved.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). With $\mathcal L$ replaced by $\mathcal L_u$, each clause restates a classical theorem: Baker \cite{Bak66,Bak67}, Hermite–Lindemann \cite{Her1873,Lin1882}, Gel'fond–Schneider \cite{Gel34,Sch34}, six exponentials \cite[Ch.~II]{Lang66}, \cite{Ram68}, four exponentials in transcendence degree one \cite[Cor.~4]{W73}, \cite[Cor.~7]{Bro74}, and, as an implication, Roy's strong six exponentials theorem \cite[Corollary 2]{Roy92}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). With $\mathcal L$ replaced by $\mathcal L_u$, each clause restates a classical theorem: Baker \cite{Bak66,Bak67}, Hermite–Lindemann \cite{Her1873,Lin1882}, Gel'fond–Schneider \cite{Gel34,Sch34}, six exponentials \cite[Ch.~II]{Lang66}, \cite{Ram68}, four exponentials in transcendence degree one \cite[Cor.~4]{W73}, \cite[Cor.~7]{Bro74}, and, as an implication, Roy's strong six exponentials theorem \cite[Corollary 2]{Roy92}.'''
 sketch = '''
 $u\notin\Qbar$ as $\Qbar\subseteq F$, and $|u|^{2}=u\bar u$. Conjugation by Lemmas~\ref{lem:mem_logAlg_adjoin_circle_point_iff} and~\ref{lem:logAlg_conj_stable}; Baker, Hermite–Lindemann and Gel'fond–Schneider are Propositions~\ref{prop:logAlg_adjoin_circle_point_baker_linear_forms} and~\ref{prop:logAlg_adjoin_circle_point_hermite_lindemann_gelfond_schneider}, six and four exponentials Propositions~\ref{prop:logAlg_adjoin_circle_point_six_exponentials} and~\ref{prop:logAlg_adjoin_circle_point_four_exponentials_trdeg_one}; Roy is Theorem~\ref{thm:logAlgTilde_adjoin_circle_point_no_two_by_three_configuration}, as $\widetilde L=\widetilde{\mathcal L}+\Qbar u+\Qbar\bar u$.
 '''
@@ -1621,7 +1621,7 @@ title = 'The Theorem D properties of $\mathcal L$'
 statement = '''
 Let $\mathcal L$ be the set of logarithms of algebraic numbers, the $z\in\C$ with $e^{z}$ algebraic, and $\widetilde{\mathcal L}$ the $\Qbar$-span of $1$ and $\mathcal L$. Let $L=\operatorname{span}_{\Q}\mathcal L$, which is $\mathcal L$ (Lemma~\ref{lem:mem_logAlg_adjoin_circle_point_iff}). Then Diaz's conjecture, that $e^{u}$ is transcendental for every $u\neq0$ with $|u|$ algebraic, holds if and only if no non-zero $u\in L$ has $|u|$ algebraic; and $L$ has the Theorem~D properties of Theorem~\ref{thm:logAlg_adjoin_circle_point_theorem_D}, with $\widetilde L=\widetilde{\mathcal L}$.
 '''
-source = '''Not found in the sources read as a bundle; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). The clauses are classical theorems about $\mathcal L$: Baker \cite{Bak66,Bak67}, Hermite–Lindemann \cite{Her1873,Lin1882}, Gel'fond–Schneider \cite{Gel34,Sch34}, six exponentials \cite[Ch.~II]{Lang66}, \cite{Ram68} and four exponentials in transcendence degree one \cite[Cor.~4]{W73}, \cite[Cor.~7]{Bro74}; the Roy clause is relative, so Roy's theorem \cite[Corollary 2]{Roy92} is not needed.'''
+source = '''Not found in the sources read as a bundle; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). The clauses are classical theorems about $\mathcal L$: Baker \cite{Bak66,Bak67}, Hermite–Lindemann \cite{Her1873,Lin1882}, Gel'fond–Schneider \cite{Gel34,Sch34}, six exponentials \cite[Ch.~II]{Lang66}, \cite{Ram68} and four exponentials in transcendence degree one \cite[Cor.~4]{W73}, \cite[Cor.~7]{Bro74}; the Roy clause is relative, so Roy's theorem \cite[Corollary 2]{Roy92} is not needed.'''
 sketch = '''
 $L=\mathcal L$, so Diaz's conjecture is the contrapositive. The clauses are Lemma~\ref{lem:logAlg_conj_stable} and Theorems~\ref{thm:baker_linear_forms_in_logarithms}, \ref{thm:hermite_lindemann_holds}, \ref{thm:gelfond_schneider} (a non-rational $\beta$ would make $e^{\beta l_0}$ transcendental), \ref{thm:six_exponentials} and~\ref{thm:four_exponentials_trdeg_one}; the Roy clause holds as $\widetilde L=\widetilde{\mathcal L}$.
 '''
@@ -1634,7 +1634,7 @@ title = 'Theorem D as a barrier'
 statement = '''
 Let $\mathcal L$ be the set of logarithms of algebraic numbers, the $z\in\C$ with $e^{z}$ algebraic, and $\widetilde{\mathcal L}$ the $\Qbar$-span of $1$ and $\mathcal L$. There is a $\Q$-vector subspace $L\subseteq\C$ with $\mathcal L\subseteq L$ that has the Theorem~D properties of Theorem~\ref{thm:logAlg_adjoin_circle_point_theorem_D} and contains some $u\neq0$ with $|u|$ algebraic. So these properties, as properties of $(\mathcal L,\widetilde{\mathcal L})$, with Roy's theorem for $\widetilde{\mathcal L}$ \cite[Corollary 2]{Roy92} supplying the hypothesis of the Roy clause, do not prove Diaz's conjecture: by Proposition~\ref{prop:span_logAlg_theorem_D_properties} the conjecture says that no such $u$ lies in $\mathcal L$, and an argument from the properties alone would apply to $L$ as well. The barrier concerns membership only: $L$ comes with no exponential function, so it says nothing about arguments through the values $e^{x_iy_j}$, such as \cite{W73}, or through Roy's rank bounds for larger matrices.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}), given Theorem~\ref{thm:logAlg_adjoin_circle_point_theorem_D} and Lemma~\ref{lem:exists_circle_point_transcendental_over_logAlgTilde_closure}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}), given Theorem~\ref{thm:logAlg_adjoin_circle_point_theorem_D} and Lemma~\ref{lem:exists_circle_point_transcendental_over_logAlgTilde_closure}.'''
 sketch = '''
 Lemma~\ref{lem:exists_circle_point_transcendental_over_logAlgTilde_closure} at $\rho=1$ gives $u$ with $u\bar u=1$, transcendental over the field generated by $\widetilde{\mathcal L}$; Theorem~\ref{thm:logAlg_adjoin_circle_point_theorem_D} for $L=\mathcal L_u$.
 '''
@@ -1709,7 +1709,7 @@ title = 'The Wronskian quotient is free over $\Qbar(h)$'
 statement = '''
 Let $u\in\C\setminus\Qbar$. Let $p,q\in\Qbar[X]$ be coprime with $\max(\deg p,\deg q)=2$, $J=p'q-pq'$, $h=p(u)/q(u)$ and $w=J(u)/q(u)$. If $A,B\in\Qbar[X]$ satisfy $A(h)+B(h)w=0$, then $A=B=0$: so $1$ and $w$ are linearly independent over the field $\Qbar(h)$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $q(u)\neq0$, and $h$ is transcendental, as $p-hq$ would otherwise vanish at $u$. Lemma~\ref{lem:quadratic_pencil_wronskian_identities} at $u$, divided by $q(u)^{2}$, gives $w^{2}=\Delta(h)$ with $\Delta=d_2X^{2}+d_1X+d_0$, so $A^{2}=B^{2}\Delta$ in $\Qbar[X]$. If $B\neq0$, then $B\mid A$ and $\Delta$ is a square, so $d_1^{2}-4d_2d_0=0$; but $d_1^{2}-4d_2d_0=16\Res$, which is non-zero by Lemma~\ref{lem:quadratic_pencil_resultant_ne_zero}.
 '''
@@ -1721,7 +1721,7 @@ title = 'Pole fractions at three values are free'
 statement = '''
 Let $u\in\C\setminus\Qbar$. Let $p,q\in\Qbar[X]$ be coprime with $\max(\deg p,\deg q)=2$ and $J=p'q-pq'$. Let $\lambda_0,\lambda_1,\lambda_2\in\Qbar$ be distinct, let $(\alpha_i,\beta_i)\in\Qbar^{2}$ be non-zero for each $i$, and put $g_i=q(u)\bigl(\alpha_iq(u)+\beta_iJ(u)\bigr)/\bigl(u(p(u)-\lambda_iq(u))\bigr)$. Then $1,u,u^{-1},g_0,g_1,g_2$ are free over $\Qbar$: pole fractions at three distinct values of $\lambda$ are free modulo $\Qbar+\Qbar u+\Qbar u^{-1}$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). Step~1 of the elementary proof of Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). Step~1 of the elementary proof of Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}).'''
 sketch = '''
 Write $a+bu+cu^{-1}=R(u)/u$ with $R=c+aX+bX^{2}$, and $R=a'q+b'p+c'J$ by Lemma~\ref{lem:quadratic_pencil_wronskian_span}. Dividing a relation by $q(u)/u$ and multiplying it by $\prod_j(h-\lambda_j)$, with $h=p(u)/q(u)$, gives $A(h)+B(h)w=0$ for $w=J(u)/q(u)$, so $A=B=0$ by Lemma~\ref{lem:quadratic_ratio_wronskian_free}; at $X=\lambda_i$ only the $i$-th fraction survives, so $d_i\alpha_i=d_i\beta_i=0$ and $d_i=0$, and then $a=b=c=0$.
 '''
@@ -1733,7 +1733,7 @@ title = 'A multiplier complement'
 statement = '''
 Let $u\in\C\setminus\Qbar$. Let $W\subseteq\C$ be a $\Qbar$-space of dimension $5$ containing $1$, $u$ and $u^{-1}$. Let $p,q\in\Qbar[X]$ be coprime with $\max(\deg p,\deg q)=2$, and let $y_0,y_1,y_2\in W$ be free over $\Qbar$ with $(p(u)/q(u))y_j\in W$ for every $j$. Then there are $\lambda\in\{0,1,2\}$ and $g_1,g_2\in\C$ such that, with $k=q(u)/(p(u)-\lambda q(u))$, $W=\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar g_1+\Qbar g_2$ and $kg_1,kg_2\in W$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). Steps~1 to~3 of the elementary proof of Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). Steps~1 to~3 of the elementary proof of Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}).'''
 sketch = '''
 Step 1: as six free vectors do not fit in $W$, Lemma~\ref{lem:quadratic_ratio_pole_fractions_independent} gives some $\lambda\in\{0,1,2\}$ for which no non-zero pole fraction $g_\lambda(\alpha,\beta)=q(u)(\alpha q(u)+\beta J(u))/(u(p(u)-\lambda q(u)))$ lies in $W$. Step 2: the $Y_j=(p(u)/q(u)-\lambda)y_j$ lie in $W$, are free, and $kY_j=y_j\in W$; for $f\in V\cap(\Qbar+\Qbar u+\Qbar u^{-1})$, $V=\sum_j\Qbar Y_j$, Lemma~\ref{lem:quadratic_pencil_wronskian_span} writes $uf$ as $a'q+b'p+c'J$ at $u$, and $kf-b'q(u)/u=g_\lambda(a'+\lambda b',c')\in W$ forces $f\in\Qbar(p(u)-\lambda q(u))/u$. Step 3: so $\dim(V+\Qbar+\Qbar u+\Qbar u^{-1})\geq5$, $V+\Qbar+\Qbar u+\Qbar u^{-1}=W$, and two of the $Y_j$ serve as $g_1,g_2$.
 '''
@@ -1745,7 +1745,7 @@ title = 'Multiplication by $k$ modulo $\Qbar+\Qbar u+\Qbar u^{-1}$'
 statement = '''
 Let $u\in\C\setminus\Qbar$. Let $k,g_0,g_1\in\C$ with $kg_j\in\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar g_0+\Qbar g_1$ for $j=0,1$. Then there are a $2\times2$ matrix $T$ over $\Qbar$ and $R_0,R_1\in\Qbar[X]$ of degree at most $2$ with $kg_j=R_j(u)/u+T_{0j}g_0+T_{1j}g_1$ for $j=0,1$. As the $R(u)/u$ with $\deg R\leq2$ are the elements of $\Qbar+\Qbar u+\Qbar u^{-1}$, $T$ is a matrix of multiplication by $k$ modulo $\Qbar+\Qbar u+\Qbar u^{-1}$; no dimension is assumed, so $T$ need not be unique.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). Part of Step~4 of the elementary proof of Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). Part of Step~4 of the elementary proof of Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}).'''
 sketch = '''
 Write $kg_j=a_j+b_ju+c_ju^{-1}+d_jg_0+e_jg_1$ and take $T_{0j}=d_j$, $T_{1j}=e_j$ and $R_j=b_jX^{2}+a_jX+c_j$; $u\neq0$ as $u\notin\Qbar$.
 '''
@@ -1762,7 +1762,7 @@ Let $u\in\C\setminus\Qbar$. Let $P,Q\in\Qbar[X]$ be coprime with $\max(\deg P,\d
 \item[(iii)] the cyclic shape: for some $c\in\Qbar$ and $R_0,R_1\in\Qbar[X]$ of degree at most $2$, $S=\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar f_1+\Qbar f_2$ with $f_1=Q(u)R_0(u)/(uP_c)$ and $f_2=Q(u)\bigl(Q(u)R_0(u)+P_cR_1(u)\bigr)/(uP_c^{2})$.
 \end{enumerate}
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). Step~4 of the elementary proof of Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). Step~4 of the elementary proof of Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}).'''
 sketch = '''
 Lemma~\ref{lem:quadratic_complement_multiplication_matrix} gives $T$ and $R_0,R_1$ for $k=P(u)/Q(u)$; with $G(x)=x_0g_0+x_1g_1$ and $H(x)=x_0R_0+x_1R_1$, $Tx=cx+y$ gives $G(x)=Q(u)\bigl(H(x)(u)+uG(y)\bigr)/(uP_c)$. Apply Lemma~\ref{lem:qbar_matrix_fin_two_eigen_or_jordan} to $T$: an eigenbasis gives the two-orbit shape and a Jordan pair the cyclic one, with the same span; if $T=cI$, multiplication by $k-c=P_c/Q(u)$ maps $g_0,g_1,Q(u)/u$ onto a basis of $\Qbar+\Qbar u+\Qbar u^{-1}$, so $Q(u)R(u)/(uP_c)\in\Qbar g_0+\Qbar g_1+\Qbar Q(u)/u$ for every $R$ of degree at most $2$.
 '''
@@ -1785,7 +1785,7 @@ Then $W$ satisfies one of the following:
 \item[(D2b)] the cyclic form: for some such $P',Q',S_1,S_2$, $W=\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar g_1+\Qbar g_2$ with $g_1=Q'(u)S_1(u)/(uP'(u))$ and $g_2=Q'(u)\bigl(Q'(u)S_1(u)+P'(u)S_2(u)\bigr)/(uP'(u)^{2})$.
 \end{enumerate}
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). Step~5 of the elementary proof of Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). Step~5 of the elementary proof of Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}).'''
 sketch = '''
 Lemma~\ref{lem:coprime_pencil_mobius} keeps $(P-cQ,Q)$ and, for $c_1\neq c_2$, $(P-c_1Q,P-c_2Q)$ coprime of maximal degree $2$. Scalar: $t=(u^{-1},1,Q(u)/(uP_c))$ and $ut$ lie in $W$ (take $R=1$ and $R=X$), and $t$ is free, as a relation times $uP_c$ is $(a+bX)(P-cQ)+eQ=0$ at the transcendental $u$; this is (D1). Two-orbit: $P'=P-c_1Q$, $Q'=P-c_2Q$, $S_1=R_1/(c_1-c_2)$ and $S_2=-R_2/(c_1-c_2)$ change the two generators by $S_1(u)/u$ and $S_2(u)/u$, which lie in $\Qbar+\Qbar u+\Qbar u^{-1}$; this is (D2a). Cyclic: $P'=P-cQ$, $Q'=Q$, $S_1=R_0$ and $S_2=R_1$ give (D2b).
 '''
@@ -1804,7 +1804,7 @@ Let $u\in\C\setminus\Qbar$. Let $W\subseteq\C$ be a $\Qbar$-space of dimension $
 \end{enumerate}
 $W$ is not assumed to consist of rational functions of $u$; in cases (D2a) and (D2b) the conclusion shows that it does.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). The statement is Theorem~2 of the mission's research notes (round R12), with the normal forms of its Q1.3, which become (D2a) and (D2b) after a change of coordinate, proved there with rank-two vector bundles on $\mathbb P^{1}$; the proof here is elementary. The step from a configuration spanning four dimensions to a progression is \cite[Lemma 4]{BSZ17}. In the language of scrolls, a $2\times3$ configuration in $W$ puts the curve that $W$ defines on a rational normal scroll of degree $3$, possibly a cone \cite[Lemma 2.1]{EH87}, \cite[\S6C]{Eis05}. These sources and the textbook account \cite[Ch.~2]{Rei97} print that dictionary and the ingredients of the bundle proof, but not the three types (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). The statement is Theorem~2 of the mission's research notes (round R12), with the normal forms of its Q1.3, which become (D2a) and (D2b) after a change of coordinate, proved there with rank-two vector bundles on $\mathbb P^{1}$; the proof here is elementary. The step from a configuration spanning four dimensions to a progression is \cite[Lemma 4]{BSZ17}. In the language of scrolls, a $2\times3$ configuration in $W$ puts the curve that $W$ defines on a rational normal scroll of degree $3$, possibly a cone \cite[Lemma 2.1]{EH87}, \cite[\S6C]{Eis05}. These sources and the textbook account \cite[Ch.~2]{Rei97} print that dictionary and the ingredients of the bundle proof, but not the three types (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $x_0\neq0$, and $q(u)\neq0$ by a Bézout identity, so $x_1=hx_0$ with $h=p(u)/q(u)$, and $y'=x_0y$ is free with $y'_j,hy'_j\in W$. Proposition~\ref{prop:degree_two_configuration_multiplier_complement} gives $\lambda\in\{0,1,2\}$ and $W=\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar g_1+\Qbar g_2$ with $kg_1,kg_2\in W$, $k=q(u)/(p(u)-\lambda q(u))$; the pencil $P=q$, $Q=p-\lambda q$ is coprime of maximal degree $2$ by Lemma~\ref{lem:coprime_pencil_mobius}, and $k=P(u)/Q(u)$. Proposition~\ref{prop:quadratic_complement_eigen_forms} with $S=W$ gives the scalar, two-orbit or cyclic shape, and Lemma~\ref{lem:quadratic_eigen_forms_canonical} turns it into (D1), (D2a) or (D2b).
 '''
@@ -1816,7 +1816,7 @@ title = 'The two-orbit spaces carry a configuration'
 statement = '''
 Let $u\in\C\setminus\Qbar$. Let $P,Q,R_1,R_2\in\Qbar[X]$ with $\max(\deg P,\deg Q)=2$ and $\deg R_1,\deg R_2\leq2$, and suppose that $W=\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar g_1+\Qbar g_2$, with $g_1=Q(u)R_1(u)/(uP(u))$ and $g_2=P(u)R_2(u)/(uQ(u))$, has dimension $5$. Then $x_0=1$, $x_1=P(u)/Q(u)$ are free over $\Qbar$, so are $y_0=Q(u)/u$, $y_1=R_2(u)/u$, $y_2=g_1$, and $x_iy_j\in W$ for all $i,j$. So every five-dimensional space of the form (D2a) carries a $2\times3$ configuration with ratio $P(u)/Q(u)$; $P$ and $Q$ need not be coprime.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). The space is the two-orbit normal form of the mission's research notes (round R12, Q1.3), there in the coordinate $h-c$. The configuration is the easy direction; the classification is Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). The space is the two-orbit normal form of the mission's research notes (round R12, Q1.3), there in the coordinate $h-c$. The configuration is the easy direction; the classification is Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}).'''
 sketch = '''
 The five generators are free, so $P(u),Q(u)\neq0$, and $R(u)/u\in\Qbar+\Qbar u+\Qbar u^{-1}$ when $\deg R\leq2$. The products are $Q/u$, $R_2/u$, $g_1$ and $P/u$, $g_2$, $R_1/u$ (values at $u$). $x$ is free, as $a+bP/Q=0$ times $R_2/u$ gives $aR_2/u+bg_2=0$; so is $y$, as a relation has no $g_1$ term and, times $P/Q$, gives $(aP+cR_1)/u+bg_2=0$. Only $u\neq0$ is used.
 '''
@@ -1828,7 +1828,7 @@ title = 'The cyclic spaces carry a configuration'
 statement = '''
 Let $u\in\C\setminus\Qbar$. Let $P,Q,R_1,R_2\in\Qbar[X]$ with $\max(\deg P,\deg Q)=2$ and $\deg R_1,\deg R_2\leq2$, put $g_1=Q(u)R_1(u)/(uP(u))$ and $g_2=Q(u)\bigl(Q(u)R_1(u)+P(u)R_2(u)\bigr)/(uP(u)^{2})$, and suppose that $W=\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar g_1+\Qbar g_2$ has dimension $5$. Then $x_0=1$, $x_1=P(u)/Q(u)$ are free over $\Qbar$, so are $y_0=Q(u)/u$, $y_1=g_1$, $y_2=g_2$, and $x_iy_j\in W$ for all $i,j$. So every five-dimensional space of the form (D2b) carries a $2\times3$ configuration with ratio $P(u)/Q(u)$; $P$ and $Q$ need not be coprime.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). The space is the cyclic normal form of the mission's research notes (round R12, Q1.3), there in the coordinate $h-c$. The configuration is the easy direction; the classification is Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). The space is the cyclic normal form of the mission's research notes (round R12, Q1.3), there in the coordinate $h-c$. The configuration is the easy direction; the classification is Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}).'''
 sketch = '''
 The five generators are free, so $P(u),Q(u)\neq0$, and $R(u)/u\in\Qbar+\Qbar u+\Qbar u^{-1}$ when $\deg R\leq2$. The products are $Q/u$, $g_1$, $g_2$ and $P/u$, $R_1/u$, $g_1+R_2/u$ (values at $u$). $x$ is free, as $a+bP/Q=0$ times $g_2$ gives $bR_2/u+bg_1+ag_2=0$; so is $y$, as $aQ(u)/u+bg_1+cg_2=0$ forces $b=c=0$. Only $u\neq0$ is used.
 '''
@@ -1840,7 +1840,7 @@ title = 'The ratio of a configuration of rational functions'
 statement = '''
 Let $u\in\C\setminus\Qbar$. Let $W$ be a $\Qbar$-subspace of $\C$ contained in $\Qbar(u)$, the field generated by $\Qbar$ and $u$, and let $x_0,x_1\in\C$ be free over $\Qbar$, and $y_0,y_1,y_2\in\C$ too, with all six products $x_iy_j$ in $W$. Then there are coprime $p,q\in\Qbar[X]$ with $\max(\deg p,\deg q)\geq1$ and $x_1q(u)=x_0p(u)$: the ratio $x_1/x_0$ is $p(u)/q(u)$ in lowest terms, and it is not algebraic.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $x_1/x_0=(x_1y_0)/(x_0y_0)$ lies in $\Qbar(u)$, so it is $r(u)/s(u)$; divide $r$ and $s$ by their gcd, whose value at the transcendental $u$ is non-zero. Constant $p,q$ would give a relation between $x_0$ and $x_1$.
 '''
@@ -1852,7 +1852,7 @@ title = 'A ratio of degree one'
 statement = '''
 Let $u\in\C\setminus\Qbar$. Let $W\subseteq\C$ be a $\Qbar$-space, let $x_0,x_1\in\C$ be free over $\Qbar$, and $y_0,y_1,y_2\in\C$ too, with all six products $x_iy_j$ in $W$, and let $p,q\in\Qbar[X]$ be coprime with $\max(\deg p,\deg q)=1$ and $x_1q(u)=x_0p(u)$. Then there are $y'_0,y'_1,y'_2\in W$, free over $\Qbar$, with $uy'_0,uy'_1,uy'_2\in W$: so $(1,u)\otimes y'$ is a configuration in $W$, with ratio $u$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 With $p=aX+b$ and $q=cX+d$: $q(u)\neq0$, and $\Delta=ad-bc\neq0$ by the freeness of $x$ and the degree. Put $y'_j=x_0y_j/q(u)$; then $\Delta y'_j=ax_0y_j-cx_1y_j$ and $\Delta uy'_j=dx_1y_j-bx_0y_j$ lie in $W$.
 '''
@@ -1871,7 +1871,7 @@ Let $u\in\C\setminus\Qbar$. Let $W\subseteq\C$ be a $\Qbar$-space of dimension $
 \end{enumerate}
 It is the form of Theorem~F (Theorem~\ref{thm:rational_conj_hull_two_by_three_configuration_iff}) that does not use complex conjugation.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}): the ``only if'' half, the classification. In the language of scrolls, the configurations put the curve that $W$ defines on a cubic scroll \cite[Lemma 2.1]{EH87}, \cite[\S6C]{Eis05}; the classification of such $W$ is not there. The configurations of the ``if'' half give, at a candidate, exclusions that are substitutions in Roy's strong six exponentials theorem \cite[Corollary 2]{Roy92}. Applied to the conjugation hulls of rational $z$, with Lemma~\ref{lem:rational_conj_hull_le_adjoin}, it gives the five-dimensional case of Theorem~F (Theorem~\ref{thm:rational_conj_hull_two_by_three_configuration_iff}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}): the ``only if'' half, the classification. In the language of scrolls, the configurations put the curve that $W$ defines on a cubic scroll \cite[Lemma 2.1]{EH87}, \cite[\S6C]{Eis05}; the classification of such $W$ is not there. The configurations of the ``if'' half give, at a candidate, exclusions that are substitutions in Roy's strong six exponentials theorem \cite[Corollary 2]{Roy92}. Applied to the conjugation hulls of rational $z$, with Lemma~\ref{lem:rational_conj_hull_le_adjoin}, it gives the five-dimensional case of Theorem~F (Theorem~\ref{thm:rational_conj_hull_two_by_three_configuration_iff}).'''
 sketch = '''
 Only if: Lemma~\ref{lem:rational_space_configuration_coprime_ratio} gives the ratio $p(u)/q(u)$ in lowest terms, of degree at most $2$ by Lemma~\ref{lem:two_by_three_configuration_ratio_degree_le_two}; degree $1$ gives (D1) by Lemma~\ref{lem:mobius_ratio_configuration_u_multiplier_triple}, and degree $2$ gives (D1), (D2a) or (D2b) by Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}). If: under (D1), $(1,u)\otimes t$ is a configuration; under (D2a) or (D2b), Propositions~\ref{prop:quadratic_two_orbit_space_carries_two_by_three_configuration} and~\ref{prop:quadratic_cyclic_space_carries_two_by_three_configuration} give $(1,P'(u)/Q'(u))\otimes y$.
 '''
@@ -1883,7 +1883,7 @@ title = 'Conjugation hulls of rational functions are rational'
 statement = '''
 Let $u\in\C\setminus\Qbar$. Suppose $u\bar u$ is algebraic, let $z\in\Qbar(u)$, and let $W_z=\Qbar+\Qbar u+\Qbar\bar u+\Qbar z+\Qbar\bar z$. Then $u^{-1}\in W_z$ and $W_z\subseteq\Qbar(u)$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 $\rho=u\bar u$ is algebraic and non-zero, so $u^{-1}=\rho^{-1}\bar u$ and $\bar u=\rho u^{-1}\in\Qbar(u)$. Conjugation maps $\Qbar$ to itself and $u$ into $\Qbar(u)$, so it maps $\Qbar(u)$ into itself, and $\bar z\in\Qbar(u)$. Of $u\notin\Qbar$ only $u\neq0$ is used.
 '''
@@ -1895,7 +1895,7 @@ title = 'Four-dimensional conjugation hulls'
 statement = '''
 Let $u\in\C\setminus\Qbar$. Suppose $u\bar u$ is algebraic, let $z\in\C$, and suppose that $W_z=\Qbar+\Qbar u+\Qbar\bar u+\Qbar z+\Qbar\bar z$ has dimension $4$. Then $W_z$ carries a $2\times3$ configuration ($x_0,x_1$ free over $\Qbar$, $y_0,y_1,y_2$ free over $\Qbar$, all six $x_iy_j$ in $W_z$) if and only if $z\in\Qbar+\Qbar u+\Qbar\bar u+\Qbar(u-a)^{-1}$ for some $a\in\Qbar$ with $a\bar a=u\bar u$. Then $W_z=\Qbar+\Qbar u+\Qbar\bar u+\Qbar(u-a)^{-1}$, with $a$ on the circle $|a|=|u|$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}), given Theorem~B (Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff}) and the conjugation stability of the hull. The configuration is printed: rescaled, it is \cite[Théorème 7(1)]{Dia07} at $v=1/(u-a)$, and at a candidate the exclusion of $1/(u-a)$ is \cite[Corollaire 5(4)]{Dia07}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}), given Theorem~B (Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff}) and the conjugation stability of the hull. The configuration is printed: rescaled, it is \cite[Théorème 7(1)]{Dia07} at $v=1/(u-a)$, and at a candidate the exclusion of $1/(u-a)$ is \cite[Corollaire 5(4)]{Dia07}.'''
 sketch = '''
 Put $H_0=\Qbar+\Qbar u+\Qbar\bar u$, of dimension $3$. As $\dim W_z=4$, $z\notin H_0$ and $\bar z\in H_0+\Qbar z$, so $W_z=H_0+\Qbar z$ and Theorem~B (Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff}) applies. If: $a\bar a=u\bar u\neq0$ gives $a\neq0$, and Theorem~B's third alternative. Only if: Theorem~B gives $W_z=H_0+\Qbar w$ with $w=u^{2}$, $\bar u^{2}$ or $(u-a)^{-1}$, $a\neq0$, and $\bar w\in W_z$. For $w=u^{2}$ or $\bar u^{2}$ this makes $u$ algebraic; for $w=(u-a)^{-1}$ it puts $(u-b)^{-1}$, $b=u\bar u/\bar a$, in $H_0+\Qbar w$, and clearing denominators and evaluating at $b$ gives $b=a$, that is $a\bar a=u\bar u$.
 '''
@@ -1914,7 +1914,7 @@ Let $u\in\C\setminus\Qbar$. Suppose $u\bar u$ is algebraic, let $z\in\Qbar(u)$, 
 \end{enumerate}
 Since $\bar u=(u\bar u)u^{-1}$, the polynomials $z$ in $u$ and $\bar u$ of Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff} (Theorem~E) are among these.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}): the ``only if'' half, the classification. Theorem~F asks the question of Theorem~E (Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}) for every $z$ rational in $u$, and builds on Theorem~B (Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff}), which holds for every complex $z$. For $z$ a polynomial in $u$ and $\bar u$ with a five-dimensional hull, its answer gives back the classes (P), (Q) and (R) of Theorem~E (Corollary~\ref{cor:laurent_conj_hull_configuration_shape_iff_class}, with the explicit maps of Lemmas~\ref{lem:laurent_polynomial_class_conj_hull_two_orbit_form}, \ref{lem:laurent_involution_class_space_cyclic_form} and~\ref{lem:laurent_real_pencil_class_space_u_multiplier_triple}); as that proof goes through Theorem~E, the explicit criteria of Corollaries~\ref{cor:laurent_conj_hull_large_exponent_configuration_iff_real_pencil_class} and~\ref{cor:cubic_window_conj_hull_two_by_three_configuration_iff_criterion} still do not follow from Theorem~F. Special cases of the ``if'' half are printed: in dimension $4$ the configuration is \cite[Théorème 7(1)]{Dia07} at $v=1/(u-a)$, with the exclusion at a candidate in \cite[Corollaire 5(4)]{Dia07}; for polynomials of degree $2$ and $3$ in $u$ it is \cite[Théorème 7(1)]{Dia07}; class (Q) of Theorem~E is a substitution in \cite[Théorème 2]{Dia04} and \cite[Théorème 4(1)]{Dia07}. At a candidate, its configurations give exclusions that are substitutions in Roy's strong six exponentials theorem \cite[Corollary 2]{Roy92}; Corollary~\ref{cor:candidate_rational_conj_hull_criterion_not_mem_logAlgTilde} states them.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}): the ``only if'' half, the classification. Theorem~F asks the question of Theorem~E (Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}) for every $z$ rational in $u$, and builds on Theorem~B (Theorem~\ref{thm:circle_point_extension_two_by_three_configuration_iff}), which holds for every complex $z$. For $z$ a polynomial in $u$ and $\bar u$ with a five-dimensional hull, its answer gives back the classes (P), (Q) and (R) of Theorem~E (Corollary~\ref{cor:laurent_conj_hull_configuration_shape_iff_class}, with the explicit maps of Lemmas~\ref{lem:laurent_polynomial_class_conj_hull_two_orbit_form}, \ref{lem:laurent_involution_class_space_cyclic_form} and~\ref{lem:laurent_real_pencil_class_space_u_multiplier_triple}); as that proof goes through Theorem~E, the explicit criteria of Corollaries~\ref{cor:laurent_conj_hull_large_exponent_configuration_iff_real_pencil_class} and~\ref{cor:cubic_window_conj_hull_two_by_three_configuration_iff_criterion} still do not follow from Theorem~F. Special cases of the ``if'' half are printed: in dimension $4$ the configuration is \cite[Théorème 7(1)]{Dia07} at $v=1/(u-a)$, with the exclusion at a candidate in \cite[Corollaire 5(4)]{Dia07}; for polynomials of degree $2$ and $3$ in $u$ it is \cite[Théorème 7(1)]{Dia07}; class (Q) of Theorem~E is a substitution in \cite[Théorème 2]{Dia04} and \cite[Théorème 4(1)]{Dia07}. At a candidate, its configurations give exclusions that are substitutions in Roy's strong six exponentials theorem \cite[Corollary 2]{Roy92}; Corollary~\ref{cor:candidate_rational_conj_hull_criterion_not_mem_logAlgTilde} states them.'''
 sketch = '''
 $\dim W_z\in\{3,4,5\}$, as $\Qbar+\Qbar u+\Qbar\bar u$ has dimension $3$. In dimension $3$ there is no configuration, by Corollary~\ref{cor:circle_point_config_card_le_four} ($2+3>4$); dimension $4$ is Proposition~\ref{prop:conj_hull_finrank_four_two_by_three_configuration_iff}; in dimension $5$, Lemma~\ref{lem:rational_conj_hull_le_adjoin} puts $u^{-1}$ in $W_z\subseteq\Qbar(u)$, and Theorem~\ref{thm:rational_space_two_by_three_configuration_iff} applies to $W=W_z$.
 '''
@@ -1926,7 +1926,7 @@ title = 'Three $u$-multipliers'
 statement = '''
 Let $u\in\C\setminus\Qbar$. Let $W\subseteq\C$ be a $\Qbar$-space of dimension $5$ containing $1$, $u$ and $u^{-1}$. Then there are $t_0,t_1,t_2\in W$, free over $\Qbar$, with $ut_0,ut_1,ut_2\in W$ (condition (D1)) if and only if $u^{2}\in W$, or $u^{-2}\in W$, or $(u-a)^{-1}\in W$ for some $a\in\Qbar$ with $a\neq0$, or $W=\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar g+\Qbar ug$ for some $g\in\C$ with $1,u,u^{-1},g,ug$ free. The alternatives before the last say that $W$ is visible: it contains $u^{2}$, $u^{-2}$ or $(u-a)^{-1}$, the elements of Theorem~B (when $u\bar u$ is algebraic, $u^{-2}$ is an algebraic multiple of $\bar u^{2}$); the last is a degree-one space.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).'''
 sketch = '''
 If every $t_j$ lies in $\Qbar+\Qbar u+\Qbar u^{-1}$, which has dimension $3$, then $u\in\sum_j\Qbar t_j$ and $u^{2}\in W$. Otherwise take $g=t_j\notin\Qbar+\Qbar u+\Qbar u^{-1}$: if $(u-c)g\in\Qbar+\Qbar u+\Qbar u^{-1}$ for some $c\in\Qbar$, then $u^{-2}\in W$ (for $c=0$) or $(u-c)^{-1}\in W$ (for $c\neq0$); if not, $1,u,u^{-1},g,ug$ are free and span $W$. Conversely take $t=(1,u,u^{-1})$, $(1,u^{-1},u^{-2})$, $(1,u^{-1},(u-a)^{-1})$, as $u(u-a)^{-1}=1+a(u-a)^{-1}$, or $(1,u^{-1},g)$.
 '''
@@ -1939,7 +1939,7 @@ title = 'Conjugation-stable spaces with three $u$-multipliers'
 statement = '''
 Let $u\in\C\setminus\Qbar$. Let $s\in\Qbar$ be real with $s^{2}=u\bar u$. Let $W\subseteq\C$ be a $\Qbar$-space of dimension $5$ containing $1$, $u$ and $u^{-1}$. Suppose $W$ is stable under complex conjugation and satisfies (D1): there are $t_0,t_1,t_2\in W$, free over $\Qbar$, with $ut_0,ut_1,ut_2\in W$. Then $W$ contains $u^{2}$, $\bar u^{2}$ or some $(u-a)^{-1}$ with $a\in\Qbar$, $a\neq0$, or $W=\Qbar+\Qbar u+\Qbar\bar u+\Qbar f+\Qbar f/(s+\lambda u)$ for some $\lambda\in\Qbar$ with $\lambda\bar\lambda=1$ and some real $f\in\C$: a real pencil space $W(\lambda,f)$ of Proposition~\ref{prop:conj_stable_real_pencil_space_carries_two_by_three_configuration}.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}), given Theorem~\ref{thm:conj_equivariant_degree_one_space_eq_real_pencil_space}. It is the conjugation-stable refinement of the degree-one case in the mission's research notes (round R10).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}), given Theorem~\ref{thm:conj_equivariant_degree_one_space_eq_real_pencil_space}. It is the conjugation-stable refinement of the degree-one case in the mission's research notes (round R10).'''
 sketch = '''
 As $\bar u=s^{2}u^{-1}$, $u^{-2}\in W$ if and only if $\bar u^{2}\in W$. If $W$ is not visible, Proposition~\ref{prop:degree_one_multiplier_space_visible_or_degree_one_space} gives $W=\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar g+\Qbar ug$ with these five free. Then $Z=\{h\in W:uh\in W\}$ is $\Qbar+\Qbar u^{-1}+\Qbar g$, since an eigenvector of $u$ on $W/(\Qbar+\Qbar u+\Qbar u^{-1})$, whose eigenvalue is a root of a quadratic over $\Qbar$, would put $u^{-2}$ or some $(u-c)^{-1}$ in $W$; and $u^{-1}\bar g=s^{-2}\,\overline{ug}$ lies in $Z$, so $\bar g\in\Qbar+\Qbar u+\Qbar ug$. Then $1,u,\bar u,g,ug$ are free and span $W$, and Theorem~\ref{thm:conj_equivariant_degree_one_space_eq_real_pencil_space} gives $\lambda$ and $f$.
 '''
@@ -1954,7 +1954,7 @@ title = 'Class (P) is a two-orbit space'
 statement = '''
 Let $u\in\C\setminus\Qbar$. Let $s\in\Qbar$ with $s^{2}=u\bar u$, and put $v=u/s$. Let $k\geq0$, let $c_j\in\C$ for $j\in\Z$ be arbitrary, and put $z=\sum_{j=-k}^{k}c_jv^{j}$ and $W=\Qbar+\Qbar u+\Qbar\bar u+\Qbar z+\Qbar\bar z$. Let $\alpha,\beta\in\Qbar$, not both zero, with $\alpha u^{2}+\beta u^{3}\in W$ (class (P) of Theorem~E, Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}). Then there are $P',Q',S_1,S_2\in\Qbar[X]$ with $P'(u)=u^{2}$, $Q'(u)=1$, $S_1(u)=\bar\beta s^{6}+\bar\alpha s^{4}u$ and $S_2(u)=\alpha u+\beta u^{2}$, such that $P',Q'$ are coprime, $\max(\deg P',\deg Q')=2$, $\deg S_1,\deg S_2\leq2$, and $W=\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar g_1+\Qbar g_2$ with $g_1=Q'(u)S_1(u)/(uP'(u))$ and $g_2=P'(u)S_2(u)/(uQ'(u))$. So $W$ has the two-orbit shape (D2a) of Theorem~F (Theorem~\ref{thm:rational_conj_hull_two_by_three_configuration_iff}) for the pencil $(X^{2},1)$, and $W=\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar\bar w+\Qbar w$ for $w=\alpha u^{2}+\beta u^{3}$. No dimension is assumed, and the $c_j$ need not be algebraic.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). It writes class (P) of Theorem~E in the coordinates of Theorem~F (Theorem~\ref{thm:rational_conj_hull_two_by_three_configuration_iff}). The configuration of class (P) is printed: \cite[Théorème 7(1)]{Dia07}, already in \cite[Théorème 2]{Dia04}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). It writes class (P) of Theorem~E in the coordinates of Theorem~F (Theorem~\ref{thm:rational_conj_hull_two_by_three_configuration_iff}). The configuration of class (P) is printed: \cite[Théorème 7(1)]{Dia07}, already in \cite[Théorème 2]{Dia04}.'''
 sketch = '''
 As $u\neq0$ and $s^{2}=u\bar u$, $s\neq0$ and $\bar u=s^{2}/u$, so $\bar w=(\bar\beta s^{6}+\bar\alpha s^{4}u)/u^{3}$; with $P'=X^{2}$, $Q'=1$, $S_1=\bar\beta s^{6}+\bar\alpha s^{4}X$ and $S_2=\alpha X+\beta X^{2}$, whose coefficients are algebraic, the two generators are $g_1=\bar w$ and $g_2=w$. The five numbers $1,u,u^{-1},\bar w,w$ lie in $W$: $u^{-1}=s^{-2}\bar u$, and $W$ is stable under conjugation, which permutes its generators. They are free: a relation times $u^{3}$ is a polynomial of degree at most $6$ in the transcendental $u$, with coefficients $x_3\bar\beta s^{6},x_3\bar\alpha s^{4},x_2,x_0,x_1,x_4\alpha,x_4\beta$. As $W$ is spanned by five numbers, the inclusion is an equality.
 '''
@@ -1969,7 +1969,7 @@ Let $u\in\C\setminus\Qbar$. Let $s\in\Qbar$ with $s^{2}=u\bar u$, and put $v=u/s
 \[\Qbar+\Qbar u+\Qbar\bar u+\Qbar(\bar v^{2}+ev^{2})+\Qbar(\beta\bar v^{3}+\zeta v^{2}+ev^{3})=\Qbar+\Qbar u+\Qbar u^{-1}+\Qbar g_1+\Qbar g_2\]
 with $g_1=Q'(u)S_1(u)/(uP'(u))$ and $g_2=Q'(u)\bigl(Q'(u)S_1(u)+P'(u)S_2(u)\bigr)/(uP'(u)^{2})$. The left side is the space of class (Q) of Theorem~E (Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}), which asks in addition $e\bar e=\beta\bar\beta=1$ and $\zeta=-\beta e^{2}\bar\zeta$; the identity needs none of these, and no dimension. So every hull of class (Q) has the cyclic shape (D2b) of Theorem~F (Theorem~\ref{thm:rational_conj_hull_two_by_three_configuration_iff}) for the pencil $(sX,X^{2}+\beta s^{2})$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). An identity of spans that writes class (Q) of Theorem~E in the coordinates of Theorem~F. The ratio $Q'(u)/P'(u)=(u+\beta\bar u)/s$ of the pencil is that of the configuration of class (Q), which is printed: the proof of \cite[Théorème 2]{Dia04}, at $x=(1,(u+\beta\bar u)/s)$; also \cite[Théorème 4(1)]{Dia07}.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). An identity of spans that writes class (Q) of Theorem~E in the coordinates of Theorem~F. The ratio $Q'(u)/P'(u)=(u+\beta\bar u)/s$ of the pencil is that of the configuration of class (Q), which is printed: the proof of \cite[Théorème 2]{Dia04}, at $x=(1,(u+\beta\bar u)/s)$; also \cite[Théorème 4(1)]{Dia07}.'''
 sketch = '''
 $s$ is real and non-zero, as $s^{2}=|u|^{2}>0$, so $\bar u=s^{2}/u$ and $\bar v=s/u$. The pencil is coprime by the Bézout identity $-(\beta s^{3})^{-1}X\cdot P'+(\beta s^{2})^{-1}Q'=1$. With $n_0=\bar v^{2}+ev^{2}$ and $n_1=\beta\bar v^{3}+\zeta v^{2}+ev^{3}$, two exact identities hold: $g_1-n_0=\beta e+\beta^{-1}$ and $g_2-n_1=\beta\zeta+((2\beta e+\beta^{-1})/s)u+((\beta^{2}e+2)/s)\bar u$. Both differences lie in $\Qbar+\Qbar u+\Qbar\bar u=\Qbar+\Qbar u+\Qbar u^{-1}$, so each generator of either side is an explicit combination of those of the other.
 '''
@@ -1982,7 +1982,7 @@ title = 'Class (R) has three $u$-multipliers'
 statement = '''
 Let $u\in\C\setminus\Qbar$. Let $s\in\Qbar$ with $s^{2}=u\bar u$, and put $v=u/s$. Let $\kappa\in\Qbar$ with $\kappa\bar\kappa=1$ and $G\in\Qbar[X]$ with $\deg G\geq1$, and put $g=G(v)+\kappa\,\overline{vG(v)}$ and $W=\Qbar+\Qbar u+\Qbar\bar u+\Qbar g+\Qbar\bar g$. Then $u^{-1},1,g$ are free over $\Qbar$, and $t=(u^{-1},1,g)$ has $t_j\in W$ and $ut_j\in W$ for $j=0,1,2$. So $W$ has the shape (D1) of Theorem~F (Theorem~\ref{thm:rational_conj_hull_two_by_three_configuration_iff}); class (R) of Theorem~E (Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}) asks in addition $G(0)=0$ and $\deg G\geq2$, so every hull of class (R) has shape (D1).
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). A change of coordinates in Lemma~\ref{lem:laurent_real_pencil_normal_form_carries_two_by_three_configuration}, which gives the configuration of class (R) with the triple $(\bar v,1,g)$. The real pencil spaces are the project's (Proposition~\ref{prop:conj_stable_real_pencil_space_carries_two_by_three_configuration}).'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). A change of coordinates in Lemma~\ref{lem:laurent_real_pencil_normal_form_carries_two_by_three_configuration}, which gives the configuration of class (R) with the triple $(\bar v,1,g)$. The real pencil spaces are the project's (Proposition~\ref{prop:conj_stable_real_pencil_space_carries_two_by_three_configuration}).'''
 sketch = '''
 $s$ is real and non-zero, so $v\bar v=1$, $v\notin\Qbar$ and $u^{-1}=s^{-1}\bar v$. Lemma~\ref{lem:laurent_real_pencil_normal_form_carries_two_by_three_configuration} makes $\bar v,1,g$ free, and rescaling $\bar v$ by $s^{-1}\in\Qbar$ keeps them free. The numbers $u^{-1}=s^{-2}\bar u$, $1$ and $g$ lie in $W$; $u\cdot u^{-1}=1$ and $u\cdot1=u$; and $vg=vG(v)+\kappa v\bar v\,\overline{G(v)}=\kappa\bar g$, as $v\bar v=\kappa\bar\kappa=1$, so $ug=s\kappa\bar g\in W$.
 '''
@@ -2007,7 +2007,7 @@ if and only if it is in one of the classes of Theorem~E (Theorem~\ref{thm:lauren
 \end{enumerate}
 Both theorems say when $W$ carries a $2\times3$ configuration; for Laurent $z$ their criteria agree. The explicit maps are Lemmas~\ref{lem:laurent_polynomial_class_conj_hull_two_orbit_form}, \ref{lem:laurent_involution_class_space_cyclic_form} and~\ref{lem:laurent_real_pencil_class_space_u_multiplier_triple}: (P) to (D2a), (Q) to (D2b), and (R) to (D1).
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). A corollary of two equivalences, Theorem~E (Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}) and Theorem~F (Theorem~\ref{thm:rational_conj_hull_two_by_three_configuration_iff}), which both say when the hull carries a $2\times3$ configuration; Theorem~F asks Theorem~E's question for every $z$ rational in $u$. That their criteria agree on Laurent hulls was earlier checked by exact computation only; here it is proved. The proof goes through Theorem~E: it does not derive Theorem~E from Theorem~F, and the explicit criteria of Corollaries~\ref{cor:laurent_conj_hull_large_exponent_configuration_iff_real_pencil_class} and~\ref{cor:cubic_window_conj_hull_two_by_three_configuration_iff_criterion} still do not follow from Theorem~F.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). A corollary of two equivalences, Theorem~E (Theorem~\ref{thm:laurent_conj_hull_two_by_three_configuration_iff}) and Theorem~F (Theorem~\ref{thm:rational_conj_hull_two_by_three_configuration_iff}), which both say when the hull carries a $2\times3$ configuration; Theorem~F asks Theorem~E's question for every $z$ rational in $u$. That their criteria agree on Laurent hulls was earlier checked by exact computation only; here it is proved. The proof goes through Theorem~E: it does not derive Theorem~E from Theorem~F, and the explicit criteria of Corollaries~\ref{cor:laurent_conj_hull_large_exponent_configuration_iff_real_pencil_class} and~\ref{cor:cubic_window_conj_hull_two_by_three_configuration_iff_criterion} still do not follow from Theorem~F.'''
 sketch = '''
 $\rho=u\bar u=s^{2}$ is algebraic, and $v$, its integer powers and $z$ lie in $\Qbar(u)$, as $s\in\Qbar$. Theorem~E says that $W$ carries a configuration exactly when $\dim W=5$ and $W$ is in class (P), (Q) or (R). Theorem~F applies, and says that $W$ carries one exactly when $\dim W=4$ and $z\in\Qbar+\Qbar u+\Qbar\bar u+\Qbar(u-a)^{-1}$ for some $a\in\Qbar$ with $a\bar a=\rho$, or $\dim W=5$ and $W$ has shape (D1), (D2a) or (D2b). As $\dim W=5$, the alternative of dimension $4$ is excluded, and the two criteria are equivalent.
 '''
@@ -2020,7 +2020,7 @@ title = 'The multiplier space of a degree-two configuration'
 statement = '''
 Let $u\in\C\setminus\Qbar$. Let $W\subseteq\C$ be a $\Qbar$-space of dimension $5$ containing $1$, $u$ and $u^{-1}$. Let $x_0,x_1\in\C$ be free over $\Qbar$, and $y_0,y_1,y_2\in\C$ too, with all six products $x_iy_j$ in $W$. Let $p,q\in\Qbar[X]$ be coprime with $\max(\deg p,\deg q)=2$, and suppose $x_1q(u)=x_0p(u)$, so that the ratio $x_1/x_0$ is $h=p(u)/q(u)$. Then, for every $f\in\C$, $f\in W$ and $hf\in W$ if and only if $f\in\Qbar x_0y_0+\Qbar x_0y_1+\Qbar x_0y_2$; and $W\cap h^{-1}W=\{f\in W:hf\in W\}$ has dimension $3$. This is the setting of Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}), and the conclusion is the uniqueness of the configuration with ratio $h$: the span of the products $x_0y_j$ is $W\cap h^{-1}W$, which depends only on $W$ and $h$.
 '''
-source = '''Not found in the sources read; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). It adds what the formal statement of Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}) leaves out, the uniqueness part of the normal form of the mission's research notes (round R12): the span of the products depends only on $W$ and $h$. The proof is that of Proposition~\ref{prop:degree_two_configuration_multiplier_complement}, run on all of $W\cap k_0^{-1}W$.'''
+source = '''Not found in the sources read; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). It adds what the formal statement of Theorem~NF (Theorem~\ref{thm:degree_two_configuration_normal_form}) leaves out, the uniqueness part of the normal form of the mission's research notes (round R12): the span of the products depends only on $W$ and $h$. The proof is that of Proposition~\ref{prop:degree_two_configuration_multiplier_complement}, run on all of $W\cap k_0^{-1}W$.'''
 sketch = '''
 $q(u)\neq0$, so $h=x_1/x_0$. The $y'_j=x_0y_j$ are free, lie in $W$ and have $hy'_j=x_1y_j\in W$, so they lie in $Z=\{f\in W:hf\in W\}$. As in Proposition~\ref{prop:degree_two_configuration_multiplier_complement}, Lemma~\ref{lem:quadratic_ratio_pole_fractions_independent} gives $\lambda\in\{0,1,2\}$ for which no non-zero pole fraction $g_\lambda(\alpha,\beta)=q(u)(\alpha q(u)+\beta J(u))/(u(p(u)-\lambda q(u)))$, $J=p'q-pq'$, lies in $W$. Put $E=p(u)-\lambda q(u)$, $k_0=q(u)/E$ and $N'=\{g\in W:k_0g\in W\}$. If $f\in\Qbar+\Qbar u+\Qbar u^{-1}$ and $k_0f\in W$, Lemma~\ref{lem:quadratic_pencil_wronskian_span} writes $uf=a'q(u)+b'p(u)+c'J(u)$, and $k_0f-b'q(u)/u=g_\lambda(a'+\lambda b',c')\in W$ forces $f=b'E/u$; so $N'$ meets $\Qbar+\Qbar u+\Qbar u^{-1}$ in at most a line, and $\dim N'\leq5+1-3=3$. The space $V=(h-\lambda)(\Qbar y'_0+\Qbar y'_1+\Qbar y'_2)$ has dimension $3$ and lies in $N'$, so $V=N'$. For $f\in Z$, $(h-\lambda)f\in N'=V$, and cancelling $h-\lambda\neq0$ gives $f\in\Qbar y'_0+\Qbar y'_1+\Qbar y'_2$.
 '''
@@ -2039,7 +2039,7 @@ Assume Roy's strong six exponentials theorem: there is no $2\times3$ configurati
 \end{enumerate}
 Then $z\notin\widetilde{\mathcal L}$.
 '''
-source = '''Not found in the sources read as a family; routine (Chapter~\ref{chap:14-not-found-in-the-sources}). Each instance is a substitution in Roy's strong six exponentials theorem \cite[Corollary 2]{Roy92}, in the pattern of Corollary~\ref{cor:candidate_laurent_conj_hull_class_not_mem_logAlgTilde} for the classes of Theorem~E; its content is the ``if'' half of Theorem~F (Theorem~\ref{thm:rational_conj_hull_two_by_three_configuration_iff}). With a configuration in $W_z$ as the hypothesis instead of Theorem~F's criterion, the conclusion holds for every $z\in\C$, and Theorem~F is not needed. Special cases are printed: in dimension $4$ the configuration is \cite[Théorème 7(1)]{Dia07} at $v=1/(u-a)$, with the exclusion in \cite[Corollaire 5(4)]{Dia07}; for polynomials of degree $2$ and $3$ in $u$ it is \cite[Théorème 7(1)]{Dia07}; class (Q) of Theorem~E is a substitution in \cite[Théorème 2]{Dia04} and \cite[Théorème 4(1)]{Dia07}. It concerns candidates, so it is vacuous if Diaz's conjecture holds.'''
+source = '''Not found in the sources read as a family; routine (Chapter~\ref{chap:15-not-found-in-the-sources}). Each instance is a substitution in Roy's strong six exponentials theorem \cite[Corollary 2]{Roy92}, in the pattern of Corollary~\ref{cor:candidate_laurent_conj_hull_class_not_mem_logAlgTilde} for the classes of Theorem~E; its content is the ``if'' half of Theorem~F (Theorem~\ref{thm:rational_conj_hull_two_by_three_configuration_iff}). With a configuration in $W_z$ as the hypothesis instead of Theorem~F's criterion, the conclusion holds for every $z\in\C$, and Theorem~F is not needed. Special cases are printed: in dimension $4$ the configuration is \cite[Théorème 7(1)]{Dia07} at $v=1/(u-a)$, with the exclusion in \cite[Corollaire 5(4)]{Dia07}; for polynomials of degree $2$ and $3$ in $u$ it is \cite[Théorème 7(1)]{Dia07}; class (Q) of Theorem~E is a substitution in \cite[Théorème 2]{Dia04} and \cite[Théorème 4(1)]{Dia07}. It concerns candidates, so it is vacuous if Diaz's conjecture holds.'''
 sketch = '''
 Theorem~\ref{thm:hermite_lindemann_holds} gives $u\notin\Qbar$, as $u\neq0$ and $e^{u}$ is algebraic, and $u\bar u=|u|^{2}$ is algebraic. So Theorem~F applies to $z$, and its ``if'' half puts a configuration in $W_z$. If $z\in\widetilde{\mathcal L}$, then $W_z\subseteq\widetilde{\mathcal L}$: $u\in\mathcal L$, $\bar u\in\mathcal L$ (Lemma~\ref{lem:logAlg_conj_stable}) and $\bar z\in\widetilde{\mathcal L}$ (Lemma~\ref{lem:logAlgTilde_conj_stable}); the configuration then lies in $\widetilde{\mathcal L}$, against Roy's theorem.
 '''

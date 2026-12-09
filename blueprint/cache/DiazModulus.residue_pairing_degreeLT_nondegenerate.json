@@ -1,0 +1,21 @@
+{
+ "theorem_id": "f8053644-0b97-53c3-a409-652ccf975682",
+ "theorem_name": "DiazModulus.residue_pairing_degreeLT_nondegenerate",
+ "theorem_title": "The residue pairing (f, g) ↦ coefficient of X^{ρ−1} in fg mod w is nondegenerate on P_{ρ−1}, ρ = deg w ≥ 1",
+ "status": "Proved",
+ "formal_statement": "open Polynomial\n\nnamespace DiazModulus\n\n/-- Residue/trace duality on `k[X]/(w)` (`w ≠ 0` of degree `ρ ≥ 1`): `(f, g) ↦ coeff_{ρ−1}(fg mod w)`\nis nondegenerate on `P_{ρ−1}`. -/\ntheorem residue_pairing_degreeLT_nondegenerate {k : Type*} [Field k] (w : k[X]) (hw : w ≠ 0) (ρ : ℕ) (hρ : w.natDegree = ρ) (h1 : 1 ≤ ρ)\n    (g : k[X]) (hg : g ∈ degreeLT k ρ)\n    (h : ∀ f ∈ degreeLT k ρ, ((f * g) % w).coeff (ρ - 1) = 0) : g = 0 := by\n  sorry\n\nend DiazModulus\n",
+ "natural_language_statement": "For $j \\ge 0$, $P_j$ is the space of polynomials of degree at most $j$. Let $k$ be a field, $w \\in k[X]$ of degree exactly $\\rho \\ge 1$, and $g \\in P_{\\rho-1}$. If for every $f \\in P_{\\rho-1}$ the coefficient of $X^{\\rho-1}$ in the remainder of $fg$ modulo $w$ is $0$, then $g = 0$.",
+ "created_at": "2026-12-09T13:25:03.289904+00:00",
+ "tags": [
+  "diaz-modulus-lean",
+  "linear-algebra",
+  "polynomial"
+ ],
+ "preamble": "import Mathlib",
+ "source": "(L1) of the elementary proof of Lemma G of C. Perassi, research note on configurations in spaces of polynomials (2026), by linear algebra in k[X]/(w) over any field. Standard. Formal proof: Diaz modulus mission, 9 December 2026 (C. Perassi).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "public",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+ "readback": null
+}

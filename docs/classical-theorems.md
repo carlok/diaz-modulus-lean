@@ -8,9 +8,11 @@ Since October 2026 it also has chapters of the library's own results: the rank-o
 a circle (Theorems A and B below, the power and Laurent hulls, separation, and the five-dimensional spaces, with the
 progression spaces classified and configurations up to degree two), the dichotomy for Li₂(1/2), quadratic relations
 near a point of a circle, and consequences in transcendence degree one, with results from the author's unpublished
-manuscript and reductions under Kirby's weak Schanuel conjecture.
-Its chapter ["Results not found in the sources read"](https://carlok.github.io/diaz-modulus-lean/chap-14-not-found-in-the-sources.html) lists the blueprint's results not found in the literature
-checked, and what is printed nearby; all of them are routine.
+manuscript and reductions under Kirby's weak Schanuel conjecture; since 9 December 2026 also Theorem D of the solo
+rounds, on spaces of polynomials with a small square (chapter 14).
+Its chapter ["Results not found in the sources read"](https://carlok.github.io/diaz-modulus-lean/chap-15-not-found-in-the-sources.html) lists the blueprint's results not found in the literature
+checked, and what is printed nearby; all of them are routine except Theorem D of the solo rounds, not found in the
+sources read and not routine.
 
 | Result | Due to | Lean name | Lean proof |
 |---|---|---|---|

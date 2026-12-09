@@ -116,7 +116,7 @@ Finitely many algebraic numbers lie in one number field; apply Theorem~\ref{thm:
 \leanok
 Let $n \geq 1$ and $L, A \in \N$. Then $A\,(L - A^n) \leq \Theta_n(L)$, where $\Theta_n(L)$ is the least value of $\sum_l |\kappa'(l)|$ over the injective maps $\kappa' : \{1, \dots, L\} \to \N^n$, with $|\cdot|$ the total degree of a multi-index ($0$ if there is no such map), and $L - A^n$ is truncated at $0$.
 
-{\small\emph{Source:} The function $\Theta_n(L)$ is that of \cite[\S6.2.2]{Wal00}; compare Lemma 6.5 (\S6.2.3) there. Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} The function $\Theta_n(L)$ is that of \cite[\S6.2.2]{Wal00}; compare Lemma 6.5 (\S6.2.3) there. Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{lemma}
 
 \begin{proof}
@@ -207,7 +207,7 @@ For a polynomial $Q$ put $G_Q(z) = Q(z') e^{\langle t, z'' \rangle}$. The produc
 \leanok
 Points are $p = (p', p'') \in \C^{\iota_0} \times \C^{\iota_1}$ for finite index sets $\iota_0, \iota_1$. For $w = (w', w'')$ and a weight vector $t$ on $\iota_1$, $\mathrm{Op}^t_w$ is the operator $\sum_{h \in \iota_0} w'_h\,\partial/\partial X_h + \sum_{i \in \iota_1} w''_i t_i$ on polynomials in the $X_h$ ($h \in \iota_0$), and for vectors $w_k$ ($k \in \kappa_0$) and $k_1, \dots, k_r \in \kappa_0$, $\mathrm{Op}^t_{w,k} = \mathrm{Op}^t_{w_{k_1}} \cdots \mathrm{Op}^t_{w_{k_r}}$ (the factors commute). Here the weights $t \in \C^{\iota_1}$ may be complex. Suppose every coordinate of every $w_k$ has absolute value at most $H$, with $H \geq 0$; every coordinate of $p \in \C^{\iota_0}$ has absolute value at most $P$, with $P \geq 1$; and $\sum_i |t_i| \leq t_b$. Then for $r \in \N$, $k_1, \dots, k_r \in \kappa_0$ and $\tau \in \N^{\iota_0}$, $|(\mathrm{Op}^t_{w,k} X^\tau)(p)| \leq (H(|\tau| + t_b + 1))^r P^{|\tau|}$, where $|\tau| = \sum_h \tau_h$.
 
-{\small\emph{Source:} An elementary estimate for Step 4 of the proof of \cite[Th.~11.21]{Wal00} (the linear subgroup theorem; proof in \S11.7.1). Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} An elementary estimate for Step 4 of the proof of \cite[Th.~11.21]{Wal00} (the linear subgroup theorem; proof in \S11.7.1). Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{lemma}
 
 \begin{proof}
@@ -222,7 +222,7 @@ By induction on $r$, for all exponents at once, peeling off the last operator. O
 \leanok
 Let $K$ be a number field, $\iota_0, \iota_1, \kappa_0, \kappa_1$ finite, $w_k \in K^{\iota_0} \times K^{\iota_1}$ ($k \in \kappa_0$), $u_j \in K^{\iota_0}$ and $a_{ji} \in K$ ($j \in \kappa_1$, $i \in \iota_1$), and define $\mathrm{Op}^t_{w,k}$ as for complex points. There are a non-zero algebraic integer $b \in K$ and $H \geq 1$ such that for all $r$, $k_1, \dots, k_r \in \kappa_0$, $s \in \Z^{\kappa_1}$, $\tau \in \N^{\iota_0}$ and $t \in \Z^{\iota_1}$, with $E = r + |\tau| + (\sum_i |t_i|)(\sum_j |s_j|)$ and $e = (\mathrm{Op}^t_{w,k} X^\tau)(\sum_j s_j u_j) \cdot \prod_i (\prod_j a_{ji}^{s_j})^{t_i}$, the number $b^E e$ is an algebraic integer whose house (the largest absolute value of a conjugate) is at most $H^E (|\tau| + \sum_i |t_i| + 1)^r (\sum_j |s_j| + 1)^{|\tau|}$.
 
-{\small\emph{Source:} Bookkeeping for Liouville's inequality in Step 5 of the proof of \cite[Th.~11.21]{Wal00} (the linear subgroup theorem; proof in \S11.7.1). Liouville's inequality: \cite[\S3.5]{Wal00} (cf. Exercise 3.8, Prop. 13.8, cited in Step 5). Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} Bookkeeping for Liouville's inequality in Step 5 of the proof of \cite[Th.~11.21]{Wal00} (the linear subgroup theorem; proof in \S11.7.1). Liouville's inequality: \cite[\S3.5]{Wal00} (cf. Exercise 3.8, Prop. 13.8, cited in Step 5). Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{lemma}
 
 \begin{proof}
@@ -411,7 +411,7 @@ Let $\omega_1, \dots, \omega_m \in \Qbar$ be linearly independent over $\Q$, and
 - if $s \in \Z^{m \times 3}$ and $\sum_{a,j} s_{a,j}\,\omega_a y_j = 0$, then $s = 0$;
 - if $\beta \neq 0$, $v \in \Qbar^2$, $c \in \C$ and $c x_i = \beta v_i$ for $i = 1, 2$, then $c = 0$.
 
-{\small\emph{Source:} Elementary. Part (1) is used where \cite[\S11.6.2]{Wal00}, appeals to Baker's theorem (Lemma 11.18 (4)). Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} Elementary. Part (1) is used where \cite[\S11.6.2]{Wal00}, appeals to Baker's theorem (Lemma 11.18 (4)). Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{lemma}
 
 \begin{proof}
@@ -441,7 +441,7 @@ The map $v \mapsto (\langle \varphi_k, v \rangle)_k$ from $\Q^\iota$ to $\Q^q$ i
 \leanok
 Let $N$ be finite, $\Psi : \C^N \to \C^q$ a $\C$-linear map, and $A \subseteq \Z^N$ a subgroup with $\Psi(A) \subseteq 2\pi i\,\Z^q$ and $\Psi(s) \neq 0$ for every non-zero $s \in A$. Then the dimension of the $\Q$-span of $A$ is at most the dimension of the range of $\Psi$.
 
-{\small\emph{Source:} Elementary. Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} Elementary. Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{lemma}
 
 \begin{proof}
@@ -471,7 +471,7 @@ $\Upsilon$ is surjective, as $\Upsilon(u, 0) = u$. Composed with the quotient ma
 \leanok
 Let $m \in \N$ and $\omega \in \C^m$. Let $\Upsilon : \C^2 \times \C^{m \times 2} \to \C^2$ be the linear map $\Upsilon(u, v)_i = u_i + \sum_{k=1}^m \omega_k v_{k,i}$ (Roy's map, DALAG \S11.6.2). Let $V' \subseteq \C^2$ and $L_1 \subseteq \C^{m \times 2}$ be subspaces, $T = \Upsilon(V' \times L_1)$, and $\ell \in \N$ with $\ell + \dim(\ker\Upsilon \cap (V' \times L_1)) = \dim\ker\Upsilon$. Then $\dim\ker\Upsilon = 2m$, $\ell + (2 - \dim T) = (2 - \dim V') + (2m - \dim L_1)$, and $\dim V' \leq \dim T$.
 
-{\small\emph{Source:} A dimension count in the setting of \cite[\S11.6.2]{Wal00} (compare Lemma 11.18 (3)). Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} A dimension count in the setting of \cite[\S11.6.2]{Wal00} (compare Lemma 11.18 (3)). Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{lemma}
 
 \begin{proof}
@@ -486,7 +486,7 @@ $\Upsilon$ is surjective, so $\dim\ker\Upsilon = 2m$. Rank–nullity for $\Upsil
 \leanok
 Let $\Upsilon : \C^2 \times \C^{m \times 2} \to \C^2$ be the linear map $\Upsilon(u, v)_i = u_i + \sum_{k=1}^m \omega_k v_{k,i}$ (Roy's map, DALAG \S11.6.2). Let $\omega_1, \dots, \omega_m \in \Qbar$ be linearly independent over $\Q$, let $x \in \C^2$ and $y \in \C^3$ each be linearly independent over $\Qbar$, and let $\eta_{a,j} = (\eta'_{a,j}, \eta''_{a,j}) \in \C^2 \times \C^{m \times 2}$ ($a \leq m$, $j \leq 3$) with $\Upsilon(\eta_{a,j}) = \omega_a y_j x$. Let $V' \subseteq \C^2$ be a subspace, $\varphi_1, \dots, \varphi_q \in \Z^{m \times 2}$ with common complex kernel $L_1$, and $T = \Upsilon(V' \times L_1)$. Let $\rho$ be the dimension of the $\Q$-span of the set of $s \in \Z^{m \times 3}$ with $\sum_p s_p \eta'_p \in V'$ and $\prod_i (\prod_p e^{s_p \eta''_{p,i}})^{\varphi_{k,i}} = 1$ for every $k$. Suppose $T \cap \mathbb{C}x = \{0\}$. Then $\rho \leq 2m - \dim L_1$.
 
-{\small\emph{Source:} The setting of \cite[\S11.6.2]{Wal00}, after \cite{Roy92}. Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} The setting of \cite[\S11.6.2]{Wal00}, after \cite{Roy92}. Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{lemma}
 
 \begin{proof}
@@ -504,7 +504,7 @@ Let $\Upsilon : \C^2 \times \C^{m \times 2} \to \C^2$ be the linear map $\Upsilo
 
 $V'$ is any subspace; it need not be defined over $\Qbar$.
 
-{\small\emph{Source:} The setting of \cite[\S11.6.2]{Wal00}, after \cite{Roy92}. Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} The setting of \cite[\S11.6.2]{Wal00}, after \cite{Roy92}. Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{lemma}
 
 \begin{proof}
@@ -652,7 +652,7 @@ For each $i$ lift a basis of the image of $F_T$ in $S/I_i$ to elements $e_{i,k} 
 \leanok
 Let $K$ be a field, $S$ a commutative $K$-algebra, $B$ a type, and $F$ a family of $K$-subspaces $F_T$ of $S$ indexed by $T \in \N^B$ (a filtration, on which only the hypotheses listed are assumed). Assume that $F$ is monotone ($T \le T'$ coordinatewise implies $F_T \subseteq F_{T'}$), that $F$ is multiplicative ($a \in F_T$ and $b \in F_U$ imply $ab \in F_{T+U}$), that every $F_T$ is finite-dimensional and that $F$ is exhaustive (every element of $S$ lies in some $F_T$). Let $\iota$ be a finite type with $N$ elements, $H$ an ideal of $S$ and $\sigma_i$ ($i \in \iota$) $K$-algebra automorphisms of $S$ with $\sigma_i(F_T) = F_T$ for every $i$ and every $T$, such that $\sigma_i(H) + \sigma_j(H) = S$ whenever $i \ne j$. Then there is $C \in \N^B$ such that $N\,h_H(T) \le h_{\bigcap_i \sigma_i(H)}(T + C)$ for every $T \in \N^B$. For an ideal $I$ of $S$, $h_I(T)$ is \texttt{boxHilb F I T}, the dimension over $K$ of the image of $F_T$ in $S/I$ (DALAG's $H(I; T)$).
 
-{\small\emph{Source:} Finite-level form of one inequality of \cite[Lemma 5.10]{Wal00} (\S5.3.2, p. 160; Chapter 5 is by D. Roy), as used in \S8.4.1 (pp. 245–247; Chapter 8 is by D. Roy); the separators are the Chinese remainder theorem. Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} Finite-level form of one inequality of \cite[Lemma 5.10]{Wal00} (\S5.3.2, p. 160; Chapter 5 is by D. Roy), as used in \S8.4.1 (pp. 245–247; Chapter 8 is by D. Roy); the separators are the Chinese remainder theorem. Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{proposition}
 
 \begin{proof}
@@ -685,7 +685,7 @@ Work in $S/I$. Let $W$ be the image of $F_{T+D}$ (dimension $h_I(T+D)$) and $W_T
 \leanok
 Let $f, g : \N \to \N$ with $g$ monotone and $g(v+1) + f(v) \le f(v+1)$ for every $v \in \N$. Then $u\,g(u) \le f(2u)$ for every $u \in \N$.
 
-{\small\emph{Source:} Elementary. It replaces the limit argument at the end of the proof of \cite[Lemma 5.4]{Wal00} (\S5.2.4, pp. 154–155; Chapter 5 is by D. Roy), which the proof of Lemma 8.5 repeats. Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} Elementary. It replaces the limit argument at the end of the proof of \cite[Lemma 5.4]{Wal00} (\S5.2.4, pp. 154–155; Chapter 5 is by D. Roy), which the proof of Lemma 8.5 repeats. Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{lemma}
 
 \begin{proof}
@@ -700,7 +700,7 @@ By induction on $k$, $f(u) + k\,g(u) \le f(u+k)$: each step adds $g(u+k+1) \ge g
 \leanok
 Let $f_0, f_1, f_2, \dots$ be functions $\N \to \N$ and $j \in \N$. Assume that for every $k < j$ the function $f_{k+1}$ is monotone and $f_{k+1}(v+1) + f_k(v) \le f_k(v+1)$ for every $v \in \N$. Then $2^{j(j-1)/2} u^j f_j(u) \le f_0(2^j u)$ for every $u \in \N$ (the exponent $j(j-1)/2$ is an integer, and $0$ for $j = 0$).
 
-{\small\emph{Source:} Elementary. A finite-level replacement for the limits in the proofs of \cite[Lemma 5.4]{Wal00} (\S5.2.4; Chapter 5 is by D. Roy) and Th. 8.4 (\S8.2.3, pp. 236–238; Chapter 8 is by D. Roy). Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} Elementary. A finite-level replacement for the limits in the proofs of \cite[Lemma 5.4]{Wal00} (\S5.2.4; Chapter 5 is by D. Roy) and Th. 8.4 (\S8.2.3, pp. 236–238; Chapter 8 is by D. Roy). Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{lemma}
 
 \begin{proof}
@@ -778,7 +778,7 @@ Induction on the length $m \le r$ of $rs$. Let $L = ps_0$ followed by $rs$ be we
 \leanok
 Let $K$ be a field, $S$ a commutative $K$-algebra, $B$ a type, and $F$ a family of $K$-subspaces $F_T$ of $S$ indexed by $T \in \N^B$ (a filtration, on which only the hypotheses listed are assumed). Assume that $F$ is monotone ($T \le T'$ coordinatewise implies $F_T \subseteq F_{T'}$), that $F$ is multiplicative ($a \in F_T$ and $b \in F_U$ imply $ab \in F_{T+U}$) and that every $F_T$ is finite-dimensional. Let $I$ be an ideal of $S$, $D \in \N^B$, $r \in \N$ and $P_0, \dots, P_{r-1} \in F_D$ such that each $P_k$ is a nonzerodivisor on $S/(I + (P_j : j < k))$. Then for every $u \in \N$, $2^{r(r-1)/2} u^r h_{I + (P_0, \dots, P_{r-1})}(uD) \le h_I(2^r u D)$, where $uD$ is the coordinatewise multiple. For an ideal $I$ of $S$, $h_I(T)$ is \texttt{boxHilb F I T}, the dimension over $K$ of the image of $F_T$ in $S/I$ (DALAG's $H(I; T)$).
 
-{\small\emph{Source:} Finite-level form of \cite[Th.~8.4]{Wal00} and its proof through Lemma 8.5 (\S8.2.3, pp. 236–238; Chapter 8 is by D. Roy). Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} Finite-level form of \cite[Th.~8.4]{Wal00} and its proof through Lemma 8.5 (\S8.2.3, pp. 236–238; Chapter 8 is by D. Roy). Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{proposition}
 
 \begin{proof}
@@ -794,7 +794,7 @@ Put $I_k = I + (P_j : j < k)$ and $f_k(v) = h_{I_k}(vD)$. Each $f_{k+1}$ is mono
 \leanok
 Let $K$ be a field, $S$ a commutative $K$-algebra, $B$ a type, and $F$ a family of $K$-subspaces $F_T$ of $S$ indexed by $T \in \N^B$ (a filtration, on which only the hypotheses listed are assumed). Assume that $K$ is infinite, $S$ is Noetherian, $F$ is monotone ($T \le T'$ coordinatewise implies $F_T \subseteq F_{T'}$), $F$ is multiplicative ($a \in F_T$ and $b \in F_U$ imply $ab \in F_{T+U}$) and every $F_T$ is finite-dimensional, and let \texttt{hU : UnmixedHeight S}. Let $ps_0$ be a weakly regular list on $S$, $D \in \N^B$, $V$ a $K$-subspace of $S$ with $V \subseteq F_D$, and $r \in \N$, and assume that every prime ideal of $S$ containing $(ps_0) + (V)$ has height at least $|ps_0| + r$. Then for every $u \in \N$, $2^{r(r-1)/2} u^r h_{(ps_0)+(V)}(uD) \le h_{(ps_0)}(2^r u D)$. For an ideal $I$ of $S$, $h_I(T)$ is \texttt{boxHilb F I T}, the dimension over $K$ of the image of $F_T$ in $S/I$ (DALAG's $H(I; T)$). A list is weakly regular on $S$ when each entry is a nonzerodivisor on the quotient of $S$ by the ideal generated by the earlier entries (Mathlib's \texttt{IsWeaklyRegular}; the final quotient may be zero). For a list $ps_0$, $(ps_0)$ is the ideal generated by its entries and $|ps_0|$ its length. Heights of prime ideals are taken in $\N \cup \{\infty\}$, and $(V)$ is the ideal generated by $V$. The hypothesis \texttt{hU : UnmixedHeight S} is assumed here: it says that for every weakly regular sequence $r_1, \dots, r_k$ of the ring, every associated prime of the quotient by $(r_1, \dots, r_k)$ has height at most $k$. For polynomial rings over a field it follows from Macaulay's unmixedness theorem (DALAG \S8.2.1); Theorem~\ref{thm:unmixedHeight_mvPolynomial} proves it for polynomial rings over an algebraically closed field.
 
-{\small\emph{Source:} Finite-level form of \cite[Th.~8.8]{Wal00} (\S8.3.1, p. 239) and Th. 8.4 (\S8.2.3, p. 236), the step that gives (8.21) in \S8.4.1 (p. 246); Chapter 8 is by D. Roy. Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} Finite-level form of \cite[Th.~8.8]{Wal00} (\S8.3.1, p. 239) and Th. 8.4 (\S8.2.3, p. 236), the step that gives (8.21) in \S8.4.1 (p. 246); Chapter 8 is by D. Roy. Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{proposition}
 
 \begin{proof}
@@ -857,7 +857,7 @@ Let $\rho$ be the $K$-linear map $X^m \mapsto X^{\mathrm{red}(m)}$, with the red
 \leanok
 Let $K$ be a field and $A_0, A_1$ types, and let $K[X, Y, Z]$ be the polynomial ring over $K$ in the variables $X_h$ ($h \in A_0$) and $Y_i, Z_i$ ($i \in A_1$). The per-coordinate box \texttt{torusBox K A$_0$ A$_1$ T}, for $T \in \N^{A_0 \sqcup A_1}$, is the span of the monomials $X^a Y^b Z^c$ with $a_h \le T_h$ for every $h$ and $b_i + c_i \le T_i$ for every $i$; $J_0 = (Y_i Z_i - 1)_{i \in A_1}$ is the torus ideal \texttt{torusIdeal K A$_0$ A$_1$}, the kernel of $K[X, Y, Z] \to K[\mathbb{G}_a^{A_0} \times \mathbb{G}_m^{A_1}]$; a monomial $X^a Y^b Z^c$ is reduced when $\min(b_i, c_i) = 0$ for every $i$ (\texttt{torusReduced}). Assume that $A_0$ and $A_1$ are finite. Then for every $T \in \N^{A_0 \sqcup A_1}$, $h_{J_0}(T) = \prod_{h \in A_0} (T_h + 1) \cdot \prod_{i \in A_1} (2T_i + 1)$, where $h_{J_0}(T)$ is \texttt{boxHilb (torusBox K A$_0$ A$_1$) (torusIdeal K A$_0$ A$_1$) T}, the dimension of the image of the box $T$ in $K[X, Y, Z]/J_0$.
 
-{\small\emph{Source:} Compare \cite[Prop.~5.7]{Wal00} (\S5.3.1, p. 159; Chapter 5 is by D. Roy), the case G* = G, there with the total degree in the additive variables; the passage to $K[X, Y, Z]$ is that of \S8.3.1 (Chapter 8 is by D. Roy). Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} Compare \cite[Prop.~5.7]{Wal00} (\S5.3.1, p. 159; Chapter 5 is by D. Roy), the case G* = G, there with the total degree in the additive variables; the passage to $K[X, Y, Z]$ is that of \S8.3.1 (Chapter 8 is by D. Roy). Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{proposition}
 
 \begin{proof}
@@ -903,7 +903,7 @@ Define $e$ on the variables and its inverse by $X_h \mapsto X_h - x_h$, $Y_i \ma
 \leanok
 Let $K$ be a field and $A_0, A_1$ types, and let $K[X, Y, Z]$ be the polynomial ring over $K$ in the variables $X_h$ ($h \in A_0$) and $Y_i, Z_i$ ($i \in A_1$). The per-coordinate box \texttt{torusBox K A$_0$ A$_1$ T}, for $T \in \N^{A_0 \sqcup A_1}$, is the span of the monomials $X^a Y^b Z^c$ with $a_h \le T_h$ for every $h$ and $b_i + c_i \le T_i$ for every $i$; $J_0 = (Y_i Z_i - 1)_{i \in A_1}$ is the torus ideal \texttt{torusIdeal K A$_0$ A$_1$}, the kernel of $K[X, Y, Z] \to K[\mathbb{G}_a^{A_0} \times \mathbb{G}_m^{A_1}]$; a monomial $X^a Y^b Z^c$ is reduced when $\min(b_i, c_i) = 0$ for every $i$ (\texttt{torusReduced}). Assume that $A_0$ and $A_1$ are finite, let $D_0, D_1 \in \N$, and let $c$ be a family of elements of $K$ indexed by the pairs $(\tau, s)$ with $\tau \in \{0, \dots, D_0\}^{A_0}$ and $s \in \{0, \dots, 2D_1\}^{A_1}$. Let $P_c$ be \texttt{torusCoeffPoly D$_0$ D$_1$ c}, that is $P_c = \sum_{\tau, s} c_{\tau,s}\, X^\tau \prod_i Y_i^{(s_i - D_1)_+} Z_i^{(D_1 - s_i)_+}$, with $(\cdot)_+$ the positive part. Then (i) $P_c$ lies in the box \texttt{boxD A$_0$ A$_1$ D$_0$ D$_1$} ($X_h$-degree at most $D_0$, $\deg_{Y_i} + \deg_{Z_i}$ at most $D_1$); (ii) if $c \ne 0$ then $P_c \notin J_0$; (iii) for every $x \in K^{A_0}$ and $y \in (K^\times)^{A_1}$, the value of $P_c$ at the point \texttt{torusPoint x y} $= (x, y, y^{-1})$ is $\sum_{\tau, s} c_{\tau,s} \prod_h x_h^{\tau_h} \prod_i y_i^{s_i - D_1}$, with the integer exponents $s_i - D_1 \in \{-D_1, \dots, D_1\}$.
 
-{\small\emph{Source:} The polynomials $P=\sum c\,X^\tau Y^t$ of \cite[Th.~8.1]{Wal00} (\S8.1, p. 232; Chapter 8 is by D. Roy), for $G=\mathbb{G}_a^{A_0}\times\mathbb{G}_m^{A_1}$, written in $K[X, Y, Z]$ as in \S8.3.1. Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} The polynomials $P=\sum c\,X^\tau Y^t$ of \cite[Th.~8.1]{Wal00} (\S8.1, p. 232; Chapter 8 is by D. Roy), for $G=\mathbb{G}_a^{A_0}\times\mathbb{G}_m^{A_1}$, written in $K[X, Y, Z]$ as in \S8.3.1. Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{lemma}
 
 \begin{proof}
@@ -964,7 +964,7 @@ The left side is $(uD_0)^{|H|} (uD_1)^{|J|}$, and $uD_0 \le uD_0 + 1$, $uD_1 \le
 \leanok
 Let $K$ be a field, $S$ a commutative $K$-algebra, $B$ a type, and $F$ a family of $K$-subspaces $F_T$ of $S$ indexed by $T \in \N^B$ (a filtration, on which only the hypotheses listed are assumed). Assume that $K$ is infinite, $S$ is Noetherian, $B$ is finite, $F$ is monotone ($T \le T'$ coordinatewise implies $F_T \subseteq F_{T'}$), $F$ is multiplicative ($a \in F_T$ and $b \in F_U$ imply $ab \in F_{T+U}$) and every $F_T$ is finite-dimensional, and let \texttt{hU : UnmixedHeight S}. Let $ps_0$ be a weakly regular list on $S$, $D \in \N^B$ with $D_b \ge 1$ for every $b$, $V$ a $K$-subspace of $S$ with $V \subseteq F_D$, and $r, n \in \N$; assume that every prime ideal of $S$ containing $(ps_0) + (V)$ has height at least $|ps_0| + r$. Let $\kappa \in \N$ with $h_{(ps_0)}(vD) \le \kappa (v+1)^n$ for every $v \in \N$, and let $\lambda \in \N$ and $C \in \N^B$ with $\lambda u^{n-r} \le h_{(ps_0)+(V)}(uD + C)$ for every integer $u \ge 1$, where $n - r$ is truncated at $0$. Then $\lambda\, 2^{r(r-1)/2} \le \kappa\, 2^{rn}$. No condition $r \le n$ is assumed. For an ideal $I$ of $S$, $h_I(T)$ is \texttt{boxHilb F I T}, the dimension over $K$ of the image of $F_T$ in $S/I$ (DALAG's $H(I; T)$). A list is weakly regular on $S$ when each entry is a nonzerodivisor on the quotient of $S$ by the ideal generated by the earlier entries (Mathlib's \texttt{IsWeaklyRegular}; the final quotient may be zero). For a list $ps_0$, $(ps_0)$ is the ideal generated by its entries and $|ps_0|$ its length. Heights of prime ideals are taken in $\N \cup \{\infty\}$, and $(V)$ is the ideal generated by $V$. The hypothesis \texttt{hU : UnmixedHeight S} is assumed here: it says that for every weakly regular sequence $r_1, \dots, r_k$ of the ring, every associated prime of the quotient by $(r_1, \dots, r_k)$ has height at most $k$. For polynomial rings over a field it follows from Macaulay's unmixedness theorem (DALAG \S8.2.1); Theorem~\ref{thm:unmixedHeight_mvPolynomial} proves it for polynomial rings over an algebraically closed field.
 
-{\small\emph{Source:} Finite-level form of the comparison of Hilbert functions in \cite[\S8.4.1]{Wal00} (pp. 245–247; Chapter 8 is by D. Roy), the proof of Th. 8.1 for $G^-=\{e\}$, through (8.21). Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} Finite-level form of the comparison of Hilbert functions in \cite[\S8.4.1]{Wal00} (pp. 245–247; Chapter 8 is by D. Roy), the proof of Th. 8.1 for $G^-=\{e\}$, through (8.21). Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{proposition}
 
 \begin{proof}
@@ -980,7 +980,7 @@ Let $I = (ps_0)$, $I' = (ps_0) + (V)$ and $j = \max_b C_b$. Since $D \ge 1$, $uD
 \leanok
 Let $K$ be a field and $A_0, A_1$ types, and let $K[X, Y, Z]$ be the polynomial ring over $K$ in the variables $X_h$ ($h \in A_0$) and $Y_i, Z_i$ ($i \in A_1$). The per-coordinate box \texttt{torusBox K A$_0$ A$_1$ T}, for $T \in \N^{A_0 \sqcup A_1}$, is the span of the monomials $X^a Y^b Z^c$ with $a_h \le T_h$ for every $h$ and $b_i + c_i \le T_i$ for every $i$; $J_0 = (Y_i Z_i - 1)_{i \in A_1}$ is the torus ideal \texttt{torusIdeal K A$_0$ A$_1$}, the kernel of $K[X, Y, Z] \to K[\mathbb{G}_a^{A_0} \times \mathbb{G}_m^{A_1}]$; a monomial $X^a Y^b Z^c$ is reduced when $\min(b_i, c_i) = 0$ for every $i$ (\texttt{torusReduced}). Assume that $K$ is infinite and that $A_0, A_1$ are finite, with $d_0$ and $d_1$ elements, and put $d = d_0 + d_1$; let \texttt{hU : UnmixedHeight K[X, Y, Z]}. Let $D_0, D_1 \ge 1$, let $V$ be a $K$-subspace of the box \texttt{boxD A$_0$ A$_1$ D$_0$ D$_1$} ($X_h$-degree at most $D_0$, $\deg_{Y_i} + \deg_{Z_i}$ at most $D_1$), and $r \in \N$; assume that every prime ideal of $K[X, Y, Z]$ containing $J_0 + (V)$ has height at least $d_1 + r$. Let $\lambda \in \N$ and $C \in \N^{A_0 \sqcup A_1}$ with $\lambda u^{d-r} \le h_{J_0 + (V)}(uD + C)$ for every integer $u \ge 1$, where $D$ is the multidegree equal to $D_0$ on $A_0$ and $D_1$ on $A_1$, $h$ is the Hilbert function of the per-coordinate boxes and $d - r$ is truncated at $0$. Then $\lambda\, 2^{r(r-1)/2} \le 2^{rd} D_0^{d_0} (2D_1)^{d_1}$. No condition $r \le d$ is assumed. Heights of prime ideals are taken in $\N \cup \{\infty\}$, and $(V)$ is the ideal generated by $V$. The hypothesis \texttt{hU : UnmixedHeight K[X, Y, Z]} is assumed here: it says that for every weakly regular sequence $r_1, \dots, r_k$ of the ring, every associated prime of the quotient by $(r_1, \dots, r_k)$ has height at most $k$. For polynomial rings over a field it follows from Macaulay's unmixedness theorem (DALAG \S8.2.1); Theorem~\ref{thm:unmixedHeight_mvPolynomial} proves it for polynomial rings over an algebraically closed field.
 
-{\small\emph{Source:} Finite-level form of the comparison of Hilbert functions in \cite[\S8.4.1]{Wal00} (pp. 245–247; Chapter 8 is by D. Roy), for $G=\mathbb{G}_a^{A_0}\times\mathbb{G}_m^{A_1}$ through $K[X, Y, Z]$ (\S8.3.1). Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} Finite-level form of the comparison of Hilbert functions in \cite[\S8.4.1]{Wal00} (pp. 245–247; Chapter 8 is by D. Roy), for $G=\mathbb{G}_a^{A_0}\times\mathbb{G}_m^{A_1}$ through $K[X, Y, Z]$ (\S8.3.1). Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{theorem}
 
 \begin{proof}
@@ -996,7 +996,7 @@ Apply Proposition~\ref{prop:boxHilb_hilbert_side} to $S = K[X, Y, Z]$ with the b
 \leanok
 Let $\lambda, r, d_0, d_1, D_0, D_1 \in \N$ and $d = d_0 + d_1$. If $\lambda\, 2^{r(r-1)/2} \le 2^{rd} D_0^{d_0} (2D_1)^{d_1}$, then $\lambda \le 2^{d(d+1)/2}\, d!\, 2^{d_1} d_0^{d_0} \cdot D_0^{d_0} D_1^{d_1}$, with $0^0 = 1$ (the exponents $r(r-1)/2$ and $d(d+1)/2$ are integers). For $d_0 = |A_0|$ and $d_1 = |A_1|$ the factor $2^{d(d+1)/2}\, d!\, 2^{d_1} d_0^{d_0}$ is the constant $K_d$ of the hypothesis \texttt{hME} (the proposition \texttt{Diaz.MultiplicityEstimateElem} of the library), the elementary multiplicity estimate.
 
-{\small\emph{Source:} Elementary. The constant is that of the elementary multiplicity estimate, the case $G^-=\{e\}$ of \cite[Th.~8.1]{Wal00} (\S8.1, p. 232; Chapter 8 is by D. Roy), in coordinates. Not found in the sources read in this form; routine (Chapter~\ref{chap:14-not-found-in-the-sources}).}
+{\small\emph{Source:} Elementary. The constant is that of the elementary multiplicity estimate, the case $G^-=\{e\}$ of \cite[Th.~8.1]{Wal00} (\S8.1, p. 232; Chapter 8 is by D. Roy), in coordinates. Not found in the sources read in this form; routine (Chapter~\ref{chap:15-not-found-in-the-sources}).}
 \end{lemma}
 
 \begin{proof}

@@ -291,3 +291,27 @@ text = '''M.~Waldschmidt, The role of complex conjugation in transcendental numb
 key = "Wal81"
 label = "Wal81"
 text = '''M.~Waldschmidt, Transcendance et exponentielles en plusieurs variables, \emph{Invent. Math.} 63 (1981), 97--127.'''
+
+# The four below were added for Chapter 14 (Theorem D of the solo rounds, 9 December 2026). TW26 was read in full
+# from its arXiv source; Syl1851, IK99 and Ser59 are cited as the notes and the referees cite them, without a
+# theorem number, which was not checked against the printed works.
+
+[[reference]]
+key = "TW26"
+label = "TW26"
+text = '''N.~Tan\i{}sal\i{} and M.~Wessel, High dimensional Riemann--Roch spaces in linear spaces with small squares, arXiv:2609.06822 (2026), preprint.'''
+
+[[reference]]
+key = "Syl1851"
+label = "Syl1851"
+text = '''J.~J.~Sylvester, On a remarkable discovery in the theory of canonical forms and of hyperdeterminants, \emph{Philosophical Magazine} (4) 2 (1851), 391--410.'''
+
+[[reference]]
+key = "IK99"
+label = "IK99"
+text = '''A.~Iarrobino and V.~Kanev, \emph{Power Sums, Gorenstein Algebras, and Determinantal Loci}, Lecture Notes in Mathematics 1721, Springer, 1999.'''
+
+[[reference]]
+key = "Ser59"
+label = "Ser59"
+text = '''J.-P.~Serre, \emph{Groupes alg\'ebriques et corps de classes}, Hermann, Paris, 1959.'''

@@ -529,6 +529,30 @@ Indistinguishability also holds with π fixed:
 
 The companion note (since version 1.8) states all of this precisely.
 
+### Spaces of polynomials with a small square: Theorem D of the solo rounds
+
+Fifty nodes of 9 December 2026 (milestones 245–249), with Sylvester's theorem on Hankel forms
+(`Diaz.sylvester_hankel_kernel`, milestone 244). The name is the one in the notes of the solo rounds
+(`reports/fable-solo-rounds-2026-12/`). It is not the Theorem D of the barrier ℒ_u above.
+
+- `Diaz.two_by_three_configuration_of_degree_2n_sub_4_of_finrank_sq_le` — over an algebraically closed
+  field, an n-dimensional space F of polynomials of degree ≤ 2n − 4, n ≥ 6, with dim F² ≤ 3n − 3 has a
+  2 × 3 configuration. Not found in the sources read, and not routine: the one tier-1 entry of the
+  blueprint's chapter "Results not found in the sources read". Couvreur–Zémor (arXiv:2408.00183),
+  Tanısalı–Wessel (arXiv:2609.06822) and Bachoc–Couvreur–Zémor (arXiv:1709.00087) stop at
+  dim F² ≤ 3n − 4.
+- Steps 1–3 (`exists_fixed_scheme_of_not_two_by_three_configuration`): without a configuration, a
+  Hankel kernel generator w of a form vanishing on F² has w·P_{2m−ρ} ⊆ F².
+- Corollary T4 in pencil form (`exists_pencil_finrank_ker_ge_of_le_subalgebra_mul`), over any field.
+  It proves Lemmas G and H of the notes by linear algebra in k[X]/(w) instead of singular curves: the
+  pencil is the ratio of two polynomials of degree ≤ ρ − p orthogonal to the subalgebra for the
+  residue pairing (`two_le_finrank_residue_orthogonal_degreeLT`, `finrank_pencil_ker_subalgebra_mul_add_ge`).
+- Lemma K (`exists_codim_two_ideal_of_finrank_sq_eq_succ`) and Step 7 for n = 6
+  (`exists_quadratic_divisor_pencil_of_finrank_eq_six`).
+
+The blueprint's chapter "Spaces of polynomials with a small square" has every node. The companion note
+states the theorem since version 2.3.
+
 ### From the literature, formalised
 
 The reading of Diaz, Roy and Waldschmidt on 24 September 2026 produced twelve

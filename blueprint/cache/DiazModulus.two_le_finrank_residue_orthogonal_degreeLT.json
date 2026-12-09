@@ -1,0 +1,21 @@
+{
+ "theorem_id": "f4453788-1ba1-5200-b57a-06c1426658bf",
+ "theorem_name": "DiazModulus.two_le_finrank_residue_orthogonal_degreeLT",
+ "theorem_title": "Lemma Q: for a subalgebra B of codimension p ≥ 2 in k[X]/(w), the polynomials of degree ≤ deg w − p orthogonal to B for the residue pairing span a space of dimension ≥ 2",
+ "status": "Proved",
+ "formal_statement": "open Polynomial\n\nnamespace DiazModulus\n\n/-- Elementary Lemma G, Lemma Q: for `p ≥ 2` the space `Q = {q ∈ P_{ρ−p} : q mod w ∈ B^⊥}` (orthogonal\nfor `τ = coeff_{ρ−1}`) has dimension `≥ 2`. -/\ntheorem two_le_finrank_residue_orthogonal_degreeLT {k : Type*} [Field k] (ρ p : ℕ) (w : k[X]) (hw : w ≠ 0) (hρ : w.natDegree = ρ)\n    (B : Subalgebra k (AdjoinRoot w))\n    (hp : Module.finrank k (AdjoinRoot w) = Module.finrank k B + p) (hp2 : 2 ≤ p)\n    (Q : Submodule k k[X]) (hQ : ∀ q : k[X], q ∈ Q ↔ q ∈ degreeLT k (ρ - p + 1) ∧\n      ∀ f : k[X], AdjoinRoot.mk w f ∈ B → ((f * q) % w).coeff (ρ - 1) = 0) :\n    2 ≤ Module.finrank k Q := by\n  sorry\n\nend DiazModulus\n",
+ "natural_language_statement": "For $j \\ge 0$, $P_j$ is the space of polynomials of degree at most $j$. For $w \\ne 0$, $A = k[X]/(w)$ and $\\bar u$ is the class of $u \\in k[X]$. Let $k$ be a field, $w$ of degree exactly $\\rho$, $B \\subseteq A$ a $k$-subalgebra with $\\dim A = \\dim B + p$ and $p \\ge 2$, and $Q$ the set of $q \\in P_{\\rho-p}$ such that the coefficient of $X^{\\rho-1}$ in the remainder of $fq$ modulo $w$ is $0$ for every $f$ with $\\bar f \\in B$. Then $\\dim Q \\ge 2$.",
+ "created_at": "2026-12-09T13:25:34.842114+00:00",
+ "tags": [
+  "diaz-modulus-lean",
+  "linear-algebra",
+  "polynomial"
+ ],
+ "preamble": "import Mathlib",
+ "source": "Lemma Q of the elementary proof of Lemma G of C. Perassi, research note on configurations in spaces of polynomials (2026), by linear algebra in k[X]/(w) over any field. In the curve language of the note, Q is the space of sections of ω(−(p − 2)·∞) on the curve glued from P¹ along w and B. Proved from DiazModulus.finrank_residue_orthogonal_subalgebra_eq_codim and DiazModulus.finrank_adjoinRoot_eq_natDegree. Formal proof: Diaz modulus mission, 9 December 2026 (C. Perassi).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "public",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+ "readback": null
+}

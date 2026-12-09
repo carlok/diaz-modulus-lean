@@ -40,7 +40,7 @@
 \title{The Diaz modulus conjecture: a machine-checked spine\\
 \large and the shape of its obstruction}
 \author{Carlo Perassi}
-\date{September 2026\\[2pt]\small Version 2.2, 5 December 2026}
+\date{September 2026\\[2pt]\small Version 2.3, 9 December 2026}
 
 \begin{document}
 \maketitle
@@ -2169,6 +2169,51 @@ on a cubic scroll; Chapter~6 of Eisenbud's \emph{Geometry of Syzygies}, read in 
 (a)--(d) was found in the sources read.
 \end{remark}
 
+\subsection*{Spaces of polynomials with a small square}
+
+The configurations above are pairs of subspaces, of dimensions two and three, whose products lie in a given
+space. Away from the point $u$ the question becomes one about spaces of polynomials over an arbitrary field:
+which of them carry a configuration, and how small can the square of a space be that carries none? Let $k$ be a
+field and $P_j\subseteq k[X]$ the polynomials of degree at most~$j$. A \emph{configuration} in a subspace
+$F\subseteq k[X]$ is a pair of linearly independent $x_1,x_2$ and three linearly independent $y_1,y_2,y_3$ with
+every $x_iy_j\in F$, and $F^{2}$ is the span of the products of two elements of $F$. The function-field versions
+of Freiman's $3k-4$ theorem~\cite{bachoc-couvreur-zemor,couvreur-zemor,tanisali-wessel} describe the spaces
+with $\dim F^{2}\le3\dim F-4$. The next statement goes one step further, in one degree.
+
+\begin{theorem}\label{thm:small-square}
+Let $k$ be algebraically closed, $n\ge6$, and $F\subseteq P_{2n-4}$ a subspace of dimension $n$ with
+$\dim F^{2}\le3n-3$. Then $F$ carries a configuration.
+\end{theorem}
+
+\begin{proof}[Sketch]
+Put $m=2n-4$ and suppose $F$ carries none. A common zero, or no element of degree exactly $m$, puts $F$ after
+division into $P_{2n-5}$, where the pencil $(1,X)$ gives a configuration. For a linear form $\psi$ on $k[X]$
+vanishing on $F^{2}$, the Hankel form $(f,g)\mapsto\psi(fg)$ on $P_m$ is degenerate, and by Sylvester's
+theorem~\cite{sylvester-1851}, \cite[Ch.~1]{iarrobino-kanev} its kernel is $w\cdot P_{m-\rho}$, $\rho$ its rank,
+and $\psi$ vanishes on $w\cdot P_{2m-\rho}$. Two forms of the same rank with non-proportional $w$ would give a
+configuration, and a semicontinuity argument then gives $w\cdot P_{2m-\rho}\subseteq F^{2}$ for the $w$ of maximal
+rank. After the change of variable $f\mapsto X^{m}f(t+1/X)$ at a $t$ with $w(t)\neq0$, $\deg w=\rho$. In
+$A=k[X]/(w)$ let $S$ be the image of $F/f_0$, for an $f_0\in F$ prime to $w$; a non-degenerate form on $A$
+vanishes on $S^{2}$. If $S^{2}=S$ or $S^{3}=S^{2}$, a subalgebra $B$ of codimension $p\ge2$ contains the image
+of $F$, and the ratio $q_2/q_1$ of two polynomials of degree at most $\rho-p$ whose classes are orthogonal to $B$
+for the residue pairing gives a pencil with a three-dimensional kernel in $F$, by one duality count in $A$.
+Otherwise an ideal of $k[S]$ of codimension two in $S$ makes $k[S]$ a subalgebra of codimension $n-5$, and the
+same count applies for $n\ge7$; for $n=6$ the configuration comes from the conductor of $k[S]$ and a binary
+quadratic form, which has a zero because $k$ is algebraically closed.
+\end{proof}
+
+\begin{remark}\label{rem:small-square-status}
+Theorem~\ref{thm:small-square} is Theorem~D of the solo rounds of December 2026, whose notes are in the
+project's \texttt{reports/} folder. Its notes prove the subalgebra case with singular curves and their dualizing
+sheaves; the formal proof replaces them by the linear algebra in $A$ sketched above, over any field, and needs
+algebraic closure only for $f_0$ and for $n=6$. It was not found in the sources
+read~\cite{bachoc-couvreur-zemor,couvreur-zemor,tanisali-wessel}, which stop at $\dim F^{2}\le3\dim F-4$; two
+blind referees, Claude agents, found the notes' proof correct with fixable gaps and did not judge it routine.
+``Not found'' is not ``new''. In the project the theorem is
+\nolinkurl{Diaz.two_by_three_configuration_of_degree_2n_sub_4_of_finrank_sq_le}, and Sylvester's theorem is
+\nolinkurl{Diaz.sylvester_hankel_kernel}; the proof has 50 further nodes, listed in Appendix~\ref{app:certs}.
+\end{remark}
+
 \subsection*{A decomposition that returns to its start}
 
 Splitting the conjecture into cases produces statements that are formally weaker, and it is
@@ -2902,6 +2947,16 @@ Research, 2007 (Narosa, New Delhi). Page numbers cited are those of the 12-page 
 \bibitem{waldschmidt-1981} M.~Waldschmidt, \emph{Transcendance et exponentielles en plusieurs variables},
 Invent. Math. \textbf{63} (1981), 97--127.
 
+\bibitem{sylvester-1851} J.~J.~Sylvester, \emph{On a remarkable discovery in the theory of canonical forms and of
+hyperdeterminants}, Philosophical Magazine (4) \textbf{2} (1851), 391--410.
+\bibitem{iarrobino-kanev} A.~Iarrobino and V.~Kanev, \emph{Power Sums, Gorenstein Algebras, and Determinantal Loci},
+Lecture Notes in Mathematics 1721, Springer, 1999.
+\bibitem{bachoc-couvreur-zemor} C.~Bachoc, A.~Couvreur and G.~Z\'emor, \emph{Towards a function field version of
+Freiman's theorem}, Algebraic Combinatorics \textbf{1} (2018), 501--521; arXiv:1709.00087.
+\bibitem{couvreur-zemor} A.~Couvreur and G.~Z\'emor, \emph{Freiman's $3k-4$ theorem for function fields},
+arXiv:2408.00183 (2024).
+\bibitem{tanisali-wessel} N.~Tan\i{}sal\i{} and M.~Wessel, \emph{High dimensional Riemann--Roch spaces in linear
+spaces with small squares}, arXiv:2609.06822 (2026).
 \end{thebibliography}
 
 
@@ -2922,7 +2977,7 @@ self-contained Lean project at
 which builds from source in one command, depends on no platform, and assumes nothing beyond Lean's
 own three axioms. Where the two differ in naming, the project keeps the platform's spelling.
 
-This is version 2.2 of the note; version 1.0 of 21 September 2026 is the first stable release.
+This is version 2.3 of the note; version 1.0 of 21 September 2026 is the first stable release.
 Version 1.6 follows a reading of the published work of Diaz, Roy, Waldschmidt and Dasgupta--Kakde,
 and corrects attributions throughout: several results below are classical or special cases of
 theirs, and each is attributed in the text. Version 1.7 adds rows for the results of that reading that are
@@ -3094,6 +3149,9 @@ with them every numbered statement of its \S12.1 that has a printed proof is mac
 machine-checked. The mirrored project then held all 739 proved results of the development.
 Version 2.2, of 5 December 2026, cites part~III of Baker's series~\cite{baker-1966} for the constant term of
 Baker's theorem, which part~I does not treat. No statement or proof changes.
+Version 2.3, of 9 December 2026, adds Theorem~\ref{thm:small-square}, on spaces of polynomials with a small
+square, with the sketch of its machine-checked proof; Sylvester's theorem on Hankel forms, its first step, was
+added to the project on the same day. The mirrored project then held all 790 proved results of the development.
 
 The 1973--74 theorem's row stands for a development rather than a single proof: the criterion of
 Waldschmidt 1971, the zero count for exponential polynomials, the construction of 1973 with its
@@ -3301,6 +3359,7 @@ Cor.~\ref{cor:sidon} & Proved & \nolinkurl{DiazModulus.candidate_product_relatio
 Thm~\ref{thm:saturation} & Proved & \nolinkurl{DiazModulus.candidate_one_log_saturation_unconditional} \\
 Cor.~\ref{cor:api} & Proved & \nolinkurl{DiazModulus.candidate_one_log_saturation_unconditional} \\
 Prop.~\ref{prop:kernel} & Proved & \nolinkurl{DiazModulus.candidate_vanishing_ideal} \\
+Thm~\ref{thm:small-square} & Proved & \nolinkurl{DiazModulus.two_by_three_configuration_of_degree_2n_sub_4_of_finrank_sq_le}, \nolinkurl{DiazModulus.sylvester_hankel_kernel}; the steps \nolinkurl{DiazModulus.exists_fixed_scheme_of_not_two_by_three_configuration}, \nolinkurl{DiazModulus.exists_pencil_finrank_ker_ge_of_le_subalgebra_mul}, \nolinkurl{DiazModulus.exists_codim_two_ideal_of_finrank_sq_eq_succ}, \nolinkurl{DiazModulus.exists_quadratic_divisor_pencil_of_finrank_eq_six} \\
 Hermite--Lindemann & Proved & \nolinkurl{DiazModulus.hermite_lindemann_holds} \\
 Baker's theorem & Proved & \nolinkurl{Schanuel.baker_linear_forms_in_logarithms}, \nolinkurl{DiazModulus.baker_two_logs} \\
 \end{longtable}

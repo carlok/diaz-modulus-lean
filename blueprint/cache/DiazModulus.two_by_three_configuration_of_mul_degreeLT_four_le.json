@@ -1,0 +1,21 @@
+{
+ "theorem_id": "9dfd7d4b-f9b1-5115-8cad-bb704de1def8",
+ "theorem_name": "DiazModulus.two_by_three_configuration_of_mul_degreeLT_four_le",
+ "theorem_title": "If w·P₃ ⊆ F for some w ≠ 0, then F has a 2 × 3 configuration: span(1, X) times span(w, wX, wX²)",
+ "status": "Proved",
+ "formal_statement": "open Polynomial\n\nnamespace DiazModulus\n\n/-- Step 5, first case: `w·P₃ ⊆ F` is a configuration (`X = span(1, T)`, `Z = w·P₂`). -/\ntheorem two_by_three_configuration_of_mul_degreeLT_four_le {k : Type*} [Field k] (F : Submodule k k[X]) (w : k[X]) (hw : w ≠ 0)\n    (h : ∀ z ∈ degreeLT k 4, w * z ∈ F) :\n    ∃ (x : Fin 2 → k[X]) (y : Fin 3 → k[X]), LinearIndependent k x ∧ LinearIndependent k y ∧ ∀ i j, x i * y j ∈ F := by\n  sorry\n\nend DiazModulus\n",
+ "natural_language_statement": "For $j \\ge 0$, $P_j$ is the space of polynomials of degree at most $j$. A *configuration* in a subspace $F \\subseteq k[X]$ consists of linearly independent $x_1, x_2 \\in k[X]$ and linearly independent $y_1, y_2, y_3 \\in k[X]$ with $x_i y_j \\in F$ for all $i, j$. Let $k$ be a field, $F \\subseteq k[X]$ a subspace and $w \\ne 0$ with $wz \\in F$ for every $z \\in P_3$. Then $F$ has a configuration.",
+ "created_at": "2026-12-09T13:25:26.882757+00:00",
+ "tags": [
+  "diaz-modulus-lean",
+  "linear-algebra",
+  "polynomial"
+ ],
+ "preamble": "import Mathlib",
+ "source": "Theorem D (degree 2n − 4) of C. Perassi, research note on configurations in spaces of polynomials (2026), Step 5 (w·P₃ = span(1, X)·wP₂ is a configuration). Proved from DiazModulus.two_by_three_configuration_of_pencil_kernel. Formal proof: Diaz modulus mission, 9 December 2026 (C. Perassi).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "public",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+ "readback": null
+}

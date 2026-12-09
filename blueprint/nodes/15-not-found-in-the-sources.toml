@@ -1,11 +1,18 @@
-# Chapter 14. Read by scripts/gen_blueprint.py; see its docstring for the format. A chapter of text only.
+# Chapter 15. Read by scripts/gen_blueprint.py; see its docstring for the format. A chapter of text only.
 
 [chapter]
 title = "Results not found in the sources read"
 text = '''
 This chapter lists the blueprint's results whose \emph{statements} were not found in the literature checked: about 120 local sources (the papers and books of Diaz, Roy, Waldschmidt and Brownawell, those they build on, and Bachoc, Serra and Z\'emor on products of spaces) as of 12 October 2026, and the works citing the key papers as of 5 October 2026. Later checks added the function-field versions of Freiman's theorem \cite{BCZ18,CZ24,Wes24}, which treat squares of a single space, and the sources on scrolls \cite{Rei97,EH87}, \cite[\S6C]{Eis05}, which put the curve of a configuration on a cubic scroll; none of them changes an entry. ``Not found'' never means ``new'': each claim can fall to a source not yet read, and three already have; their source lines say so.
 
-\textbf{What is claimed, and what is not.} For each entry, only that the classification or bound it proves was not found in print. No entry is claimed to need a new idea: every proof is a printed method applied to the new statement, a substitution or a computation, and each entry names the method. Until 22 November 2026 entries~1--3 were ranked as having a step a specialist would not call routine. Two referees, independent Claude agents, re-examined them that day and judged every step routine, as Theorem~B had been judged on 8 November 2026.
+\textbf{What is claimed, and what is not.} For each entry, only that the classification or bound it proves was not found in print; each entry names the printed methods its proof uses. Only the first entry, Theorem~D of the solo rounds, is ranked as having a step a specialist would not call routine. For every other entry no new idea is claimed: every proof is a printed method applied to the new statement, a substitution or a computation. Until 22 November 2026 entries~1--3 of the routine list were ranked as not routine. Two referees, independent Claude agents, re-examined them that day and judged every step routine, as Theorem~B had been judged on 8 November 2026.
+
+\textbf{Not found in the sources read, and not routine.} One result, marked in the dependency graph by a double border.
+\begin{itemize}
+\item \textbf{Theorem~D of the solo rounds} (Chapter~\ref{chap:14-small-squares-of-polynomial-spaces}, Theorem~\ref{thm:two_by_three_configuration_of_degree_2n_sub_4_of_finrank_sq_le}; not the Theorem~D of Chapter~\ref{chap:10-rank-one-configurations}). \emph{Statement:} over an algebraically closed field, an $n$-dimensional space of polynomials of degree at most $2n-4$, $n\ge6$, with $\dim F^{2}\le3n-3$ carries a $2\times3$ configuration. \emph{Not found:} the statement; Couvreur--Z\'emor \cite{CZ24} and Tan\i sal\i--Wessel \cite{TW26}, read in full, and Bachoc--Couvreur--Z\'emor \cite{BCZ18} all stop at $\dim F^{2}\le3n-4$. \emph{Not routine:} two blind referees, independent Claude agents, scored it $9$ and $8$ of $12$ on the rubric of the next paragraph and ranked it here, borderline, for Lemma~K (Lemma~\ref{lem:exists_codim_two_ideal_of_finrank_sq_eq_succ}) and the six-dimensional case (Lemma~\ref{lem:exists_quadratic_divisor_pencil_of_finrank_eq_six}). The label waited until the proof was in Lean and in this blueprint; both hold since 9 December 2026. \emph{Printed methods used:} Sylvester's theorem on Hankel forms \cite{Syl1851}, \cite[Ch.~1]{IK99}; singular curves \cite[Ch.~IV]{Ser59}, which the Lean proof replaces by linear algebra in $k[X]/(w)$; lying over.
+\end{itemize}
+
+\textbf{Routine.} The entries below.
 
 \textbf{The order.} Entries 1--3 are ordered by the totals the two referees gave them on 22 November 2026, on a fixed rubric (distance from print, depth, reach, use in the library; each from $1$ to $3$, at most $12$). Entries 4--7 were scored only before that date and keep their earlier order. The groups after them are not ranked.
 
