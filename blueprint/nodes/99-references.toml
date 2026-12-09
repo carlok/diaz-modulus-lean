@@ -315,3 +315,37 @@ text = '''A.~Iarrobino and V.~Kanev, \emph{Power Sums, Gorenstein Algebras, and 
 key = "Ser59"
 label = "Ser59"
 text = '''J.-P.~Serre, \emph{Groupes alg\'ebriques et corps de classes}, Hermann, Paris, 1959.'''
+
+# The six below were added for the relation of Theorem D (Chapter 14) to Castelnuovo theory, 9 December 2026. Par19,
+# PP15 (Section 2.3), Pet06 and HKL25 (pp. 1-4) were read on the page in their arXiv versions; page numbers cited are
+# those of the arXiv versions. EH82 is cited only as Pereira-Pirio cite it; EKS88 was recalled, not re-read.
+
+[[reference]]
+key = "Par19"
+label = "Par19"
+text = '''E.~Park, On hyperquadrics containing projective varieties, arXiv:1909.04859, 2019. Equation numbers, theorem numbers and pages from arXiv v1.'''
+
+[[reference]]
+key = "PP15"
+label = "PP15"
+text = '''J.~V.~Pereira and L.~Pirio, \emph{An Invitation to Web Geometry}, IMPA Monographs~2, Springer, 2015; arXiv:1107.0595. Proposition numbers and pages from the arXiv version.'''
+
+[[reference]]
+key = "Pet06"
+label = "Pet06"
+text = '''I.~Petrakiev, A step in Castelnuovo theory via Gr\"obner bases, arXiv:math/0604517, 2006. Lemma number and page from arXiv v1.'''
+
+[[reference]]
+key = "EH82"
+label = "EH82"
+text = '''D.~Eisenbud and J.~Harris, \emph{Curves in Projective Space}, S\'eminaire de Math\'ematiques Sup\'erieures~85, Presses de l'Universit\'e de Montr\'eal, 1982.'''
+
+[[reference]]
+key = "EKS88"
+label = "EKS88"
+text = '''D.~Eisenbud, J.~Koh and M.~Stillman, Determinantal equations for curves of high degree, \emph{Amer. J. Math.} 110 (1988), 513--539.'''
+
+[[reference]]
+key = "HKL25"
+label = "HKL25"
+text = '''J.~I.~Han, S.~Kwak and W.~Lee, Hierarchical structure of graded Betti numbers in the quadratic strand, arXiv:2512.14454, 2025. Table and theorem numbers and pages from arXiv v2.'''

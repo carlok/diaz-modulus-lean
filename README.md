@@ -16,7 +16,8 @@ No new transcendence theorem is claimed. The library does have results of its ow
 [chapter 15 of the blueprint](https://carlok.github.io/diaz-modulus-lean/chap-15-not-found-in-the-sources.html)
 lists those not found in the sources read. All but one are routine; the exception is Theorem D of
 the December solo rounds (blueprint chapter 14, proved in Lean on 9 December 2026), on spaces of
-polynomials whose square is small. Not found is not a claim that they are new. The classical results are attributed below, and so are the Lean proofs written by others. The results about Diaz's conjecture are mostly negative: they show which methods
+polynomials whose square is small, equivalently on rational curves that lie on many quadrics
+(chapter 14 places it in Castelnuovo theory). Not found is not a claim that they are new. The classical results are attributed below, and so are the Lean proofs written by others. The results about Diaz's conjecture are mostly negative: they show which methods
 cannot settle it.
 
 ## Contents

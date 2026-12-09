@@ -1,0 +1,9 @@
+one node, codim 2 in N, seed 0: dim F=6 dim F^2=16 (3n-3=15) dim I2=5 rank V(x)I2->Sym3 = 30/30 -> INJECTIVE (config-free)
+one node, codim 2 in N, seed 1: dim F=6 dim F^2=16 (3n-3=15) dim I2=5 rank V(x)I2->Sym3 = 30/30 -> INJECTIVE (config-free)
+one node, codim 2 in N, seed 2: dim F=6 dim F^2=16 (3n-3=15) dim I2=5 rank V(x)I2->Sym3 = 30/30 -> INJECTIVE (config-free)
+one cusp, codim 2 in N: dim F=6 dim F^2=16 (3n-3=15) dim I2=5 rank V(x)I2->Sym3 = 30/30 -> INJECTIVE (config-free)
+two nodes, codim 1 in N (control): dim F=6 dim F^2=15 (3n-3=15) dim I2=6 rank V(x)I2->Sym3 = 33/36 -> NOT injective
+generic F codim 3 in P_8 (control): dim F=6 dim F^2=17 (3n-3=15) dim I2=4 rank V(x)I2->Sym3 = 24/24 -> INJECTIVE (config-free)
+one node (2,11,-3), codim 2: dim F=6 dim F^2=16 (3n-3=15) dim I2=5 rank V(x)I2->Sym3 = 30/30 -> INJECTIVE (config-free)
+generic F in P_7 (deg <= 2n-5), seed 0 (expect NOT injective): dim F=6 dim F^2=15 (3n-3=15) dim I2=6 rank V(x)I2->Sym3 = 34/36 -> NOT injective
+generic F in P_7 (deg <= 2n-5), seed 1 (expect NOT injective): dim F=6 dim F^2=15 (3n-3=15) dim I2=6 rank V(x)I2->Sym3 = 34/36 -> NOT injective

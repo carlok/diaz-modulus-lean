@@ -104,6 +104,49 @@ Couvreur–Zémor (arXiv:2408.00183), Tanısalı–Wessel (arXiv:2609.06822) and
 and the label in chapter 15 ("Results not found in the sources read"). The name "Theorem D" here is
 the notes' name. It is not the Theorem D of `docs/results-diaz.md` (the barrier ℒ_u).
 
+## Palomar pre-check and Castelnuovo theory (9 December 2026)
+
+**Pre-check.** A draft Palomar submission of Theorem D went to two blind readers, Claude agents
+applying Palomar's notability anchors. Both gave 3 of 5 (`rejected`), and both, independently,
+named the same gap: Castelnuovo theory. Through the curve dictionary, F gives a rational curve C
+of degree ≤ 2r − 2 in ℙʳ (r = n − 1); dim F² ≤ 3r says C lies on at least C(r − 1, 2) quadrics,
+the count for a surface scroll; and a configuration is a 2 × 3 matrix of linear forms whose minors
+vanish on C. Neither reader decided whether Theorem D follows from that theory. They also asked
+for Wessel (arXiv:2405.10724). Summary: `castelnuovo/PRECHECK_VERDICT.md`.
+
+**Two prior-art readings.** Two further Claude agents (not humans) then read the Castelnuovo
+literature: the first (`castelnuovo/CASTELNUOVO.md`), and a second that tried to refute it
+(`castelnuovo/CASTELNUOVO_R2.md`). The second confirmed the first, with refinements. What both
+support, or what the second checked at the source:
+
+- Theorem D does not follow from the printed results read: Park (arXiv:1909.04859: (1.1) p. 2,
+  Thms. 1.2–1.4 pp. 2–3, Prop. 3.1 p. 5), Pereira–Pirio (arXiv:1107.0595, Props. 2.3.2 p. 66 and
+  2.3.14 p. 73, with Eisenbud–Harris 1982 as cited there), Petrakiev (arXiv:math/0604517, Lemma 3.3
+  p. 10) and Han–Kwak–Lee (arXiv:2512.14454, Tables 1–2 pp. 2–3, Thms. A, F).
+- Range. The generalized Castelnuovo lemma applied to points of the curve gives a configuration
+  for dim F² ≤ 3n − 5; at dim F² = 3n − 4 Park's Proposition 3.1(2), the case k = c of its
+  hypothesis 1 ≤ k ≤ c in characteristic 0, gives only that the curve is arithmetically
+  Cohen–Macaulay; dim F² = 3n − 3 is the case k = c + 1, beyond Proposition 3.1, and no printed
+  result read reaches it. For base-point-free F of degree exactly 2n − 4, Park's (1.1) already
+  forces dim F² ≥ 3n − 4, so the first range is empty there.
+- Park, Petrakiev and Han–Kwak–Lee work in characteristic 0; Theorem D holds over every
+  algebraically closed field.
+- A configuration does not put C on a surface of minimal degree: rational curves with r − 2 general
+  nodes, at 3n − 4, lie on none for r ≥ 6 (on a scroll they would have class 2H, as Han–Kwak–Lee
+  Thm. F prints independently). For r = 5 the Veronese surface occurs, exactly when
+  O_C(1) ≅ ω_C^{⊗2}.
+- Sharpness: at n = 6 a configuration-free F of degree 8 with dim F² = 16 = 3n − 2 exists (one node
+  f(3) = 7f(−5), F of codimension 2 in its space; checked exactly over ℚ in
+  `castelnuovo/sharp_n6.py`, output `castelnuovo/sharp_n6.out`). For n ≥ 7 sharpness is open.
+- The function-field Freiman papers (Couvreur–Zémor, Tanısalı–Wessel, Wessel 2024) stop at
+  3k − 4 or below.
+
+**Outcome.** The statement was not found in the sources read, which now include Castelnuovo
+theory. Blueprint chapter 14 has a section "Relation to Castelnuovo theory" with the geometric
+form and the sharpness example, and chapter 15 names these sources and the range. The tier label
+is unchanged; it still rests on "not found in the sources read", and no human has checked the
+readings.
+
 ## Erratum found in the literature
 
 **E1.** arXiv:1403.4167 (Feital Abrantes–Contiero–Martins), the genus-5 example after the
