@@ -9,10 +9,12 @@
 # The blueprint is generated from Prove2Me nodes only (scripts/gen_blueprint.py): the nodes marked
 # `root = true` in blueprint/nodes/*.toml and the import closure of their accepted proofs. A
 # theorem that is not a Prove2Me node, or a node outside that closure, cannot be a blueprint node
-# until a chapter is written for it. As of 2026-12-11 that is 52 of the 360 audited theorems:
-# 36 library theorems (most of them the `_unconditional` forms of Diaz/RoyUnconditional.lean and
+# until a chapter is written for it. As of 2026-12-11 that is 54 of the 380 audited theorems:
+# 38 library theorems (most of them the `_unconditional` forms of Diaz/RoyUnconditional.lean and
 # the original rigidity development) and 16 Prove2Me nodes outside the closure.
 [audit_not_in_blueprint]
+"Diaz.diaz_iff_no_candidate" = "library theorem, not a Prove2Me node; pinned in Challenge.lean (Diaz/Mirror/diaz_iff_no_candidate.lean)"
+"Diaz.diaz_of_sfe" = "library theorem, not a Prove2Me node; pinned in Challenge.lean (Diaz/SFE.lean)"
 "Diaz.algebraic_modulus_log_multiplier_rational_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
 "Diaz.candidate_cube_and_axis_multiple_not_mem_logAlgTilde_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
 "Diaz.candidate_div_sq_sub_not_mem_logAlgTilde_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"

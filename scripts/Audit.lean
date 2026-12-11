@@ -419,3 +419,7 @@ import Diaz
 #print axioms Diaz.recip_pi_log_of_torsion_rational_modulus
 #print axioms Diaz.torsion_rational_modulus_unique
 #print axioms Diaz.torus_coeff_poly
+
+-- Pinned in Challenge.lean (comparator.json) and not audited above (11 December 2026).
+#print axioms Diaz.diaz_iff_no_candidate
+#print axioms Diaz.diaz_of_sfe

@@ -21,7 +21,11 @@ Usage, from the project root:
          [root_not_audited] with a reason;
       S3 no exception is stale (its rule would pass without it) and every reason is non-empty;
       S4 every theorem comparator.json pins is in Audit.lean;
-      S5 blueprint/lean_status.json has an entry for every blueprint name and no other.
+      S5 blueprint/lean_status.json has an entry for every blueprint name and no other;
+      S6 comparator.json pins exactly the theorems stated in Challenge.lean, with no definition
+         holes and the three standard axioms, and challenge.sha256 (`sha256sum` format) lists
+         the SHA-256 of Challenge.lean and of every file under Challenge/, and no other file
+         (so a change to a pinned statement or definition shows up as a checksum change).
 
   python3 scripts/check_ledgers.py check --env-audit ENV.json [--json FILE]
       The static checks, and against ENV.json (written by `scripts/EnvAudit.lean --json`):
@@ -43,7 +47,9 @@ Exit status 0 when every check passes, 1 otherwise.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
+import re
 import sys
 import tomllib
 from pathlib import Path
@@ -56,6 +62,8 @@ import gen_blueprint  # noqa: E402  (the blueprint's own reading of the node fil
 AUDIT = ROOT / "scripts" / "Audit.lean"
 EXCEPTIONS = ROOT / "scripts" / "ledger_exceptions.toml"
 COMPARATOR = ROOT / "comparator.json"
+CHALLENGE = ROOT / "Challenge.lean"
+CHALLENGE_SHA = ROOT / "challenge.sha256"
 STATUS = gen_blueprint.LEAN_STATUS
 STANDARD = {"propext", "Classical.choice", "Quot.sound"}
 
@@ -80,6 +88,32 @@ def pinned_names() -> list[str]:
     if not COMPARATOR.exists():
         return []
     return list(json.loads(COMPARATOR.read_text(encoding="utf-8"))["theorem_names"])
+
+
+def challenge_theorems() -> list[str]:
+    """The fully qualified names of the theorems stated in Challenge.lean (top-level namespaces)."""
+    if not CHALLENGE.exists():
+        return []
+    names, namespace = [], None
+    for line in CHALLENGE.read_text(encoding="utf-8").splitlines():
+        if match := re.match(r"namespace (\S+)\s*$", line):
+            namespace = match.group(1)
+        elif re.match(r"end \S+\s*$", line):
+            namespace = None
+        elif match := re.match(r"theorem (\S+)", line):
+            names.append(f"{namespace}.{match.group(1)}" if namespace else match.group(1))
+    return names
+
+
+def challenge_files() -> list[Path]:
+    """Challenge.lean and the definition files under Challenge/."""
+    files = [CHALLENGE] if CHALLENGE.exists() else []
+    return files + sorted((ROOT / "Challenge").rglob("*.lean"))
+
+
+def challenge_digests() -> dict[str, str]:
+    return {path.relative_to(ROOT).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
+            for path in challenge_files()}
 
 
 def static_checks(results: dict) -> list[str]:
@@ -127,6 +161,34 @@ def static_checks(results: dict) -> list[str]:
     for name in sorted(set(status) - blueprint):
         failures.append(f"S5 {name}: entry in {STATUS.relative_to(ROOT)} for a name that is no "
                         "longer in the blueprint; run `check_ledgers.py write-status`")
+
+    # S6
+    if CHALLENGE.exists() or COMPARATOR.exists():
+        config = json.loads(COMPARATOR.read_text(encoding="utf-8")) if COMPARATOR.exists() else {}
+        stated = challenge_theorems()
+        if sorted(stated) != sorted(pinned):
+            failures.append("S6 comparator.json theorem_names differ from the theorems of "
+                            f"Challenge.lean: only in Challenge {sorted(set(stated) - set(pinned))}, "
+                            f"only in comparator.json {sorted(set(pinned) - set(stated))}")
+        if config.get("definition_names"):
+            failures.append("S6 comparator.json: definition_names must stay empty (the pinned "
+                            "definitions are compared in full, not as holes)")
+        if sorted(config.get("permitted_axioms", [])) != sorted(STANDARD):
+            failures.append(f"S6 comparator.json: permitted_axioms must be {sorted(STANDARD)}")
+        actual = challenge_digests()
+        recorded = {}
+        if CHALLENGE_SHA.exists():
+            for line in CHALLENGE_SHA.read_text(encoding="utf-8").splitlines():
+                if line.strip() and not line.startswith("#"):
+                    digest, path = line.split(maxsplit=1)
+                    recorded[path.lstrip("*")] = digest
+        for path in sorted(set(actual) | set(recorded)):
+            if actual.get(path) != recorded.get(path):
+                failures.append(f"S6 {path}: {CHALLENGE_SHA.name} records {recorded.get(path)}, the "
+                                f"file hashes to {actual.get(path)}; a change to the pinned statements "
+                                "must update the checksum in the same commit, for review "
+                                "(`sha256sum Challenge.lean Challenge/*.lean > challenge.sha256`)")
+        results["challenge_sha256"] = actual
 
     results.update({
         "audit_names": len(audit_set),
