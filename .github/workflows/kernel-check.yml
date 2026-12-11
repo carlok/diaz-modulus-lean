@@ -1,0 +1,145 @@
+name: Kernel check
+
+# Builds the library from source, with no restored Diaz build (only Mathlib's own cache is
+# fetched), exports it and replays the export through the kernel, with the `lake check` of the
+# toolchain in lean-toolchain (Lean 4.35 and later). `lake check` builds and exports inside a
+# bubblewrap sandbox and fails on any axiom beyond propext, Classical.choice and Quot.sound. With
+# `--paranoid` it also runs the external checkers bundled with the toolchain: leanchecker-paranoid,
+# lean4lean, nanoda, con-leche and con-ron.
+#
+# Plain `lake check` on every push to master and every pull request; `--paranoid` weekly, on a
+# manual run (unless unticked), and whenever lean-toolchain, lake-manifest.json or lakefile.toml
+# change. The CI workflow keeps its cached build for fast feedback; this one is the slow, clean
+# one, in its own workflow so that a push does not cancel a weekly run.
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+    inputs:
+      paranoid:
+        description: "Also run the bundled external checkers (lake check --paranoid)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
+jobs:
+  lake-check:
+    name: Clean build and kernel replay
+    runs-on: ubuntu-latest
+    # The runtime on 771 modules is not measured yet; GitHub's limit for a job is 360 minutes.
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Choose plain or paranoid
+        id: mode
+        env:
+          EVENT: ${{ github.event_name }}
+          PARANOID_INPUT: ${{ inputs.paranoid }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: |
+          paranoid=false
+          base=""
+          case "$EVENT" in
+            schedule) paranoid=true ;;
+            workflow_dispatch) if [ "$PARANOID_INPUT" = "true" ]; then paranoid=true; fi ;;
+            pull_request) base="$PR_BASE" ;;
+            push) base="$PUSH_BEFORE" ;;
+          esac
+          if [ -n "$base" ] && [ "$base" != "0000000000000000000000000000000000000000" ]; then
+            if git fetch --quiet --no-tags --depth=1 origin "$base"; then
+              changed=$(git diff --name-only "$base" HEAD -- lean-toolchain lake-manifest.json lakefile.toml)
+              if [ -n "$changed" ]; then
+                echo "toolchain or dependencies changed: $changed"
+                paranoid=true
+              fi
+            else
+              echo "::warning::could not fetch $base; running plain lake check"
+            fi
+          fi
+          echo "paranoid=$paranoid" >> "$GITHUB_OUTPUT"
+          echo "paranoid: $paranoid"
+      - name: Free disk space for the build and the export
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with:
+          build: false
+          test: false
+          lint: false
+          # No restored .lake: Diaz is rebuilt from source. Mathlib's cache is still fetched
+          # (`use-mathlib-cache` stays "auto").
+          use-github-cache: false
+      - name: Nothing of Diaz is prebuilt
+        run: |
+          if compgen -G ".lake/build/lib/lean/Diaz*" > /dev/null; then
+            echo "::error::Diaz build outputs exist before lake check"
+            exit 1
+          fi
+          echo "no Diaz build outputs before lake check"
+      - name: Install bubblewrap for lake check's sandbox
+        # Ubuntu 24.04 restricts unprivileged user namespaces through AppArmor,
+        # which `bwrap` needs for the sandbox; the runner is disposable.
+        run: |
+          sudo apt-get update -qq >/dev/null
+          sudo apt-get install -y -qq bubblewrap >/dev/null
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - name: lake check
+        env:
+          PARANOID: ${{ steps.mode.outputs.paranoid }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/audit"
+          flag=""
+          if [ "$PARANOID" = "true" ]; then flag="--paranoid"; fi
+          start=$(date +%s)
+          set +e
+          lake check $flag 2>&1 | tee "$RUNNER_TEMP/audit/lake-check.log"
+          status=${PIPESTATUS[0]}
+          set -e
+          python3 - "$status" "$PARANOID" "$(( $(date +%s) - start ))" "$RUNNER_TEMP/audit" <<'PY'
+          import json
+          import pathlib
+          import sys
+
+          status, paranoid, seconds, out = sys.argv[1:]
+          log = (pathlib.Path(out) / "lake-check.log").read_text(errors="replace").splitlines()
+          keep = ("kernel", "axiom", "accept", "reject", "checker")
+          record = {
+              "tool": "lake check",
+              "paranoid": paranoid == "true",
+              "exit_status": int(status),
+              "seconds": int(seconds),
+              "ok": status == "0",
+              "verdict_lines": [line for line in log if any(k in line.lower() for k in keep)][-60:],
+          }
+          (pathlib.Path(out) / "lake-check.json").write_text(json.dumps(record, indent=1) + "\n")
+          PY
+          exit "$status"
+      - name: Record the exact versions
+        if: ${{ always() }}
+        env:
+          LEAN_ACTION: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        run: |
+          mkdir -p "$RUNNER_TEMP/audit"
+          python3 scripts/ci_record.py --job lake-check --out "$RUNNER_TEMP/audit/verification.json" \
+            --result lake_check="$RUNNER_TEMP/audit/lake-check.json"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: ${{ always() }}
+        with:
+          name: verification-lake-check
+          path: ${{ runner.temp }}/audit/
+          retention-days: 90
+          if-no-files-found: warn

@@ -1,0 +1,34 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Diaz.two_by_three_configuration_of_degree_2n_sub_4_of_finrank_sq_le",
+    "Diaz.sylvester_hankel_kernel",
+    "Diaz.hermite_lindemann",
+    "Diaz.six_exponentials",
+    "Diaz.five_exponentials",
+    "Diaz.four_exponentials_trdeg_one",
+    "Diaz.two_algebraically_independent_of_exp_column",
+    "Diaz.transcendence_criterion",
+    "Diaz.expPoly_zero_count",
+    "Diaz.e_pi_transcendence",
+    "Diaz.strongSixExponentials",
+    "Diaz.roy_rank_bound",
+    "Diaz.diaz_iff_no_candidate",
+    "Diaz.diaz_of_sfe",
+    "GelfondSchneider.gelfond_schneider",
+    "Transcendence.baker_linear_forms_in_logarithms",
+    "Transcendence.exp_e_or_exp_e_sq_transcendental",
+    "Transcendence.cartesian_schwarz",
+    "Transcendence.schneider_lang_cartesian",
+    "linearIndependent_exp",
+    "algebraicIndependent_exp"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -13,3 +13,14 @@ rev = "v4.36.0"
 
 [[lean_lib]]
 name = "Diaz"
+
+# The pinned statements (Challenge.lean) and the module that answers them with the library's
+# theorems (Solution.lean), judged by `lake comparator` against comparator.json in CI. Not default
+# targets: Challenge's theorems are `sorry`, and `lake check` judges the default targets.
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

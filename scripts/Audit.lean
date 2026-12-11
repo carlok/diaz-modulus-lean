@@ -1,12 +1,16 @@
 /-
 Axiom audit of the headline results: the theorems `README.md` presents under
 "The classical theorems", "What is proved", "Four exponentials in transcendence
-degree one" and "What is assumed", and the two theorems of `Diaz/Palomar.lean`.
+degree one" and "What is assumed", the two theorems of `Diaz/Palomar.lean`, and
+every root of the blueprint (`root = true` in `blueprint/nodes/*.toml`).
 
 `scripts/check_axioms.py` runs this file and fails unless every theorem below
 depends on `propext`, `Classical.choice` and `Quot.sound` only. It is a module, like
 every `.lean` file of the repository; `#print axioms` reads the axioms of imported
-theorems across module boundaries.
+theorems across module boundaries, from the summary each `.olean` records (Lean 4.35
+and later). `scripts/EnvAudit.lean` recomputes them from the declarations' bodies, and
+`scripts/check_ledgers.py` checks that this list, the blueprint and `comparator.json`
+agree.
 -/
 module
 
@@ -394,3 +398,28 @@ import Diaz
 #print axioms Diaz.two_by_three_configuration_of_le_subalgebra_mul
 #print axioms Diaz.two_by_three_configuration_of_fixed_scheme_of_natDegree_eq
 #print axioms Diaz.two_by_three_configuration_of_degree_2n_sub_4_of_finrank_sq_le
+
+-- Blueprint roots that had no line here (ledger reconciliation, 11 December 2026). Every root of
+-- blueprint/nodes is audited; scripts/check_ledgers.py checks it.
+#print axioms Diaz.box_ray_lower_bound
+#print axioms Diaz.det_pencil_eq_conic
+#print axioms Diaz.diaz_of_strong_five_exponentials
+#print axioms Diaz.exists_boxHilb_family
+#print axioms Diaz.exists_translation_algEquiv
+#print axioms Diaz.generic_period_never_enters
+#print axioms Diaz.generic_quadratic_relation_is_norm
+#print axioms Diaz.laurent_involution_class_space_cyclic_form
+#print axioms Diaz.laurent_polynomial_class_conj_hull_two_orbit_form
+#print axioms Diaz.laurent_real_pencil_class_space_u_multiplier_triple
+#print axioms Diaz.le_hME_constant
+#print axioms Diaz.log_pair_rigid_of_trdeg_one
+#print axioms Diaz.log_two_log_three_not_both_rational
+#print axioms Diaz.no_vanishing_coeff
+#print axioms Diaz.power_hull_strong_six_exp_configuration_iff
+#print axioms Diaz.recip_pi_log_of_torsion_rational_modulus
+#print axioms Diaz.torsion_rational_modulus_unique
+#print axioms Diaz.torus_coeff_poly
+
+-- Pinned in Challenge.lean (comparator.json) and not audited above (11 December 2026).
+#print axioms Diaz.diaz_iff_no_candidate
+#print axioms Diaz.diaz_of_sfe

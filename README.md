@@ -93,7 +93,10 @@ The three registered entries stay in their extract repositories:
 An earlier submission surface in this repository (`Challenge.lean`,
 `Solution.lean`, `comparator.json`, `formalization.yaml`) predated the
 module-system rule and was never submitted; it was removed with the module
-conversion and remains in the git history.
+conversion and remains in the git history. The `Challenge.lean`, `Challenge/`,
+`Solution.lean` and `comparator.json` now at the root are not a submission: they
+pin the statements of the headline theorems, and CI judges the library against
+them with the toolchain's `lake comparator`.
 
 Submissions to Palomar go to <https://submit.palomar-registry.org/> and are made
 by a responsible author or maintainer.
