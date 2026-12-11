@@ -9,8 +9,14 @@ holds one `#print axioms` line per headline theorem, and fails unless
   * no theorem depends on anything beyond propext, Classical.choice and
     Quot.sound (so no sorryAx, no Lean.ofReduceBool, no custom axiom).
 
-Run it from the Lean project root after `lake build`.
+Run it from the Lean project root after `lake build`:
+
+    python3 scripts/check_axioms.py [AUDIT_FILE] [--json FILE]
+
+With `--json`, it also writes {"theorems": {name: [axioms]}, "failures": [...], "ok": bool}.
 """
+import argparse
+import json
 import pathlib
 import re
 import subprocess
@@ -18,7 +24,11 @@ import sys
 
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 
-audit = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "scripts/Audit.lean")
+parser = argparse.ArgumentParser(description="Axiom audit for the headline theorems.")
+parser.add_argument("audit", nargs="?", default="scripts/Audit.lean")
+parser.add_argument("--json", type=pathlib.Path, help="write the reports here")
+args = parser.parse_args()
+audit = pathlib.Path(args.audit)
 expected = [
     line.split()[2]
     for line in audit.read_text(encoding="utf-8").splitlines()
@@ -50,6 +60,15 @@ for name in expected:
     elif reports[name] - ALLOWED:
         failures.append(f"{name}: non-standard axioms {sorted(reports[name] - ALLOWED)}")
 
+if args.json:
+    args.json.write_text(json.dumps({
+        "tool": "scripts/check_axioms.py",
+        "audit_file": str(audit),
+        "allowed": sorted(ALLOWED),
+        "theorems": {name: sorted(reports[name]) if name in reports else None for name in expected},
+        "failures": failures,
+        "ok": not failures,
+    }, indent=1) + "\n", encoding="utf-8")
 for failure in failures:
     print(f"::error::{failure}")
 if failures:

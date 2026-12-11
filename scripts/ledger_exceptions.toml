@@ -1,0 +1,73 @@
+# Exceptions to the ledger rules that scripts/check_ledgers.py enforces.
+#
+# Each entry names one declaration and gives the reason the rule does not apply to it. An entry
+# that is no longer needed (the declaration left Audit.lean, or became a blueprint node, or was
+# added to Audit.lean) is an error, so this list cannot go stale.
+
+# Rule: every theorem `scripts/Audit.lean` audits is a blueprint node.
+#
+# The blueprint is generated from Prove2Me nodes only (scripts/gen_blueprint.py): the nodes marked
+# `root = true` in blueprint/nodes/*.toml and the import closure of their accepted proofs. A
+# theorem that is not a Prove2Me node, or a node outside that closure, cannot be a blueprint node
+# until a chapter is written for it. As of 2026-12-11 that is 52 of the 360 audited theorems:
+# 36 library theorems (most of them the `_unconditional` forms of Diaz/RoyUnconditional.lean and
+# the original rigidity development) and 16 Prove2Me nodes outside the closure.
+[audit_not_in_blueprint]
+"Diaz.algebraic_modulus_log_multiplier_rational_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.candidate_cube_and_axis_multiple_not_mem_logAlgTilde_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.candidate_div_sq_sub_not_mem_logAlgTilde_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.candidate_laurent_conj_hull_class_not_mem_logAlgTilde_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.candidate_multiplier_module_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.candidate_no_vanishing_coeff" = "library theorem, not a Prove2Me node (Diaz/Rigidity.lean)"
+"Diaz.candidate_power_pair_not_both_mem_logAlgTilde_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.candidate_rational_conj_hull_criterion_not_mem_logAlgTilde_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.candidate_real_pencil_not_both_mem_logAlgTilde_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.candidate_sum_div_sq_sub_not_mem_logAlgTilde_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.candidate_two_pole_not_both_mem_logAlgTilde_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.coeff_indistinguishable" = "library theorem, not a Prove2Me node (Diaz/Palomar.lean)"
+"Diaz.conj_eq_rho_div" = "library theorem, not a Prove2Me node (Diaz/Closure.lean)"
+"Diaz.diaz_2007_cor1_PQ_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.diaz_2007_cor2_P1_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.diaz_2007_cor2_P_consequences_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.diaz_2007_cor3_Q_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.diaz_2007_cor4_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.diaz_2007_cor5_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.diaz_2007_cor6_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.diaz_2007_cor7_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.diaz_2007_th4_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.diaz_2007_th5_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.diaz_2007_th6_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.diaz_2007_th7_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.exists_algHom_of_transcendental" = "library theorem, not a Prove2Me node (Diaz/Palomar.lean)"
+"Diaz.four_exponentials_trdeg_one_of_singular" = "library theorem, not a Prove2Me node (Diaz/FourExponentialsSingular.lean)"
+"Diaz.logAlgTilde_adjoin_circle_point_no_two_by_three_configuration_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.no_vanishing_coeff_matrix" = "library theorem, not a Prove2Me node (Diaz/Rigidity.lean)"
+"Diaz.nonreal_two_point_fibre_pi_sq_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.pi_powers_not_both_mem_logAlgTilde_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.span_insert_one_exp_mem_Qbar_eq_logAlgTilde" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.strongSixExponentials" = "library theorem, not a Prove2Me node (Diaz/StrongSixExponentials.lean)"
+"Diaz.strongSixExponentials_of_multiplicityEstimateElem" = "library theorem, not a Prove2Me node (Diaz/StrongSixExponentials.lean)"
+"Diaz.strong_six_exponentials_quotient_form_unconditional" = "library theorem, not a Prove2Me node (Diaz/RoyUnconditional.lean)"
+"Diaz.torus_hilbert_side_complex" = "library theorem, not a Prove2Me node (Diaz/HilbertSide.lean)"
+
+"Diaz.candidate_indistinguishable" = "Prove2Me node Diaz.candidate_indistinguishable, outside the import closure of the roots (Diaz/Instantiation.lean)"
+"Diaz.candidate_log_mul_real_iff_rat_conj" = "Prove2Me node DiazModulus.candidate_log_mul_real_iff_rat_conj, outside the import closure of the roots (Diaz/Mirror/candidate_log_mul_real_iff_rat_conj.lean)"
+"Diaz.candidate_no_vanishing_coeff_Qbar" = "Prove2Me node Diaz.candidate_no_vanishing_coeff_Qbar, outside the import closure of the roots (Diaz/Instantiation.lean)"
+"Diaz.candidate_one_log_saturation_unconditional" = "Prove2Me node DiazModulus.candidate_one_log_saturation_unconditional, outside the import closure of the roots (Diaz/Mirror/candidate_one_log_saturation_unconditional.lean)"
+"Diaz.conj_comm" = "Prove2Me node Diaz.conj_comm, outside the import closure of the roots (Diaz/Transfer.lean)"
+"Diaz.conj_mem_hull" = "Prove2Me node Diaz.conj_mem_hull, outside the import closure of the roots (Diaz/Closure.lean)"
+"Diaz.diaz_of_exp_not_real_irrational_angle_period_aligned_norm_rat_mult" = "Prove2Me node DiazModulus.diaz_of_exp_not_real_irrational_angle_period_aligned_norm_rat_mult, outside the import closure of the roots (Diaz/Mirror/diaz_of_exp_not_real_irrational_angle_period_aligned_norm_rat_mult.lean)"
+"Diaz.eqOn_hull" = "Prove2Me node Diaz.eqOn_hull, outside the import closure of the roots (Diaz/Closure.lean)"
+"Diaz.exists_conj_intertwining" = "Prove2Me node Diaz.exists_conj_intertwining, outside the import closure of the roots (Diaz/Transfer.lean)"
+"Diaz.exists_ringHom_of_transcendental" = "Prove2Me node Diaz.exists_ringHom_of_transcendental, outside the import closure of the roots (Diaz/Axioms.lean)"
+"Diaz.four_nodes_candidate" = "Prove2Me node Diaz.four_nodes_candidate, outside the import closure of the roots (Diaz/Nodes.lean)"
+"Diaz.kronecker_factorisation" = "Prove2Me node DiazModulus.kronecker_factorisation, outside the import closure of the roots (Diaz/Mirror/kronecker_factorisation.lean)"
+"Diaz.model_falsifies" = "Prove2Me node Diaz.model_falsifies, outside the import closure of the roots (Diaz/Exponential.lean)"
+"Diaz.no_algebraic_generalized_line_unconditional" = "Prove2Me node DiazModulus.no_algebraic_generalized_line_unconditional, outside the import closure of the roots (Diaz/Mirror/no_algebraic_generalized_line_unconditional.lean)"
+"Diaz.no_first_order_arithmetic_operator" = "Prove2Me node DiazModulus.no_first_order_arithmetic_operator, outside the import closure of the roots (Diaz/Mirror/no_first_order_arithmetic_operator.lean)"
+"Diaz.no_first_order_arithmetic_operator_unconditional" = "Prove2Me node DiazModulus.no_first_order_arithmetic_operator_unconditional, outside the import closure of the roots (Diaz/Mirror/no_first_order_arithmetic_operator_unconditional.lean)"
+
+# Rule: every blueprint root (`root = true`) is audited in scripts/Audit.lean.
+#
+# Empty: the 18 roots that had no `#print axioms` line were added to Audit.lean on 2026-12-11.
+[root_not_audited]
