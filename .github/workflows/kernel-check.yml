@@ -7,15 +7,17 @@ name: Kernel check
 # `--paranoid` it also runs the external checkers bundled with the toolchain: leanchecker-paranoid,
 # lean4lean, nanoda, con-leche and con-ron.
 #
-# Plain `lake check` on every push to master and every pull request; `--paranoid` weekly, on a
-# manual run (unless unticked), and whenever lean-toolchain, lake-manifest.json or lakefile.toml
-# change. The CI workflow keeps its cached build for fast feedback; this one is the slow, clean
-# one, in its own workflow so that a push does not cancel a weekly run.
+# `--paranoid` weekly and on a manual run (unless unticked). The CI workflow keeps its cached
+# build for fast feedback; this one is the slow, clean one, in its own workflow.
+#
+# Push and pull-request triggers are off until one run has passed on a hosted runner. The first
+# run (2026-12-11, PR #6) lost its runner after about 4 hours in `lake check`, with no log left,
+# which GitHub attributes to a job that starves the runner of memory or CPU. The export covers
+# everything Diaz imports, Mathlib included, so the replay is large. The job now adds swap and
+# logs memory once a minute. When a run passes, its time and peak memory go here, and push and
+# pull_request can come back (the step "Choose plain or paranoid" still handles both events).
 
 on:
-  push:
-    branches: [master]
-  pull_request:
   schedule:
     - cron: "23 4 * * 1"
   workflow_dispatch:
@@ -36,7 +38,8 @@ jobs:
   lake-check:
     name: Clean build and kernel replay
     runs-on: ubuntu-latest
-    # The runtime on 771 modules is not measured yet; GitHub's limit for a job is 360 minutes.
+    # The runtime is not measured yet (the first run died after 237 minutes); GitHub's limit for
+    # a job on a hosted runner is 360 minutes.
     timeout-minutes: 355
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -97,6 +100,36 @@ jobs:
           sudo apt-get update -qq >/dev/null
           sudo apt-get install -y -qq bubblewrap >/dev/null
           sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - name: Add swap and start a memory log
+        # A standard hosted Linux runner has 16 GB of memory. 24 GB of swap on the larger /mnt
+        # disk lets a peak spill to disk instead of killing the runner. The log records memory
+        # and the largest process once a minute; it is uploaded with the other records and also
+        # printed after `lake check`.
+        run: |
+          dir=/mnt
+          if [ ! -d /mnt ] || [ "$(df -BG --output=avail /mnt | tail -1 | tr -dc 0-9)" -lt 30 ]; then dir=/; fi
+          swap="$dir/kernel-check.swap"
+          sudo swapoff -a || true
+          if sudo fallocate -l 24G "$swap" && sudo chmod 600 "$swap" \
+              && sudo mkswap "$swap" >/dev/null && sudo swapon "$swap"; then
+            echo "swap: 24 GB at $swap"
+          else
+            echo "::warning::could not add swap at $swap; lake check runs without it"
+          fi
+          free -m
+          df -h / /mnt
+          mkdir -p "$RUNNER_TEMP/audit"
+          cat > "$RUNNER_TEMP/memlog.sh" <<'SH'
+          #!/usr/bin/env bash
+          while true; do
+            mem=$(free -m | awk '/^Mem:/ {print $3}')
+            swp=$(free -m | awk '/^Swap:/ {print $3}')
+            top=$(ps -eo rss=,comm= --sort=-rss | head -1 | awk '{printf "%s:%dMB", $2, $1 / 1024}')
+            echo "$(date -u +%H:%M:%S) mem_used_mb=$mem swap_used_mb=$swp top=$top"
+            sleep 60
+          done
+          SH
+          nohup bash "$RUNNER_TEMP/memlog.sh" > "$RUNNER_TEMP/audit/memory.log" 2>&1 &
       - name: lake check
         env:
           PARANOID: ${{ steps.mode.outputs.paranoid }}
@@ -128,6 +161,15 @@ jobs:
           (pathlib.Path(out) / "lake-check.json").write_text(json.dumps(record, indent=1) + "\n")
           PY
           exit "$status"
+      - name: Memory during the run
+        if: ${{ always() }}
+        run: |
+          log="$RUNNER_TEMP/audit/memory.log"
+          if [ -f "$log" ]; then
+            echo "peak used memory (MB): $(sed -n 's/.*mem_used_mb=\([0-9]*\).*/\1/p' "$log" | sort -n | tail -1)"
+            echo "peak used swap (MB): $(sed -n 's/.*swap_used_mb=\([0-9]*\).*/\1/p' "$log" | sort -n | tail -1)"
+            tail -n 30 "$log"
+          fi
       - name: Record the exact versions
         if: ${{ always() }}
         env:
