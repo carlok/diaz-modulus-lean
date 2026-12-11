@@ -133,7 +133,7 @@ Let $\psi:k[X]\to k$ be a linear form and $m\ge0$, and suppose the Hankel form $
 
 \begin{proof}
 \leanok
-Let $w$ be an element of least degree in the kernel. Shifting by $X$ keeps elements of the kernel in it as long as the degree stays at most $m$, so $w\cdot P_{m-\deg w}$ lies in the kernel, and a leading-coefficient comparison shows that every element of the kernel is such a multiple. Counting dimensions gives $\deg w\le\rho$ and the kernel $w\cdot P_{m-\rho}$; the same shifting argument, one degree at a time, gives $\psi(w\cdot P_{2m-\rho})=0$.
+Let $w$ be a monic element of least degree $d$ in the kernel, and let $c$ be the largest integer with $c+d\le m$ and $\psi(wX^{s})=0$ for all $s\le c+m$ (it exists, with $c\ge0$, because $w$ is in the kernel). Then $w\cdot P_c$ lies in the kernel. Conversely, if $f$ is in the kernel and $b=\deg f>c+d$, then $c+d<m$, so $\psi(wX^{c+m+1})\ne0$ by maximality, and pairing $f$ with $wX^{c+m+1-b}$ (of degree at most $m$) gives $0=\operatorname{lc}(f)\,\psi(wX^{c+m+1})$, a contradiction. So $\deg f\le c+d$; dividing $f$ by $w$ leaves a remainder in the kernel of degree $<d$, which is $0$. Hence the kernel is $w\cdot P_c$, of dimension $c+1=m+1-\rho$, so $c=m-\rho$, $\deg w\le\rho$, and $\psi$ vanishes on $w\cdot P_{c+m}=w\cdot P_{2m-\rho}$. (An earlier version of this sketch claimed that multiplying a kernel element by $X$ keeps it in the kernel while the degree stays at most $m$; that is false: for $m=1$ and $\psi(1)=\psi(X)=0$, $\psi(X^2)=1$ the kernel is the constants. Found by the provers of the E1 experiment, 2026-12-11; the Lean proof was not affected.)
 \end{proof}
 
 % Prove2Me: DiazModulus.hankel_form_eq_zero_on_degreeLT_iff -- https://prove2.me/theorems/27346ddb-e78b-56a6-8b0b-da17ac661db7
