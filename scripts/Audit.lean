@@ -4,11 +4,12 @@ Axiom audit of the headline results: the theorems `README.md` presents under
 degree one" and "What is assumed", the two theorems of `Diaz/Palomar.lean`, and
 every root of the blueprint (`root = true` in `blueprint/nodes/*.toml`).
 
-`scripts/check_axioms.py` runs this file and fails unless every theorem below
+lean-proof-guard (the `guard` job of CI, `headline_audit_file` in lean-proof-guard.toml)
+runs this file and fails unless every theorem below
 depends on `propext`, `Classical.choice` and `Quot.sound` only. It is a module, like
 every `.lean` file of the repository; `#print axioms` reads the axioms of imported
 theorems across module boundaries, from the summary each `.olean` records (Lean 4.35
-and later). `scripts/EnvAudit.lean` recomputes them from the declarations' bodies, and
+and later). lean-proof-guard's environment audit recomputes them from the declarations' bodies, and
 `scripts/check_ledgers.py` checks that this list, the blueprint and `comparator.json`
 agree.
 -/
