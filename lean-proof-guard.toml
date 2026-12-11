@@ -33,8 +33,7 @@ challenge_sha256_file = "challenge.sha256"
 # 8 GB. LEAN_NUM_THREADS is not needed. Swap barely mattered, so the first failure (run
 # 48776100808, runner lost after about 4 hours) may not have been memory alone.
 #
-# --paranoid (leanchecker-paranoid, lean4lean, nanoda, con-leche, con-ron) runs whenever the replay
-# does ("auto", Carlo's choice on 2026-12-11; no weekly run since lean-proof-guard 0.2.0). Its time on this library
-# has not been measured yet and may approach the 360-minute job limit; the first paranoid run
-# goes here when it ends.
-paranoid = "auto"
+# --paranoid (leanchecker-paranoid, lean4lean, nanoda, con-leche, con-ron) does not run here: it
+# runs on Carlo's laptop, where a 6-hour job limit does not apply (Carlo's choice, 2026-12-11).
+# GitHub keeps the plain replay above, after each merge that changes a Lean file.
+paranoid = false
