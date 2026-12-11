@@ -11,7 +11,8 @@ Usage, from the project root:
 
   python3 scripts/check_ledgers.py names
       Print every name the environment audit must report on (Audit.lean, the blueprint,
-      comparator.json), one per line, for `scripts/EnvAudit.lean --names`.
+      comparator.json), one per line, for the environment audit's --names; CI keeps the output in
+      scripts/ledger-names.txt, which lean-proof-guard.toml names.
 
   python3 scripts/check_ledgers.py static [--json FILE]
       The checks that need no Lean:
@@ -28,7 +29,9 @@ Usage, from the project root:
          (so a change to a pinned statement or definition shows up as a checksum change).
 
   python3 scripts/check_ledgers.py check --env-audit ENV.json [--json FILE]
-      The static checks, and against ENV.json (written by `scripts/EnvAudit.lean --json`):
+      The static checks, and against ENV.json (the env-audit.json of lean-proof-guard's
+      environment audit: the artefact lean-proof-guard-env-audit, or `lean-proof-guard env-audit
+      --json ENV.json` run locally):
       E1 the environment audit found no violation;
       E2 every blueprint name exists in the compiled environment (not just in a regex index);
       E3 every Audit.lean, blueprint and comparator.json name depends on propext,
@@ -259,7 +262,7 @@ def write_status(env: dict) -> None:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("command", choices=["names", "static", "check", "write-status"])
-    ap.add_argument("--env-audit", type=Path, help="JSON written by scripts/EnvAudit.lean --json")
+    ap.add_argument("--env-audit", type=Path, help="env-audit.json written by lean-proof-guard env-audit --json")
     ap.add_argument("--json", type=Path, help="write the results here")
     args = ap.parse_args()
 

@@ -1,0 +1,35 @@
+# Configuration of the lean-proof-guard checks, run by the `guard` job of .github/workflows/ci.yml
+# (the reusable workflow of carlok/lean-proof-guard, pinned by commit). Every key and its default:
+# https://github.com/carlok/lean-proof-guard/blob/b5aa952357f10aee4c5004f6a295bf2e35cbf0f9/examples/lean-proof-guard.toml
+
+[env_audit]
+# Every declaration of every module named Diaz or Diaz.* is audited on the compiled environment.
+roots = ["Diaz"]
+# Every name the ledgers use (Audit.lean, the blueprint, comparator.json), for the `ledgers-env`
+# job; the `ledger` job checks that it equals `python3 scripts/check_ledgers.py names`.
+names_files = ["scripts/ledger-names.txt"]
+# The headline theorems' `#print axioms` (formerly scripts/check_axioms.py).
+headline_audit_file = "scripts/Audit.lean"
+
+[comparator]
+# comparator.json keeps `enable_nanoda`, the form Palomar accepts; the guard runs nanoda and
+# con-ron from the toolchain, as scripts/verify-comparator.sh did.
+external_kernels = ["nanoda", "con-ron"]
+challenge_sha256_file = "challenge.sha256"
+
+[kernel_check]
+# Mathlib is a dependency, so by default this runs weekly and on manual runs only, with 24 GB of
+# swap, free disk space and a 355-minute limit.
+#
+# Measured on Actions run 48818795939 (2026-12-11, manual, plain `lake check`, old workflow):
+# 80 minutes (15:57-17:17 UTC), accepted by Lean's kernel with propext, Quot.sound and
+# Classical.choice; peak memory 10,224 MB, peak swap 897 MB, largest process leanchecker about
+# 8 GB. LEAN_NUM_THREADS is not needed. Swap barely mattered, so the first failure (run
+# 48776100808, runner lost after about 4 hours) may not have been memory alone.
+#
+# --paranoid (leanchecker-paranoid, lean4lean, nanoda, con-leche, con-ron) runs on the weekly
+# schedule, on manual runs and when lean-toolchain, lake-manifest.json or the lakefile change
+# ("auto", Carlo's choice on 2026-12-11, as in the old kernel-check.yml). Its time on this library
+# has not been measured yet and may approach the 360-minute job limit; the first paranoid run
+# goes here when it ends.
+paranoid = "auto"

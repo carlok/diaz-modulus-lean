@@ -4,13 +4,17 @@ on:
   push:
     branches: [master]
   pull_request:
+  # Weekly: the clean kernel replay (lake check) of the guard job runs only on schedule and on
+  # manual runs (lean-proof-guard.toml); every other job runs too.
+  schedule:
+    - cron: "23 4 * * 1"
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
   cancel-in-progress: true
 
 # The library is a Lean module library: every `.lean` file of the repository
@@ -19,8 +23,14 @@ concurrency:
 # from extract repositories, which carry their own Challenge, Solution,
 # comparator.json and formalization.yaml. This repository's Challenge.lean is
 # not a Palomar entry: it pins the statements of the headline theorems, and the
-# `comparator` job judges the library against it the same way (it has no
+# guard's comparator job judges the library against it the same way (it has no
 # formalization.yaml and its Challenge/Solution are not default targets).
+#
+# The `guard` job calls the reusable workflow of carlok/lean-proof-guard, configured by
+# lean-proof-guard.toml: build and environment audit of every Diaz declaration (with a self-test
+# showing the audit can fail, and the `#print axioms` lines of scripts/Audit.lean), the pinned
+# statements with `lake comparator`, and, weekly or by hand, the clean kernel replay with
+# `lake check`. Each uploads JSON records. The ledger checks stay here.
 
 jobs:
   licence:
@@ -97,6 +107,12 @@ jobs:
         run: python3 scripts/gen_blueprint.py --check
       - name: Audit.lean, the blueprint roots, the exceptions, lean_status.json and the pinned statements agree
         run: python3 scripts/check_ledgers.py static
+      - name: scripts/ledger-names.txt lists every ledger name (the guard's environment audit reports on them)
+        run: |
+          if ! python3 scripts/check_ledgers.py names | diff -u scripts/ledger-names.txt -; then
+            echo "::error::scripts/ledger-names.txt is out of date; run: python3 scripts/check_ledgers.py names > scripts/ledger-names.txt"
+            exit 1
+          fi
       - name: The pinned statements stay within Palomar's review limits
         run: |
           python3 - <<'PY'
@@ -113,98 +129,36 @@ jobs:
               print("::warning::the pinned statements are over 300 lines or 32 KiB; keep the review surface small")
           PY
 
-  build:
-    name: Build with Lean
-    runs-on: ubuntu-latest
-    timeout-minutes: 120
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with:
-          persist-credentials: false
-      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
-        id: lean
-        with:
-          build: true
-      # Every check below runs even when an earlier one fails, so that the uploaded results are
-      # complete; each still fails the job.
-      - name: Axiom audit of the headline theorems
-        if: ${{ !cancelled() && steps.lean.outcome == 'success' }}
-        run: |
-          mkdir -p "$RUNNER_TEMP/audit"
-          python3 scripts/check_axioms.py --json "$RUNNER_TEMP/audit/axioms.json"
-      - name: Environment audit of every Diaz declaration
-        # sorryAx, non-standard axioms, native_decide, unsafe, partial, opaque, implemented_by,
-        # extern, on the compiled environment, plus the axioms of every ledger name.
-        if: ${{ !cancelled() && steps.lean.outcome == 'success' }}
-        run: |
-          mkdir -p "$RUNNER_TEMP/audit"
-          python3 scripts/check_ledgers.py names > "$RUNNER_TEMP/audit/names.txt"
-          lake env lean --run scripts/EnvAudit.lean \
-            --json "$RUNNER_TEMP/audit/env-audit.json" --names "$RUNNER_TEMP/audit/names.txt"
-      - name: The environment audit rejects a module built to fail it
-        if: ${{ !cancelled() && steps.lean.outcome == 'success' }}
-        run: python3 scripts/test_env_audit.py
-      - name: Ledgers against the compiled environment
-        if: ${{ !cancelled() && steps.lean.outcome == 'success' }}
-        run: |
-          python3 scripts/check_ledgers.py check \
-            --env-audit "$RUNNER_TEMP/audit/env-audit.json" --json "$RUNNER_TEMP/audit/ledgers.json"
-      - name: Record the build log and the exact versions
-        if: ${{ always() }}
-        env:
-          LEAN_ACTION: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
-        run: |
-          mkdir -p "$RUNNER_TEMP/audit"
-          # Up to date after the build step, so this only replays the stored logs.
-          lake build --no-build Diaz > "$RUNNER_TEMP/audit/build.log" 2>&1 || true
-          python3 scripts/ci_record.py --job build --out "$RUNNER_TEMP/audit/verification.json" \
-            --build-log "$RUNNER_TEMP/audit/build.log" \
-            --result axioms="$RUNNER_TEMP/audit/axioms.json" \
-            --result env_audit="$RUNNER_TEMP/audit/env-audit.json" \
-            --result ledgers="$RUNNER_TEMP/audit/ledgers.json"
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        if: ${{ always() }}
-        with:
-          name: verification-build
-          path: ${{ runner.temp }}/audit/
-          retention-days: 90
-          if-no-files-found: warn
+  guard:
+    name: lean-proof-guard
+    uses: carlok/lean-proof-guard/.github/workflows/guard.yml@b5aa952357f10aee4c5004f6a295bf2e35cbf0f9
+    with:
+      guard_ref: b5aa952357f10aee4c5004f6a295bf2e35cbf0f9
 
-  comparator:
-    name: Pinned statements (Challenge.lean) against the library
+  ledgers-env:
+    name: Ledgers against the compiled environment
+    needs: guard
+    # The guard uploads env-audit.json even when its audit fails; E1 then reports the failure.
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          # lake comparator builds Challenge and Solution itself, inside its sandbox.
-          build: false
-          test: false
-          lint: false
-      - name: Install bubblewrap for lake comparator's sandbox
-        # Ubuntu 24.04 restricts unprivileged user namespaces through AppArmor,
-        # which `bwrap` needs for the sandbox; the runner is disposable.
-        run: |
-          sudo apt-get update -qq >/dev/null
-          sudo apt-get install -y -qq bubblewrap >/dev/null
-          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
-      - name: lake comparator, with Lean's kernel, nanoda and con-ron
-        run: ./scripts/verify-comparator.sh "$RUNNER_TEMP/audit/comparator.json"
-      - name: Record the exact versions
-        if: ${{ always() }}
-        env:
-          LEAN_ACTION: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+          name: lean-proof-guard-env-audit
+          path: ${{ runner.temp }}/env-audit
+      - name: Audit.lean, the blueprint, comparator.json and lean_status.json against the environment
         run: |
           mkdir -p "$RUNNER_TEMP/audit"
-          python3 scripts/ci_record.py --job comparator --out "$RUNNER_TEMP/audit/verification.json" \
-            --result comparator="$RUNNER_TEMP/audit/comparator.json"
+          python3 scripts/check_ledgers.py check \
+            --env-audit "$RUNNER_TEMP/env-audit/env-audit.json" --json "$RUNNER_TEMP/audit/ledgers.json"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: ${{ always() }}
         with:
-          name: verification-comparator
+          name: verification-ledgers
           path: ${{ runner.temp }}/audit/
           retention-days: 90
           if-no-files-found: warn
