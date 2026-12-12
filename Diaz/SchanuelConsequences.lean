@@ -210,9 +210,9 @@ theorem pi_log_pi (hS : SchanuelConjecture) :
       simpa [this, t] using alg_gen (t := t) 0
     · simpa using alg_of (t := t) (isAlgebraic_one.neg)
 
-/-- `e` and `log π` are algebraically independent. -/
-theorem e_log_pi (hS : SchanuelConjecture) :
-    AlgebraicIndependent ℚ ![exp 1, (Real.log Real.pi : ℂ)] := by
+/-- `e`, `log π` and `π` are algebraically independent. -/
+theorem e_log_pi_pi (hS : SchanuelConjecture) :
+    AlgebraicIndependent ℚ ![exp 1, (Real.log Real.pi : ℂ), (Real.pi : ℂ)] := by
   let t : Fin 3 → ℂ := ![exp 1, (Real.log Real.pi : ℂ), Real.pi]
   have hl : Irrational (Real.log Real.pi) :=
     irrational_of_transcendental (by simpa using (pi_log_pi hS).transcendental 1)
@@ -239,41 +239,43 @@ theorem e_log_pi (hS : SchanuelConjecture) :
           rw [← Complex.ofReal_exp, Real.exp_log Real.pi_pos]
         simpa [this, t] using alg_gen (t := t) 2
       · simpa using alg_of (t := t) (isAlgebraic_one.neg)
-  convert h.comp ![0, 1] (by decide) using 1
-  ext i; fin_cases i <;> rfl
+  exact h
 
-/-- `e`, `log π`, `π` and `π^e` are algebraically independent; so `π^e` is transcendental. -/
-theorem pi_pow_e (hS : SchanuelConjecture) :
-    AlgebraicIndependent ℚ
-      ![exp 1, (Real.log Real.pi : ℂ), (Real.pi : ℂ), ((Real.pi ^ Real.exp 1 : ℝ) : ℂ)] := by
-  set t : Fin 4 → ℂ := ![exp 1, (Real.log Real.pi : ℂ), (Real.pi : ℂ), ((Real.pi ^ Real.exp 1 : ℝ) : ℂ)]
-    with ht
+/-- `e`, `log π`, `π`, `e^π` and `π^e` are algebraically independent; so `π^e` is transcendental. -/
+theorem five_constants (hS : SchanuelConjecture) :
+    AlgebraicIndependent ℚ ![exp 1, (Real.log Real.pi : ℂ), (Real.pi : ℂ), exp Real.pi,
+      ((Real.pi ^ Real.exp 1 : ℝ) : ℂ)] := by
+  set t : Fin 5 → ℂ := ![exp 1, (Real.log Real.pi : ℂ), (Real.pi : ℂ), exp Real.pi,
+    ((Real.pi ^ Real.exp 1 : ℝ) : ℂ)] with ht
   refine algebraicIndependent_of_schanuel hS
-    ![1, (Real.log Real.pi : ℂ), exp 1 * (Real.log Real.pi : ℂ), Real.pi * I] t ?_ ?_ ?_
+    ![1, (Real.log Real.pi : ℂ), exp 1 * (Real.log Real.pi : ℂ), Real.pi, Real.pi * I] t ?_ ?_ ?_
   · rw [Fintype.linearIndependent_iff]
     intro g hg
-    simp only [Fin.sum_univ_four, Matrix.cons_val, Rat.smul_def] at hg
+    simp only [Fin.sum_univ_five, Matrix.cons_val, Rat.smul_def] at hg
     have he : exp 1 = ((Real.exp 1 : ℝ) : ℂ) := by simp
     have hi := congrArg Complex.im hg
     rw [he] at hi
     simp [Real.pi_ne_zero, -Complex.ofReal_exp] at hi
-    let q : MvPolynomial (Fin 2) ℚ := MvPolynomial.C (g 0) + MvPolynomial.C (g 1) * MvPolynomial.X 1 +
-      MvPolynomial.C (g 2) * (MvPolynomial.X 0 * MvPolynomial.X 1)
+    let q : MvPolynomial (Fin 3) ℚ := MvPolynomial.C (g 0) + MvPolynomial.C (g 1) * MvPolynomial.X 1 +
+      MvPolynomial.C (g 2) * (MvPolynomial.X 0 * MvPolynomial.X 1) + MvPolynomial.C (g 3) * MvPolynomial.X 2
     have hq : q = 0 := by
-      refine (algebraicIndependent_iff.mp (e_log_pi hS)) q ?_
+      refine (algebraicIndependent_iff.mp (e_log_pi_pi hS)) q ?_
       simp only [q, map_add, map_mul, MvPolynomial.aeval_C, MvPolynomial.aeval_X, Matrix.cons_val]
       simpa [hi] using hg
-    have a0 := congrArg (MvPolynomial.eval ![0, 0]) hq
-    have a1 := congrArg (MvPolynomial.eval ![0, 1]) hq
-    have a2 := congrArg (MvPolynomial.eval ![1, 1]) hq
-    simp [q] at a0 a1 a2
+    have a0 := congrArg (MvPolynomial.eval ![0, 0, 0]) hq
+    have a1 := congrArg (MvPolynomial.eval ![0, 1, 0]) hq
+    have a2 := congrArg (MvPolynomial.eval ![1, 1, 0]) hq
+    have a3 := congrArg (MvPolynomial.eval ![0, 0, 1]) hq
+    simp [q] at a0 a1 a2 a3
     have b1 : g 1 = 0 := by linarith
     have b2 : g 2 = 0 := by linarith
-    intro i; fin_cases i <;> simp [a0, b1, b2, hi]
+    have b3 : g 3 = 0 := by linarith
+    intro i; fin_cases i <;> simp [a0, b1, b2, b3, hi]
   · intro i; fin_cases i
     · exact alg_of isAlgebraic_one
     · exact alg_gen (t := t) 1
     · exact (alg_gen (t := t) 0).mul (alg_gen (t := t) 1)
+    · exact alg_gen (t := t) 2
     · exact (alg_gen (t := t) 2).mul (alg_of algI)
   · intro i; fin_cases i
     · exact alg_gen (t := t) 0
@@ -282,9 +284,10 @@ theorem pi_pow_e (hS : SchanuelConjecture) :
       simpa [this, t] using alg_gen (t := t) 2
     · have : exp (exp 1 * ((Real.log Real.pi : ℝ) : ℂ)) = ((Real.pi ^ Real.exp 1 : ℝ) : ℂ) := by
         rw [Real.rpow_def_of_pos Real.pi_pos]; push_cast; rw [mul_comm]
-      have h3 := alg_gen (t := t) 3
+      have h3 := alg_gen (t := t) 4
       change IsAlgebraic _ (exp (exp 1 * ((Real.log Real.pi : ℝ) : ℂ)))
       rw [this]; exact h3
+    · exact alg_gen (t := t) 3
     · simpa using alg_of (t := t) (isAlgebraic_one.neg)
 
 /-- Gel'fond's conjecture on powers: if `l ≠ 0`, `exp l` is algebraic and `β` is algebraic with
