@@ -3,6 +3,7 @@ module
 public import Mathlib
 public import Diaz.Platform
 public import Diaz.Mirror.diaz_of_schanuel
+public import Diaz.Mirror.pi_transcendental
 
 /-! # Consequences of Schanuel's conjecture
 
@@ -307,5 +308,256 @@ theorem gelfond_powers (hS : SchanuelConjecture) {d : ℕ} {l β : ℂ} (hl : l 
     refine Fin.cases ?_ (fun j => ?_) i
     · simpa using alg_of (t := t) hα
     · simpa [ht] using alg_gen (t := t) j.succ
+
+
+/-! ### Statements left open in this library, settled by Schanuel's conjecture -/
+
+theorem transcendental_of_log (hS : SchanuelConjecture) {l : ℂ} (hl : l ≠ 0)
+    (he : IsAlgebraic ℚ (exp l)) : Transcendental ℚ l := by
+  have h := logarithms hS ![l] (by rw [linearIndependent_unique_iff]; simpa using hl)
+    (fun i => by fin_cases i; simpa using he)
+  simpa using h.transcendental 0
+
+theorem ratAlg (q : ℚ) : IsAlgebraic ℚ (q : ℂ) := by
+  simpa using isAlgebraic_algebraMap (R := ℚ) (A := ℂ) q
+
+theorem twoAlg : IsAlgebraic ℚ (2 : ℂ) := by simpa using ratAlg 2
+
+/-- **(S).** For algebraic `γ ≠ 0`, `e^{γ/(πi)}` is transcendental, and algebraically independent of `π`.
+At `γ = i` and `γ = -1` this is `e^{1/π}` and `e^{i/π}`. -/
+theorem recip_pi (hS : SchanuelConjecture) {γ : ℂ} (hγ : IsAlgebraic ℚ γ) (h0 : γ ≠ 0) :
+    AlgebraicIndependent ℚ ![(Real.pi : ℂ), exp (γ / (Real.pi * I))] := by
+  let t : Fin 2 → ℂ := ![(Real.pi : ℂ), exp (γ / (Real.pi * I))]
+  have hp : (Real.pi : ℂ) * I ≠ 0 := mul_ne_zero (by exact_mod_cast Real.pi_ne_zero) I_ne_zero
+  have hpi := (alg_gen (t := t) 0).mul (alg_of (t := t) algI)
+  refine algebraicIndependent_of_schanuel hS ![(Real.pi : ℂ) * I, γ / (Real.pi * I)] t ?_ ?_ ?_
+  · rw [Fintype.linearIndependent_iff]
+    intro g hg
+    simp only [Fin.sum_univ_two, Matrix.cons_val, Rat.smul_def] at hg
+    have hg' : (g 0 : ℂ) * ((Real.pi : ℂ) * I) ^ 2 + g 1 * γ = 0 := by
+      field_simp at hg; linear_combination hg
+    have h1 : g 0 = 0 := by
+      by_contra h
+      apply Diaz.pi_transcendental
+      have hsq : ((Real.pi : ℂ) * I) ^ 2 = -(Real.pi : ℂ) ^ 2 := by ring_nf; simp
+      have : ((Real.pi : ℝ) : ℂ) ^ 2 = (g 1 : ℂ) * γ / (g 0 : ℂ) := by
+        have : (g 0 : ℂ) ≠ 0 := by exact_mod_cast h
+        field_simp; linear_combination (-1 : ℂ) * hg' + (g 0 : ℂ) * hsq
+      refine IsAlgebraic.of_pow (n := 2) two_pos ?_
+      rw [this, div_eq_mul_inv]
+      exact ((ratAlg (g 1)).mul hγ).mul (ratAlg (g 0)).inv
+    have h2 : g 1 = 0 := by
+      simp [h1] at hg'
+      rcases hg' with h | h
+      · exact h
+      · exact absurd h h0
+    intro i; fin_cases i <;> simp [h1, h2]
+  · intro i; fin_cases i
+    · exact hpi
+    · rw [div_eq_mul_inv]; exact (alg_of (t := t) hγ).mul hpi.inv
+  · intro i; fin_cases i
+    · simpa using alg_of (t := t) (isAlgebraic_one.neg)
+    · exact alg_gen (t := t) 1
+
+theorem exp_one_div_pi (hS : SchanuelConjecture) : Transcendental ℚ (exp (1 / (Real.pi : ℂ))) := by
+  have hp : (Real.pi : ℂ) ≠ 0 := by exact_mod_cast Real.pi_ne_zero
+  have h := (recip_pi hS (γ := I) algI I_ne_zero).transcendental 1
+  have e : I / ((Real.pi : ℂ) * I) = 1 / (Real.pi : ℂ) := by field_simp
+  simpa [e] using h
+
+theorem exp_I_div_pi (hS : SchanuelConjecture) : Transcendental ℚ (exp (I / (Real.pi : ℂ))) := by
+  have hp : (Real.pi : ℂ) ≠ 0 := by exact_mod_cast Real.pi_ne_zero
+  have h := (recip_pi hS (γ := -1) isAlgebraic_one.neg (by norm_num)).transcendental 1
+  have e : -1 / ((Real.pi : ℂ) * I) = I / (Real.pi : ℂ) := by
+    field_simp; rw [show I ^ 2 = -1 from I_sq]
+  simpa [e] using h
+
+/-- **e^{iπ³}** is transcendental, and algebraically independent of `π`. -/
+theorem pi_exp_I_pi_cube (hS : SchanuelConjecture) :
+    AlgebraicIndependent ℚ ![(Real.pi : ℂ), exp (I * (Real.pi : ℂ) ^ 3)] := by
+  let t : Fin 2 → ℂ := ![(Real.pi : ℂ), exp (I * (Real.pi : ℂ) ^ 3)]
+  have hp := alg_gen (t := t) 0
+  refine algebraicIndependent_of_schanuel hS ![(Real.pi : ℂ) * I, I * (Real.pi : ℂ) ^ 3] t ?_ ?_ ?_
+  · rw [Fintype.linearIndependent_iff]
+    intro g hg
+    simp only [Fin.sum_univ_two, Matrix.cons_val, Rat.smul_def] at hg
+    rw [show I * (Real.pi : ℂ) ^ 3 = ((Real.pi ^ 3 : ℝ) : ℂ) * I by push_cast; ring] at hg
+    have hi := congrArg Complex.im hg
+    simp at hi
+    rw [show ((Real.pi : ℂ) ^ 3).re = Real.pi ^ 3 by rw [← Complex.ofReal_pow, Complex.ofReal_re]] at hi
+    have hπ : Real.pi * ((g 0 : ℝ) + (g 1 : ℝ) * Real.pi ^ 2) = 0 := by linear_combination hi
+    rcases mul_eq_zero.mp hπ with h | h
+    · exact absurd h Real.pi_ne_zero
+    have h2 : g 1 = 0 := by
+      by_contra hn
+      apply Diaz.pi_transcendental
+      refine IsAlgebraic.of_pow (n := 2) two_pos ?_
+      have : ((Real.pi : ℝ) : ℂ) ^ 2 = ((-(g 0) / g 1 : ℚ) : ℂ) := by
+        have : (g 1 : ℝ) ≠ 0 := by exact_mod_cast hn
+        have h' : (Real.pi : ℝ) ^ 2 = ((-(g 0) / g 1 : ℚ) : ℝ) := by push_cast; field_simp; linarith
+        exact_mod_cast h'
+      rw [this]; exact ratAlg _
+    have h1 : g 0 = 0 := by simpa [h2] using h
+    intro i; fin_cases i <;> simp [h1, h2]
+  · intro i; fin_cases i
+    · exact hp.mul (alg_of algI)
+    · exact (alg_of (t := t) algI).mul (hp.pow 3)
+  · intro i; fin_cases i
+    · simpa using alg_of (t := t) (isAlgebraic_one.neg)
+    · exact alg_gen (t := t) 1
+
+/-- **Item (1) of the companion note.** For real `t ≠ 0` with `e^t` algebraic, `√(t² + π²)` is transcendental
+(and `t² + π²` too: `sq_add_pi_sq`). At `t = log 2`: `√((log 2)² + π²)` is transcendental. -/
+theorem sqrt_sq_add_pi_sq (hS : SchanuelConjecture) {t : ℝ} (ht : t ≠ 0)
+    (he : IsAlgebraic ℚ (exp (t : ℂ))) : Transcendental ℚ ((Real.sqrt (t ^ 2 + Real.pi ^ 2) : ℝ) : ℂ) := by
+  set r := Real.sqrt (t ^ 2 + Real.pi ^ 2) with hr
+  have hr2 : r ^ 2 = t ^ 2 + Real.pi ^ 2 := Real.sq_sqrt (by positivity)
+  let f : Fin 2 → ℂ := ![(t : ℂ), (r : ℂ)]
+  have h0 := alg_gen (t := f) 0
+  have h1 := alg_gen (t := f) 1
+  have hpi : IsAlgebraic (Algebra.adjoin ℚ (range f)) ((Real.pi : ℂ) * I) := by
+    refine IsAlgebraic.of_pow (n := 2) two_pos ?_
+    have : ((Real.pi : ℂ) * I) ^ 2 = (t : ℂ) ^ 2 - (r : ℂ) ^ 2 := by
+      have : ((r ^ 2 : ℝ) : ℂ) = ((t ^ 2 + Real.pi ^ 2 : ℝ) : ℂ) := by rw [hr2]
+      push_cast at this; rw [this]; ring_nf; simp
+    rw [this]; exact (h0.pow 2).sub (h1.pow 2)
+  have h := algebraicIndependent_of_schanuel hS ![(t : ℂ), Real.pi * I] f
+    (li_of_re_im ht Real.pi_ne_zero) (fun i => by fin_cases i; exacts [h0, hpi])
+    (fun i => by fin_cases i; exacts [alg_of he, by simpa using alg_of (t := f) (isAlgebraic_one.neg)])
+  simpa [f] using h.transcendental 1
+
+theorem sqrt_log_two_sq_add_pi_sq (hS : SchanuelConjecture) :
+    Transcendental ℚ ((Real.sqrt (Real.log 2 ^ 2 + Real.pi ^ 2) : ℝ) : ℂ) := by
+  refine sqrt_sq_add_pi_sq hS (Real.log_pos one_lt_two).ne' ?_
+  have : exp ((Real.log 2 : ℝ) : ℂ) = 2 := by
+    rw [← Complex.ofReal_exp, Real.exp_log two_pos]; norm_num
+  rw [this]; exact twoAlg
+
+/-- **Products of logarithms.** For non-zero logarithms `l, m` of algebraic numbers, `e^{lm}` is transcendental.
+So `2^{log 2}`, `2^{log 3}` and `e^{π²}` are. -/
+theorem exp_mul_logs (hS : SchanuelConjecture) {l m : ℂ} (hl : l ≠ 0) (hm : m ≠ 0)
+    (el : IsAlgebraic ℚ (exp l)) (em : IsAlgebraic ℚ (exp m)) : Transcendental ℚ (exp (l * m)) := by
+  by_cases hind : LinearIndependent ℚ ![l, m]
+  · have hlm := logarithms hS ![l, m] hind (fun i => by fin_cases i <;> simpa)
+    let f : Fin 3 → ℂ := ![l, m, exp (l * m)]
+    have h := algebraicIndependent_of_schanuel hS ![l, m, l * m] f ?_ ?_ ?_
+    · simpa [f] using h.transcendental 2
+    · rw [Fintype.linearIndependent_iff]
+      intro g hg
+      simp only [Fin.sum_univ_three, Matrix.cons_val, Rat.smul_def] at hg
+      let q : MvPolynomial (Fin 2) ℚ := MvPolynomial.C (g 0) * MvPolynomial.X 0 +
+        MvPolynomial.C (g 1) * MvPolynomial.X 1 + MvPolynomial.C (g 2) * (MvPolynomial.X 0 * MvPolynomial.X 1)
+      have hq : q = 0 := (algebraicIndependent_iff.mp hlm) q (by simpa [q] using hg)
+      have a0 := congrArg (MvPolynomial.eval ![1, 0]) hq
+      have a1 := congrArg (MvPolynomial.eval ![0, 1]) hq
+      have a2 := congrArg (MvPolynomial.eval ![1, 1]) hq
+      simp [q] at a0 a1 a2
+      intro i; fin_cases i <;> simp <;> linarith
+    · intro i; fin_cases i
+      · exact alg_gen (t := f) 0
+      · exact alg_gen (t := f) 1
+      · exact (alg_gen (t := f) 0).mul (alg_gen (t := f) 1)
+    · intro i; fin_cases i
+      · exact alg_of el
+      · exact alg_of em
+      · exact alg_gen (t := f) 2
+  · rw [LinearIndependent.pair_iff] at hind
+    push Not at hind
+    obtain ⟨a, b, hab, hnz⟩ := hind
+    simp only [Rat.smul_def] at hab
+    have hb : b ≠ 0 := by
+      rintro rfl; simp at hab; rcases hab with h | h
+      · exact hnz (by exact_mod_cast h) rfl
+      · exact hl h
+    have hmq : m = (-(a / b) : ℚ) * l := by
+      have : (b : ℂ) ≠ 0 := by exact_mod_cast hb
+      push_cast; field_simp; linear_combination hab
+    set q : ℚ := -(a / b)
+    have hq : q ≠ 0 := by rintro hq0; rw [hq0] at hmq; simp at hmq; exact hm hmq
+    have hlt := transcendental_of_log hS hl el
+    let f : Fin 2 → ℂ := ![l, exp (l * m)]
+    have h := algebraicIndependent_of_schanuel hS ![l, (q : ℂ) * l ^ 2] f ?_ ?_ ?_
+    · simpa [f] using h.transcendental 1
+    · rw [Fintype.linearIndependent_iff]
+      intro g hg
+      simp only [Fin.sum_univ_two, Matrix.cons_val, Rat.smul_def] at hg
+      have hg' : l * ((g 0 : ℂ) + (g 1 * q : ℚ) * l) = 0 := by push_cast; linear_combination hg
+      rcases mul_eq_zero.mp hg' with h | h
+      · exact absurd h hl
+      have h1 : g 1 * q = 0 := by
+        by_contra hn
+        apply hlt
+        have : l = (-(g 0) / (g 1 * q) : ℚ) := by
+          have : ((g 1 * q : ℚ) : ℂ) ≠ 0 := by exact_mod_cast hn
+          push_cast at this h ⊢; rw [eq_div_iff this]; linear_combination h
+        rw [this]; exact ratAlg _
+      have h1' : g 1 = 0 := by simpa [hq] using h1
+      have h0 : g 0 = 0 := by simpa [h1'] using h
+      intro i; fin_cases i <;> simp [h0, h1']
+    · intro i; fin_cases i
+      · exact alg_gen (t := f) 0
+      · exact (alg_of (isAlgebraic_algebraMap q)).mul ((alg_gen (t := f) 0).pow 2)
+    · intro i; fin_cases i
+      · exact alg_of el
+      · have : (q : ℂ) * l ^ 2 = l * m := by rw [hmq]; ring
+        simpa [this, f] using alg_gen (t := f) 1
+
+theorem two_pow_log_two (hS : SchanuelConjecture) :
+    Transcendental ℚ (exp (((Real.log 2 : ℝ) : ℂ) * ((Real.log 2 : ℝ) : ℂ))) := by
+  have e : exp ((Real.log 2 : ℝ) : ℂ) = 2 := by rw [← Complex.ofReal_exp, Real.exp_log two_pos]; norm_num
+  have h0 : ((Real.log 2 : ℝ) : ℂ) ≠ 0 := by exact_mod_cast (Real.log_pos one_lt_two).ne'
+  have ha : IsAlgebraic ℚ (exp ((Real.log 2 : ℝ) : ℂ)) := by rw [e]; exact twoAlg
+  exact exp_mul_logs hS h0 h0 ha ha
+
+theorem exp_pi_sq (hS : SchanuelConjecture) : Transcendental ℚ (exp ((Real.pi : ℂ) ^ 2)) := by
+  simpa using (pi_exp_pi_sq hS).transcendental 1
+
+
+theorem sq_add_pi_sq (hS : SchanuelConjecture) {t : ℝ} (ht : t ≠ 0)
+    (he : IsAlgebraic ℚ (exp (t : ℂ))) : Transcendental ℚ ((t ^ 2 + Real.pi ^ 2 : ℝ) : ℂ) := by
+  intro h
+  apply sqrt_sq_add_pi_sq hS ht he
+  refine IsAlgebraic.of_pow (n := 2) two_pos ?_
+  rw [← Complex.ofReal_pow, Real.sq_sqrt (by positivity)]
+  exact h
+
+/-- **a^π.** For real `t ≠ 0` with `e^t` algebraic, `t`, `π` and `e^{πt}` are algebraically independent;
+at `t = log 2`, `2^π` is transcendental. -/
+theorem log_pi_exp_pi_mul (hS : SchanuelConjecture) {t : ℝ} (ht : t ≠ 0)
+    (he : IsAlgebraic ℚ (exp (t : ℂ))) :
+    AlgebraicIndependent ℚ ![(t : ℂ), (Real.pi : ℂ), exp ((Real.pi : ℂ) * t)] := by
+  let f : Fin 3 → ℂ := ![(t : ℂ), (Real.pi : ℂ), exp ((Real.pi : ℂ) * t)]
+  refine algebraicIndependent_of_schanuel hS ![(t : ℂ), (Real.pi : ℂ) * I, (Real.pi : ℂ) * t] f ?_ ?_ ?_
+  · rw [Fintype.linearIndependent_iff]
+    intro g hg
+    simp only [Fin.sum_univ_three, Matrix.cons_val, Rat.smul_def] at hg
+    rw [show (Real.pi : ℂ) * t = ((Real.pi * t : ℝ) : ℂ) by push_cast; ring] at hg
+    have hi := congrArg Complex.im hg
+    have hr := congrArg Complex.re hg
+    simp [Real.pi_ne_zero] at hi hr
+    have hr' : t * ((g 0 : ℝ) + g 2 * Real.pi) = 0 := by linear_combination hr
+    rcases mul_eq_zero.mp hr' with h | h
+    · exact absurd h ht
+    have h2 : g 2 = 0 := by
+      by_contra hn
+      refine irrational_pi ⟨-g 0 / g 2, ?_⟩
+      have : (g 2 : ℝ) ≠ 0 := by exact_mod_cast hn
+      push_cast; field_simp; linarith
+    have h0 : g 0 = 0 := by simpa [h2] using h
+    intro i; fin_cases i <;> simp [h0, h2, hi]
+  · intro i; fin_cases i
+    · exact alg_gen (t := f) 0
+    · exact (alg_gen (t := f) 1).mul (alg_of algI)
+    · exact (alg_gen (t := f) 1).mul (alg_gen (t := f) 0)
+  · intro i; fin_cases i
+    · exact alg_of he
+    · simpa using alg_of (t := f) (isAlgebraic_one.neg)
+    · exact alg_gen (t := f) 2
+
+theorem two_pow_pi (hS : SchanuelConjecture) :
+    Transcendental ℚ (exp ((Real.pi : ℂ) * ((Real.log 2 : ℝ) : ℂ))) := by
+  have e : exp ((Real.log 2 : ℝ) : ℂ) = 2 := by rw [← Complex.ofReal_exp, Real.exp_log two_pos]; norm_num
+  have h := (log_pi_exp_pi_mul hS (Real.log_pos one_lt_two).ne' (by rw [e]; exact twoAlg)).transcendental 2
+  simpa using h
 
 end Diaz.Consequences
