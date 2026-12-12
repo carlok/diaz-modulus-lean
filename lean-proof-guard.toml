@@ -1,6 +1,6 @@
 # Configuration of the lean-proof-guard checks, run by the `guard` job of .github/workflows/ci.yml
 # (the reusable workflow of carlok/lean-proof-guard, pinned by commit). Every key and its default:
-# https://github.com/carlok/lean-proof-guard/blob/d2fff48b4596966544f686c52b9e8d2371d91133/examples/lean-proof-guard.toml
+# https://github.com/carlok/lean-proof-guard/blob/af38394eef09cc3bf1eb55ad782e972acc95ff67/examples/lean-proof-guard.toml
 
 [env_audit]
 # Runs when the Lean sources change, and also when the blueprint or the ledger scripts do, because
