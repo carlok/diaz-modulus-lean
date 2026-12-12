@@ -927,7 +927,7 @@ theorem strongFourExponentials (hS : SchanuelConjecture) : StrongFourExponential
 /-! ### Exponential towers -/
 
 /-- The exponential tower from `x`: `tower x 0 = x`, `tower x (n + 1) = e^{tower x n}`. -/
-noncomputable def tower (x : ℂ) : ℕ → ℂ
+@[expose] noncomputable def tower (x : ℂ) : ℕ → ℂ
   | 0 => x
   | n + 1 => exp (tower x n)
 
