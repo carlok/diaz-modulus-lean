@@ -4,6 +4,7 @@ public import Mathlib
 public import Diaz.Platform
 public import Diaz.Mirror.diaz_of_schanuel
 public import Diaz.Mirror.pi_transcendental
+public import Diaz.Mirror.logAlg_exists_rat_basis
 
 /-! # Consequences of Schanuel's conjecture
 
@@ -559,5 +560,367 @@ theorem two_pow_pi (hS : SchanuelConjecture) :
   have e : exp ((Real.log 2 : ℝ) : ℂ) = 2 := by rw [← Complex.ofReal_exp, Real.exp_log two_pos]; norm_num
   have h := (log_pi_exp_pi_mul hS (Real.log_pos one_lt_two).ne' (by rw [e]; exact twoAlg)).transcendental 2
   simpa using h
+
+
+/-! ### Quotients of products of logarithms -/
+
+/-- For algebraically independent logarithms `l, m` of algebraic numbers, `l`, `m` and `e^{l²/m}` are
+algebraically independent. -/
+theorem exp_sq_div (hS : SchanuelConjecture) {l m : ℂ} (hlm : AlgebraicIndependent ℚ ![l, m])
+    (el : IsAlgebraic ℚ (exp l)) (em : IsAlgebraic ℚ (exp m)) :
+    AlgebraicIndependent ℚ ![l, m, exp (l ^ 2 / m)] := by
+  have hm : m ≠ 0 := by
+    intro h0
+    have := hlm.transcendental 1
+    simp [h0] at this
+    exact this isAlgebraic_zero
+  let f : Fin 3 → ℂ := ![l, m, exp (l ^ 2 / m)]
+  refine algebraicIndependent_of_schanuel hS ![l, m, l ^ 2 / m] f ?_ ?_ ?_
+  · rw [Fintype.linearIndependent_iff]
+    intro g hg
+    simp only [Fin.sum_univ_three, Matrix.cons_val, Rat.smul_def] at hg
+    have hg' : (g 0 : ℂ) * (l * m) + g 1 * m ^ 2 + g 2 * l ^ 2 = 0 := by
+      field_simp at hg; linear_combination hg
+    let q : MvPolynomial (Fin 2) ℚ := MvPolynomial.C (g 0) * (MvPolynomial.X 0 * MvPolynomial.X 1) +
+      MvPolynomial.C (g 1) * MvPolynomial.X 1 ^ 2 + MvPolynomial.C (g 2) * MvPolynomial.X 0 ^ 2
+    have hq : q = 0 := (algebraicIndependent_iff.mp hlm) q (by simpa [q] using hg')
+    have a0 := congrArg (MvPolynomial.eval ![1, 1]) hq
+    have a1 := congrArg (MvPolynomial.eval ![0, 1]) hq
+    have a2 := congrArg (MvPolynomial.eval ![1, 0]) hq
+    simp [q] at a0 a1 a2
+    intro i; fin_cases i <;> simp <;> linarith
+  · intro i; fin_cases i
+    · exact alg_gen (t := f) 0
+    · exact alg_gen (t := f) 1
+    · rw [div_eq_mul_inv]; exact ((alg_gen (t := f) 0).pow 2).mul (alg_gen (t := f) 1).inv
+  · intro i; fin_cases i
+    · exact alg_of el
+    · exact alg_of em
+    · exact alg_gen (t := f) 2
+
+theorem transcendental_exp_neg {x : ℂ} (h : Transcendental ℚ (exp x)) : Transcendental ℚ (exp (-x)) := by
+  intro h'; apply h; rw [Complex.exp_neg] at h'; simpa using h'.inv
+
+theorem li_im_re {a b : ℝ} (ha : a ≠ 0) (hb : b ≠ 0) : LinearIndependent ℚ ![(a : ℂ) * I, (b : ℂ)] := by
+  rw [Fintype.linearIndependent_iff]
+  intro g hg
+  simp only [Fin.sum_univ_two, Matrix.cons_val, Rat.smul_def] at hg
+  have hi := congrArg Complex.im hg
+  have hr := congrArg Complex.re hg
+  simp [ha, hb] at hi hr
+  intro i; fin_cases i <;> simp [hr, hi]
+
+/-- **The three numbers of `diaz_number_forces_transcendence`**, with no hypothesis on `t² + π²`:
+for real `t ≠ 0` with `e^t` algebraic, `e^{it²/π}`, `e^{π²/t}` and `e^{(t²+π²)/(πi)}` are transcendental. -/
+theorem diaz_numbers (hS : SchanuelConjecture) {t : ℝ} (ht : t ≠ 0) (he : IsAlgebraic ℚ (exp (t : ℂ))) :
+    Transcendental ℚ (exp (I * (t : ℂ) ^ 2 / (Real.pi : ℂ))) ∧
+      Transcendental ℚ (exp ((Real.pi : ℂ) ^ 2 / (t : ℂ))) ∧
+      Transcendental ℚ (exp (((t ^ 2 + Real.pi ^ 2 : ℝ) : ℂ) / ((Real.pi : ℂ) * I))) := by
+  have hp : (Real.pi : ℂ) ≠ 0 := by exact_mod_cast Real.pi_ne_zero
+  have hpi : IsAlgebraic ℚ (exp ((Real.pi : ℂ) * I)) := by
+    rw [Complex.exp_pi_mul_I]; exact isAlgebraic_one.neg
+  have h1 := (exp_sq_div hS (logarithms hS ![(t : ℂ), Real.pi * I] (li_of_re_im ht Real.pi_ne_zero)
+    (fun i => by fin_cases i; exacts [he, hpi])) he hpi).transcendental 2
+  have h2 := (exp_sq_div hS (logarithms hS ![Real.pi * I, (t : ℂ)] (li_im_re Real.pi_ne_zero ht)
+    (fun i => by fin_cases i; exacts [hpi, he])) hpi he).transcendental 2
+  simp only [Matrix.cons_val] at h1 h2
+  refine ⟨?_, ?_, ?_⟩
+  · have e : I * (t : ℂ) ^ 2 / (Real.pi : ℂ) = -((t : ℂ) ^ 2 / ((Real.pi : ℂ) * I)) := by
+      field_simp; rw [show I ^ 2 = -1 from I_sq]; ring
+    rw [e]; exact transcendental_exp_neg h1
+  · have e : (Real.pi : ℂ) ^ 2 / (t : ℂ) = -(((Real.pi : ℂ) * I) ^ 2 / (t : ℂ)) := by
+      rw [mul_pow, I_sq]; ring
+    rw [e]; exact transcendental_exp_neg h2
+  · have e : exp (((t ^ 2 + Real.pi ^ 2 : ℝ) : ℂ) / ((Real.pi : ℂ) * I)) =
+        -exp ((t : ℂ) ^ 2 / ((Real.pi : ℂ) * I)) := by
+      have : ((t ^ 2 + Real.pi ^ 2 : ℝ) : ℂ) / ((Real.pi : ℂ) * I) =
+          (t : ℂ) ^ 2 / ((Real.pi : ℂ) * I) + (-((Real.pi : ℂ) * I)) := by
+        push_cast; field_simp; rw [show I ^ 2 = -1 from I_sq]; ring
+      rw [this, Complex.exp_add, Complex.exp_neg, Complex.exp_pi_mul_I]; ring
+    rw [e]; intro h; exact h1 (by simpa using h.neg)
+
+/-- **e^{i (log 2)²/π}** is transcendental: with `sqrt_log_two_sq_add_pi_sq`, both halves of
+`log_two_diaz_or_transcendental`. -/
+theorem exp_I_log_two_sq_div_pi (hS : SchanuelConjecture) :
+    Transcendental ℚ (exp (I * ((Real.log 2 : ℝ) : ℂ) ^ 2 / (Real.pi : ℂ))) := by
+  have e : exp ((Real.log 2 : ℝ) : ℂ) = 2 := by rw [← Complex.ofReal_exp, Real.exp_log two_pos]; norm_num
+  exact (diaz_numbers hS (Real.log_pos one_lt_two).ne' (by rw [e]; exact twoAlg)).1
+
+end Diaz.Consequences
+
+namespace Diaz.Det2
+
+/-! A 2×2 matrix of linear forms whose determinant vanishes identically has dependent rows or columns. -/
+
+open Matrix
+
+lemma ext_dot {K : Type*} [Field K] {s : ℕ} {v w : Fin s → K}
+    (h : ∀ x : Fin s → K, v ⬝ᵥ x = w ⬝ᵥ x) : v = w := by
+  funext t
+  have := h (Pi.single t 1)
+  simpa [dotProduct_single] using this
+
+lemma prod_zero {K : Type*} [Field K] {s : ℕ} {P : (Fin s → K) → Prop}
+    (hP : ∀ x y, P x → P y → P (x + y))
+    (f g : Fin s → K) (h : ∀ x, P x → (f ⬝ᵥ x) * (g ⬝ᵥ x) = 0) :
+    (∀ x, P x → f ⬝ᵥ x = 0) ∨ (∀ x, P x → g ⬝ᵥ x = 0) := by
+  by_contra hc
+  push Not at hc
+  obtain ⟨⟨y, hy, hfy⟩, ⟨z, hz, hgz⟩⟩ := hc
+  have hgy : g ⬝ᵥ y = 0 := by
+    rcases mul_eq_zero.mp (h y hy) with h1 | h1
+    · exact absurd h1 hfy
+    · exact h1
+  have hfz : f ⬝ᵥ z = 0 := by
+    rcases mul_eq_zero.mp (h z hz) with h1 | h1
+    · exact h1
+    · exact absurd h1 hgz
+  have := h (y + z) (hP y z hy hz)
+  rw [dotProduct_add, dotProduct_add, hgy, hfz, zero_add, add_zero] at this
+  exact mul_ne_zero hfy hgz this
+
+lemma prop_of_ker {K : Type*} [Field K] {s : ℕ} {α β : Fin s → K} {t₀ : Fin s}
+    (ha : α t₀ ≠ 0) (hb : ∀ x, α ⬝ᵥ x = 0 → β ⬝ᵥ x = 0) :
+    ∀ x, β ⬝ᵥ x = (β t₀ / α t₀) * (α ⬝ᵥ x) := by
+  intro x
+  have hay : α ⬝ᵥ (x - (α ⬝ᵥ x / α t₀) • (Pi.single t₀ (1 : K) : Fin s → K)) = 0 := by
+    rw [dotProduct_sub, dotProduct_smul, dotProduct_single, smul_eq_mul, mul_one,
+      div_mul_cancel₀ _ ha, sub_self]
+  have := hb _ hay
+  rw [dotProduct_sub, dotProduct_smul, dotProduct_single, smul_eq_mul] at this
+  linear_combination this
+
+theorem rows_or_cols_of_det_zero {K : Type*} [Field K] {s : ℕ} (α β γ δ : Fin s → K)
+    (h : ∀ x : Fin s → K,
+      (∑ t, α t * x t) * (∑ t, δ t * x t) = (∑ t, β t * x t) * (∑ t, γ t * x t)) :
+    (∃ p q : K, (p ≠ 0 ∨ q ≠ 0) ∧ p • α + q • γ = 0 ∧ p • β + q • δ = 0) ∨
+    (∃ p q : K, (p ≠ 0 ∨ q ≠ 0) ∧ p • α + q • β = 0 ∧ p • γ + q • δ = 0) := by
+  have h' : ∀ x : Fin s → K, (α ⬝ᵥ x) * (δ ⬝ᵥ x) = (β ⬝ᵥ x) * (γ ⬝ᵥ x) := h
+  have hT : ∀ x y : Fin s → K, True → True → True := fun _ _ _ _ => trivial
+  by_cases hα : α = 0
+  · subst hα
+    have h0 : ∀ x : Fin s → K, True → (β ⬝ᵥ x) * (γ ⬝ᵥ x) = 0 := by
+      intro x _
+      have := h' x
+      rw [zero_dotProduct, zero_mul] at this
+      exact this.symm
+    rcases prod_zero hT β γ h0 with hb | hg
+    · left
+      have : β = 0 := ext_dot (fun x => by rw [hb x trivial, zero_dotProduct])
+      exact ⟨1, 0, Or.inl one_ne_zero, by simp, by simp [this]⟩
+    · right
+      have : γ = 0 := ext_dot (fun x => by rw [hg x trivial, zero_dotProduct])
+      exact ⟨1, 0, Or.inl one_ne_zero, by simp, by simp [this]⟩
+  · obtain ⟨t₀, ht₀⟩ : ∃ t, α t ≠ 0 := by
+      by_contra hc
+      push Not at hc
+      exact hα (funext hc)
+    have hker : ∀ x, α ⬝ᵥ x = 0 → (β ⬝ᵥ x) * (γ ⬝ᵥ x) = 0 := by
+      intro x hx
+      have := h' x
+      rw [hx, zero_mul] at this
+      exact this.symm
+    have hPadd : ∀ x y : Fin s → K, α ⬝ᵥ x = 0 → α ⬝ᵥ y = 0 → α ⬝ᵥ (x + y) = 0 := by
+      intro x y hx hy
+      rw [dotProduct_add, hx, hy, add_zero]
+    have hα0 : ¬ ∀ x : Fin s → K, True → α ⬝ᵥ x = 0 := by
+      intro hc
+      apply ht₀
+      have := hc (Pi.single t₀ 1) trivial
+      simpa [dotProduct_single] using this
+    rcases prod_zero hPadd β γ hker with hb | hg
+    · have hβ := prop_of_ker ht₀ hb
+      have h2 : ∀ x : Fin s → K, True →
+          (α ⬝ᵥ x) * ((δ - (β t₀ / α t₀) • γ) ⬝ᵥ x) = 0 := by
+        intro x _
+        rw [sub_dotProduct, smul_dotProduct, smul_eq_mul]
+        have := h' x
+        rw [hβ x] at this
+        linear_combination this
+      rcases prod_zero hT α (δ - (β t₀ / α t₀) • γ) h2 with ha | hd
+      · exact absurd ha hα0
+      · right
+        have e1 : β = (β t₀ / α t₀) • α :=
+          ext_dot (fun x => by rw [smul_dotProduct, smul_eq_mul, hβ x])
+        have e2 : δ - (β t₀ / α t₀) • γ = 0 :=
+          ext_dot (fun x => by rw [hd x trivial, zero_dotProduct])
+        rw [sub_eq_zero] at e2
+        refine ⟨-(β t₀ / α t₀), 1, Or.inr one_ne_zero, ?_, ?_⟩
+        · rw [one_smul, neg_smul, neg_add_eq_zero]; exact e1.symm
+        · rw [one_smul, neg_smul, neg_add_eq_zero]; exact e2.symm
+    · have hγ := prop_of_ker ht₀ hg
+      have h2 : ∀ x : Fin s → K, True →
+          (α ⬝ᵥ x) * ((δ - (γ t₀ / α t₀) • β) ⬝ᵥ x) = 0 := by
+        intro x _
+        rw [sub_dotProduct, smul_dotProduct, smul_eq_mul]
+        have := h' x
+        rw [hγ x] at this
+        linear_combination this
+      rcases prod_zero hT α (δ - (γ t₀ / α t₀) • β) h2 with ha | hd
+      · exact absurd ha hα0
+      · left
+        have e1 : γ = (γ t₀ / α t₀) • α :=
+          ext_dot (fun x => by rw [smul_dotProduct, smul_eq_mul, hγ x])
+        have e2 : δ - (γ t₀ / α t₀) • β = 0 :=
+          ext_dot (fun x => by rw [hd x trivial, zero_dotProduct])
+        rw [sub_eq_zero] at e2
+        refine ⟨-(γ t₀ / α t₀), 1, Or.inr one_ne_zero, ?_, ?_⟩
+        · rw [one_smul, neg_smul, neg_add_eq_zero]; exact e1.symm
+        · rw [one_smul, neg_smul, neg_add_eq_zero]; exact e2.symm
+
+end Diaz.Det2
+
+namespace Diaz.Consequences
+open Complex Set
+
+/-! ### `ℒ̃` under Schanuel's conjecture -/
+
+theorem qbar_smul (c : Qbar) (x : ℂ) : c • x = (c : ℂ) * x := rfl
+
+/-- Under Schanuel's conjecture, finitely many elements of `ℒ̃` are affine, with coefficients in `Q̄`, in
+a family of logarithms that is algebraically independent over `Q̄`. -/
+theorem logAlgTilde_affine (hS : SchanuelConjecture) {r : ℕ} (z : Fin r → ℂ)
+    (hz : ∀ k, z k ∈ LogAlgTilde) :
+    ∃ (s : ℕ) (μ : Fin s → ℂ) (b₀ : Fin r → Qbar) (b : Fin r → Fin s → Qbar),
+      AlgebraicIndependent Qbar μ ∧ ∀ k, z k = b₀ k + ∑ t, (b k t : ℂ) * μ t := by
+  classical
+  have hsplit : ∀ k, ∃ c : Qbar, z k - c ∈ Submodule.span Qbar LogAlg := by
+    intro k
+    have h := hz k
+    rw [LogAlgTilde, Submodule.span_insert, Submodule.mem_sup] at h
+    obtain ⟨y, hy, w, hw, hyw⟩ := h
+    obtain ⟨c, rfl⟩ := Submodule.mem_span_singleton.mp hy
+    refine ⟨c, ?_⟩
+    rw [← hyw, qbar_smul, mul_one, add_sub_cancel_left]; exact hw
+  choose c hc using hsplit
+  have hfin : ∀ k, ∃ T : Finset ℂ, ↑T ⊆ LogAlg ∧ z k - c k ∈ Submodule.span Qbar (T : Set ℂ) :=
+    fun k => Submodule.mem_span_finite_of_mem_span (hc k)
+  choose T hTL hTz using hfin
+  let F : Finset ℂ := Finset.univ.biUnion T
+  let lam : Fin F.card → ℂ := fun i => (F.equivFin.symm i : ℂ)
+  have hlam : ∀ i, lam i ∈ LogAlg := by
+    intro i
+    have := (F.equivFin.symm i).2
+    obtain ⟨k, -, hk⟩ := Finset.mem_biUnion.mp this
+    exact hTL k hk
+  obtain ⟨s, μ, cc, hμ, hμL, hrep⟩ := logAlg_exists_rat_basis lam hlam
+  have hind : AlgebraicIndependent Qbar μ := (logarithms hS μ hμ hμL).extendScalars Qbar
+  have hle : Submodule.span Qbar (F : Set ℂ) ≤ Submodule.span Qbar (Set.range μ) := by
+    refine Submodule.span_le.mpr fun x hx => ?_
+    let i := F.equivFin ⟨x, hx⟩
+    have hx' : x = lam i := by simp [lam, i]
+    rw [hx', hrep i]
+    refine Submodule.sum_mem _ fun t _ => ?_
+    have : ((cc i t : ℚ) : ℂ) * μ t = ((cc i t : ℚ) : Qbar) • μ t := by
+      rw [qbar_smul]; simp
+    rw [this]; exact Submodule.smul_mem _ _ (Submodule.subset_span ⟨t, rfl⟩)
+  have hmem : ∀ k, z k - c k ∈ Submodule.span Qbar (Set.range μ) := by
+    intro k
+    refine hle (Submodule.span_mono ?_ (hTz k))
+    intro x hx
+    exact Finset.mem_biUnion.mpr ⟨k, Finset.mem_univ _, hx⟩
+  have hcoef : ∀ k, ∃ b : Fin s → Qbar, ∑ t, b t • μ t = z k - c k :=
+    fun k => Submodule.mem_span_range_iff_exists_fun Qbar |>.mp (hmem k)
+  choose b hb using hcoef
+  refine ⟨s, μ, c, b, hind, fun k => ?_⟩
+  have := hb k
+  simp only [qbar_smul] at this
+  rw [this]; ring
+
+/-- **Waldschmidt's 2×2 determinant conjecture**, in the form of the hypothesis `hW` of
+`diaz_of_two_by_two_determinant_conjecture`, from Schanuel's conjecture. -/
+theorem two_by_two_determinant (hS : SchanuelConjecture) : ∀ a b c d : ℂ, a ∈ LogAlgTilde →
+    b ∈ LogAlgTilde → c ∈ LogAlgTilde → d ∈ LogAlgTilde →
+    (∀ s t : ℂ, s ∈ Qbar → t ∈ Qbar → s * a + t * c ∈ Qbar → s * b + t * d ∈ Qbar →
+      s = 0 ∧ t = 0) →
+    (∀ s t : ℂ, s ∈ Qbar → t ∈ Qbar → s * a + t * b ∈ Qbar → s * c + t * d ∈ Qbar →
+      s = 0 ∧ t = 0) →
+    a * d - b * c ∉ LogAlgTilde := by
+  classical
+  intro a b c d ha hb hc hd H1 H2 he
+  set z : Fin 5 → ℂ := ![a, b, c, d, a * d - b * c] with hz
+  obtain ⟨s, μ, b₀, B, hind, hrep⟩ := logAlgTilde_affine hS z
+    (fun k => by fin_cases k <;> simpa [z])
+  let Aff : Fin 5 → MvPolynomial (Fin s) Qbar := fun k =>
+    MvPolynomial.C (b₀ k) + ∑ t, MvPolynomial.C (B k t) * MvPolynomial.X t
+  have hAff : ∀ k, MvPolynomial.aeval μ (Aff k) = z k := by
+    intro k; rw [hrep k]; simp [Aff, map_add, map_sum]; rfl
+  let P := Aff 0 * Aff 3 - Aff 1 * Aff 2 - Aff 4
+  have hP : P = 0 := by
+    apply (algebraicIndependent_iff.mp hind) P
+    simp only [P, map_sub, map_mul, hAff]; simp [z]
+  have hev : ∀ (x : Fin s → Qbar) k, MvPolynomial.eval x (Aff k) = b₀ k + ∑ t, B k t * x t := by
+    intro x k; simp [Aff]
+  have hdet : ∀ x : Fin s → Qbar, (∑ t, B 0 t * x t) * (∑ t, B 3 t * x t) =
+      (∑ t, B 1 t * x t) * (∑ t, B 2 t * x t) := by
+    intro x
+    have hsc : ∀ (l : Qbar) k, ∑ t, B k t * (l • x) t = l * ∑ t, B k t * x t := by
+      intro l k
+      simp only [Pi.smul_apply, smul_eq_mul, Finset.mul_sum]
+      exact Finset.sum_congr rfl fun t _ => by ring
+    have e : ∀ l : Qbar, (b₀ 0 + l * ∑ t, B 0 t * x t) * (b₀ 3 + l * ∑ t, B 3 t * x t) -
+        (b₀ 1 + l * ∑ t, B 1 t * x t) * (b₀ 2 + l * ∑ t, B 2 t * x t) -
+        (b₀ 4 + l * ∑ t, B 4 t * x t) = 0 := by
+      intro l
+      have := congrArg (MvPolynomial.eval (l • x)) hP
+      simp only [P, map_sub, map_mul, hev, hsc, map_zero] at this
+      exact this
+    linear_combination (e 1 + e (-1) - 2 * e 0) / 2
+  have hlin : ∀ (p q : Qbar) (k₁ k₂ : Fin 5), p • B k₁ + q • B k₂ = 0 →
+      (p : ℂ) * z k₁ + q * z k₂ ∈ Qbar := by
+    intro p q k₁ k₂ h
+    have h0 : ∀ t, (p : ℂ) * B k₁ t + q * B k₂ t = 0 := fun t => by
+      have := congrFun h t
+      simp only [Pi.add_apply, Pi.smul_apply, smul_eq_mul, Pi.zero_apply] at this
+      exact_mod_cast this
+    have hs : ∑ t, ((p : ℂ) * B k₁ t + q * B k₂ t) * μ t = 0 := by simp [h0]
+    have e : (p : ℂ) * z k₁ + q * z k₂ = ((p * b₀ k₁ + q * b₀ k₂ : Qbar) : ℂ) := by
+      rw [hrep k₁, hrep k₂]
+      have : ∑ t, ((p : ℂ) * B k₁ t + q * B k₂ t) * μ t =
+          p * ∑ t, (B k₁ t : ℂ) * μ t + q * ∑ t, (B k₂ t : ℂ) * μ t := by
+        simp only [add_mul, Finset.sum_add_distrib, Finset.mul_sum, mul_assoc]
+      push_cast
+      linear_combination hs - this
+    rw [e]; exact SetLike.coe_mem _
+  have hne : ∀ p q : Qbar, (p ≠ 0 ∨ q ≠ 0) → (p : ℂ) = 0 ∧ (q : ℂ) = 0 → False := by
+    rintro p q hpq ⟨hp, hq⟩
+    rcases hpq with h | h
+    · exact h (by exact_mod_cast hp)
+    · exact h (by exact_mod_cast hq)
+  rcases Det2.rows_or_cols_of_det_zero (B 0) (B 1) (B 2) (B 3) hdet with
+    ⟨p, q, hpq, h1, h2⟩ | ⟨p, q, hpq, h1, h2⟩
+  · exact hne p q hpq (H1 p q p.2 q.2 (by simpa [z] using hlin p q 0 2 h1) (by simpa [z] using hlin p q 1 3 h2))
+  · exact hne p q hpq (H2 p q p.2 q.2 (by simpa [z] using hlin p q 0 1 h1) (by simpa [z] using hlin p q 2 3 h2))
+
+theorem mul_eq_zero_of_qbar {y₁ y₂ : ℂ} (hy : ∀ s t : Qbar, s • y₁ + t • y₂ = 0 → s = 0 ∧ t = 0)
+    (hy1 : y₁ ≠ 0) {w : ℂ} (h1 : w * y₁ ∈ Qbar) (h2 : w * y₂ ∈ Qbar) : w = 0 := by
+  by_contra hw
+  obtain ⟨-, e2⟩ := hy ⟨w * y₂, h2⟩ (-⟨w * y₁, h1⟩) (by simp only [qbar_smul]; push_cast; ring)
+  have : w * y₁ = 0 := by simpa using congrArg Subtype.val e2
+  rcases mul_eq_zero.mp this with h | h
+  exacts [hw h, hy1 h]
+
+/-- **The strong four exponentials conjecture** (`Diaz.StrongFourExponentials`) from Schanuel's conjecture. -/
+theorem strongFourExponentials (hS : SchanuelConjecture) : StrongFourExponentials := by
+  intro x₁ x₂ y₁ y₂ hx hy ⟨h11, h12, h21, h22⟩
+  have hx' := LinearIndependent.pair_iff.mp hx
+  have hy' := LinearIndependent.pair_iff.mp hy
+  have hx1 : x₁ ≠ 0 := by simpa using hx.ne_zero 0
+  have hy1 : y₁ ≠ 0 := by simpa using hy.ne_zero 0
+  refine two_by_two_determinant hS (x₁ * y₁) (x₁ * y₂) (x₂ * y₁) (x₂ * y₂) h11 h12 h21 h22 ?_ ?_ ?_
+  · intro s t hs ht e1 e2
+    have hw : s * x₁ + t * x₂ = 0 := mul_eq_zero_of_qbar hy' hy1
+      (by rw [show (s * x₁ + t * x₂) * y₁ = s * (x₁ * y₁) + t * (x₂ * y₁) by ring]; exact e1)
+      (by rw [show (s * x₁ + t * x₂) * y₂ = s * (x₁ * y₂) + t * (x₂ * y₂) by ring]; exact e2)
+    obtain ⟨h0, h1⟩ := hx' ⟨s, hs⟩ ⟨t, ht⟩ (by simp only [qbar_smul]; exact hw)
+    exact ⟨by simpa using congrArg Subtype.val h0, by simpa using congrArg Subtype.val h1⟩
+  · intro s t hs ht e1 e2
+    have hw : s * y₁ + t * y₂ = 0 := mul_eq_zero_of_qbar hx' hx1
+      (by rw [show (s * y₁ + t * y₂) * x₁ = s * (x₁ * y₁) + t * (x₁ * y₂) by ring]; exact e1)
+      (by rw [show (s * y₁ + t * y₂) * x₂ = s * (x₂ * y₁) + t * (x₂ * y₂) by ring]; exact e2)
+    obtain ⟨h0, h1⟩ := hy' ⟨s, hs⟩ ⟨t, ht⟩ (by simp only [qbar_smul]; exact hw)
+    exact ⟨by simpa using congrArg Subtype.val h0, by simpa using congrArg Subtype.val h1⟩
+  · rw [show x₁ * y₁ * (x₂ * y₂) - x₁ * y₂ * (x₂ * y₁) = 0 by ring]
+    exact LogAlgTilde.zero_mem
 
 end Diaz.Consequences
