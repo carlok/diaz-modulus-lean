@@ -33,6 +33,7 @@ The documentation is in [`docs/`](docs/); it was split from this README on 18 No
   - [classical developments](docs/results-classical.md): four exponentials in transcendence degree one, Waldschmidt 1973, Baker, Roy's theorem, five exponentials;
   - [Roy's rank bounds and DALAG §11–12](docs/results-roy-rank.md): *Variations*, *Further variations*, the linear algebra of DALAG §12.1, Fischler 2001;
   - [results on Diaz's conjecture](docs/results-diaz.md): configurations, hulls, barriers and dichotomies, and Theorem D of the solo rounds on spaces of polynomials with a small square.
+- [If Schanuel's conjecture holds](Diaz/SchanuelConsequences.lean): short Lean proofs, each with the conjecture as an explicit hypothesis, that Gel'fond's conjecture on powers holds (log α, α^β, α^(β²), …), that π and e^(π²) are algebraically independent, that e, π, log π, e^π, π^e are too, and more. Diaz's conjecture itself is [`diaz_of_schanuel`](Diaz/Mirror/diaz_of_schanuel.lean). OpenAI published a [proof of Schanuel's conjecture](https://github.com/openai/math/tree/main/preprints/Schanuels-conjecture-December-11-2026) on 12 December 2026; we are compiling its Lean version and don't rely on it here.
 - [The companion note](docs/companion-note.md) and [the backup of the Prove2Me nodes](docs/prove2me-backup.md).
 - [Design notes](docs/design-notes.md): why this model, and how it is realised in `ℂ`.
 - [Method](docs/method.md): who wrote what, and what Lean does and does not check.
