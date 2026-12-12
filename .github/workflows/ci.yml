@@ -4,10 +4,6 @@ on:
   push:
     branches: [master]
   pull_request:
-  # Weekly: the clean kernel replay (lake check) of the guard job runs only on schedule and on
-  # manual runs (lean-proof-guard.toml); every other job runs too.
-  schedule:
-    - cron: "23 4 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -29,7 +25,7 @@ concurrency:
 # The `guard` job calls the reusable workflow of carlok/lean-proof-guard, configured by
 # lean-proof-guard.toml: build and environment audit of every Diaz declaration (with a self-test
 # showing the audit can fail, and the `#print axioms` lines of scripts/Audit.lean), the pinned
-# statements with `lake comparator`, and, weekly or by hand, the clean kernel replay with
+# statements with `lake comparator`, and, after a merge or by hand, the clean kernel replay with
 # `lake check`. Each uploads JSON records. The ledger checks stay here.
 
 jobs:
@@ -131,15 +127,16 @@ jobs:
 
   guard:
     name: lean-proof-guard
-    uses: carlok/lean-proof-guard/.github/workflows/guard.yml@b5aa952357f10aee4c5004f6a295bf2e35cbf0f9
+    uses: carlok/lean-proof-guard/.github/workflows/guard.yml@d2fff48b4596966544f686c52b9e8d2371d91133
     with:
-      guard_ref: b5aa952357f10aee4c5004f6a295bf2e35cbf0f9
+      guard_ref: d2fff48b4596966544f686c52b9e8d2371d91133
 
   ledgers-env:
     name: Ledgers against the compiled environment
     needs: guard
     # The guard uploads env-audit.json even when its audit fails; E1 then reports the failure.
-    if: ${{ !cancelled() }}
+    # Skipped when the guard did not run its audit (no watched file changed).
+    if: ${{ !cancelled() && needs.guard.outputs.run_env_audit == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

@@ -1,8 +1,13 @@
 # Configuration of the lean-proof-guard checks, run by the `guard` job of .github/workflows/ci.yml
 # (the reusable workflow of carlok/lean-proof-guard, pinned by commit). Every key and its default:
-# https://github.com/carlok/lean-proof-guard/blob/b5aa952357f10aee4c5004f6a295bf2e35cbf0f9/examples/lean-proof-guard.toml
+# https://github.com/carlok/lean-proof-guard/blob/d2fff48b4596966544f686c52b9e8d2371d91133/examples/lean-proof-guard.toml
 
 [env_audit]
+# Runs when the Lean sources change, and also when the blueprint or the ledger scripts do, because
+# the ledgers-env job of ci.yml checks them against this audit's env-audit.json.
+watch = ["*.lean", "lakefile.toml", "lakefile.lean", "lean-toolchain", "lake-manifest.json",
+         "comparator.json", "lean-proof-guard.toml", ".github/workflows/*",
+         "blueprint/*", "scripts/check_ledgers.py", "scripts/ledger_exceptions.toml"]
 # Every declaration of every module named Diaz or Diaz.* is audited on the compiled environment.
 roots = ["Diaz"]
 # Every name the ledgers use (Audit.lean, the blueprint, comparator.json), for the `ledgers-env`
@@ -18,7 +23,8 @@ external_kernels = ["nanoda", "con-ron"]
 challenge_sha256_file = "challenge.sha256"
 
 [kernel_check]
-# Mathlib is a dependency, so by default this runs weekly and on manual runs only, with 24 GB of
+# Mathlib is a dependency, so by default this runs after a merge (the push to master) and on manual
+# runs, and only when a Lean file, a lakefile, the toolchain or the manifest changed; with 24 GB of
 # swap, free disk space and a 355-minute limit.
 #
 # Measured on Actions run 48818795939 (2026-12-11, manual, plain `lake check`, old workflow):
@@ -27,9 +33,7 @@ challenge_sha256_file = "challenge.sha256"
 # 8 GB. LEAN_NUM_THREADS is not needed. Swap barely mattered, so the first failure (run
 # 48776100808, runner lost after about 4 hours) may not have been memory alone.
 #
-# --paranoid (leanchecker-paranoid, lean4lean, nanoda, con-leche, con-ron) runs on the weekly
-# schedule, on manual runs and when lean-toolchain, lake-manifest.json or the lakefile change
-# ("auto", Carlo's choice on 2026-12-11, as in the old kernel-check.yml). Its time on this library
-# has not been measured yet and may approach the 360-minute job limit; the first paranoid run
-# goes here when it ends.
-paranoid = "auto"
+# --paranoid (leanchecker-paranoid, lean4lean, nanoda, con-leche, con-ron) does not run here: it
+# runs on Carlo's laptop, where a 6-hour job limit does not apply (Carlo's choice, 2026-12-11).
+# GitHub keeps the plain replay above, after each merge that changes a Lean file.
+paranoid = false
