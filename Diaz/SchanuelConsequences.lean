@@ -923,4 +923,73 @@ theorem strongFourExponentials (hS : SchanuelConjecture) : StrongFourExponential
   · rw [show x₁ * y₁ * (x₂ * y₂) - x₁ * y₂ * (x₂ * y₁) = 0 by ring]
     exact LogAlgTilde.zero_mem
 
+
+/-! ### Exponential towers -/
+
+/-- The exponential tower from `x`: `tower x 0 = x`, `tower x (n + 1) = e^{tower x n}`. -/
+noncomputable def tower (x : ℂ) : ℕ → ℂ
+  | 0 => x
+  | n + 1 => exp (tower x n)
+
+theorem tower_succ (x : ℂ) (n : ℕ) : tower x (n + 1) = exp (tower x n) := rfl
+
+/-- The first `n` floors above an algebraic `x ≠ 0` are algebraically independent. -/
+theorem tower_fin (hS : SchanuelConjecture) {x : ℂ} (hx : IsAlgebraic ℚ x) (hx0 : x ≠ 0) :
+    ∀ n : ℕ, AlgebraicIndependent ℚ (fun i : Fin n => tower x (i + 1)) := by
+  intro n
+  induction n with
+  | zero => exact algebraicIndependent_empty_type
+  | succ n ih =>
+    let t : Fin (n + 1) → ℂ := fun i => tower x (i + 1)
+    refine algebraicIndependent_of_schanuel hS (fun i : Fin (n + 1) => tower x i) t ?_ ?_ ?_
+    · rw [Fintype.linearIndependent_iff]
+      intro g hg
+      rw [Fin.sum_univ_succ] at hg
+      simp only [Fin.val_zero, Fin.val_succ, Rat.smul_def] at hg
+      have hQ := ih.extendScalars Qbar
+      let xb : Qbar := ⟨x, mem_Qbar_iff.mpr hx⟩
+      let Q : MvPolynomial (Fin n) Qbar := MvPolynomial.C ((g 0 : Qbar) * xb) +
+        ∑ j, MvPolynomial.C ((g j.succ : ℚ) : Qbar) * MvPolynomial.X j
+      have hQ0 : Q = 0 := by
+        apply (algebraicIndependent_iff.mp hQ) Q
+        simp only [Q, map_add, map_sum, map_mul, MvPolynomial.aeval_C, MvPolynomial.aeval_X]
+        simp only [tower] at hg ⊢
+        have : ∀ q : ℚ, algebraMap Qbar ℂ (q : Qbar) = (q : ℂ) := fun q => by simp
+        simp only [this]
+        exact hg
+      have e0 := congrArg (MvPolynomial.eval 0) hQ0
+      simp [Q] at e0
+      have g0 : g 0 = 0 := by
+        rcases e0 with h | h
+        · exact_mod_cast h
+        · exact absurd (congrArg Subtype.val h) (by simpa [xb] using hx0)
+      have gs : ∀ j : Fin n, g j.succ = 0 := by
+        intro j
+        have e := congrArg (MvPolynomial.eval (Pi.single j 1)) hQ0
+        simp [Q, g0, Pi.single_apply] at e
+        exact_mod_cast e
+      intro i
+      refine Fin.cases g0 (fun j => gs j) i
+    · intro i
+      refine Fin.cases ?_ (fun j => ?_) i
+      · simpa [tower] using alg_of (t := t) hx
+      · have : tower x ((j.succ : Fin (n + 1)) : ℕ) = t j.castSucc := by simp [t]
+        rw [this]; exact alg_gen _
+    · intro i
+      show IsAlgebraic _ (tower x (i + 1))
+      exact alg_gen (t := t) i
+
+/-- **The tower above an algebraic `x ≠ 0`**: `e^x, e^{e^x}, e^{e^{e^x}}, …` are algebraically independent,
+all of them at once. At `x = 1`: `e, e^e, e^{e^e}, …`. -/
+theorem tower_algebraicIndependent (hS : SchanuelConjecture) {x : ℂ} (hx : IsAlgebraic ℚ x)
+    (hx0 : x ≠ 0) : AlgebraicIndependent ℚ (fun n : ℕ => tower x (n + 1)) := by
+  refine algebraicIndependent_of_finite_type fun s hs => ?_
+  obtain ⟨M, hM⟩ := hs.bddAbove
+  let f : s → Fin (M + 1) := fun i => ⟨i, Nat.lt_succ_of_le (hM i.2)⟩
+  have hf : Function.Injective f := fun a b h => Subtype.ext (by simpa [f] using congrArg Fin.val h)
+  exact (tower_fin hS hx hx0 (M + 1)).comp f hf
+
+theorem e_tower (hS : SchanuelConjecture) : AlgebraicIndependent ℚ (fun n : ℕ => tower 1 (n + 1)) :=
+  tower_algebraicIndependent hS isAlgebraic_one one_ne_zero
+
 end Diaz.Consequences
