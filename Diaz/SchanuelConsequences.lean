@@ -992,4 +992,63 @@ theorem tower_algebraicIndependent (hS : SchanuelConjecture) {x : ℂ} (hx : IsA
 theorem e_tower (hS : SchanuelConjecture) : AlgebraicIndependent ℚ (fun n : ℕ => tower 1 (n + 1)) :=
   tower_algebraicIndependent hS isAlgebraic_one one_ne_zero
 
+/-! ### Orbits and periodic cycles of `exp` -/
+
+/-- **Periodic cycles of `exp`.** If `z 0, …, z (n-1)` is a cycle of the exponential map
+(`e^{z i} = z (i + 1)`, indices mod `n`) and its points are `ℚ`-linearly independent, Schanuel's
+conjecture makes them algebraically independent. -/
+theorem cycle_algebraicIndependent (hS : SchanuelConjecture) {n : ℕ} (z : Fin n → ℂ)
+    (hz : LinearIndependent ℚ z) (hcyc : ∀ i, exp (z i) = z (finRotate n i)) :
+    AlgebraicIndependent ℚ z :=
+  algebraicIndependent_of_schanuel hS z z hz (fun i => alg_gen i)
+    (fun i => by rw [hcyc]; exact alg_gen _)
+
+/-- A fixed point `z ≠ 0` of `exp` is transcendental (the case `n = 1`). -/
+theorem fixed_point_transcendental (hS : SchanuelConjecture) {z : ℂ} (hz0 : z ≠ 0)
+    (hfix : exp z = z) : Transcendental ℚ z := by
+  have h := cycle_algebraicIndependent hS (n := 1) (fun _ => z)
+    (LinearIndependent.of_subsingleton (0 : Fin 1) hz0) (fun _ => by simpa using hfix)
+  exact h.transcendental 0
+
+/-- **Orbits of `exp`.** For any complex `x`, if the first `n` points of its orbit are `ℚ`-linearly
+independent, the first `n + 1` points have transcendence degree at least `n`. The hypothesis cannot be
+dropped: a solution of `e^x = 2x` has `tower x 1 = 2 * tower x 0`. -/
+theorem orbit_trdeg (hS : SchanuelConjecture) (x : ℂ) (n : ℕ)
+    (hli : LinearIndependent ℚ (fun i : Fin n => tower x i)) :
+    (n : Cardinal) ≤ Algebra.trdeg ℚ
+      (IntermediateField.adjoin ℚ (range fun i : Fin (n + 1) => tower x i)) := by
+  cases n with
+  | zero => simp
+  | succ m =>
+  have h := hS (m + 1) (fun i : Fin (m + 1) => tower x i) hli
+  have hset : (range fun i : Fin (m + 1) => tower x i) ∪ (range fun i : Fin (m + 1) => exp (tower x i)) =
+      range fun i : Fin (m + 1 + 1) => tower x i := by
+    ext y
+    simp only [mem_union, mem_range]
+    constructor
+    · rintro (⟨i, rfl⟩ | ⟨i, rfl⟩)
+      · exact ⟨i.castSucc, rfl⟩
+      · exact ⟨i.succ, rfl⟩
+    · rintro ⟨i, rfl⟩
+      rcases Fin.eq_castSucc_or_eq_last i with ⟨j, rfl⟩ | rfl
+      · exact Or.inl ⟨j, rfl⟩
+      · exact Or.inr ⟨Fin.last m, by simp [tower]⟩
+  have key : ∀ s t : Set ℂ, s = t → ((m + 1 : ℕ) : Cardinal) ≤ Algebra.trdeg ℚ (IntermediateField.adjoin ℚ s) →
+      ((m + 1 : ℕ) : Cardinal) ≤ Algebra.trdeg ℚ (IntermediateField.adjoin ℚ t) := by
+    rintro s t rfl h; exact h
+  exact key _ _ hset h
+
+/-- **An orbit with no `ℚ`-linear relation has infinite transcendence degree.** -/
+theorem orbit_trdeg_infinite (hS : SchanuelConjecture) (x : ℂ)
+    (hli : LinearIndependent ℚ (tower x)) :
+    Cardinal.aleph0 ≤ Algebra.trdeg ℚ (IntermediateField.adjoin ℚ (range (tower x))) := by
+  rw [Cardinal.aleph0_le]
+  intro n
+  have hn := orbit_trdeg hS x n (hli.comp (fun i : Fin n => (i : ℕ)) Fin.val_injective)
+  have hle : IntermediateField.adjoin ℚ (range fun i : Fin (n + 1) => tower x i) ≤
+      IntermediateField.adjoin ℚ (range (tower x)) :=
+    IntermediateField.adjoin.mono _ _ _ (by rintro _ ⟨i, rfl⟩; exact ⟨i, rfl⟩)
+  exact hn.trans (trdeg_le_of_injective (IntermediateField.inclusion hle)
+    (IntermediateField.inclusion hle).injective)
+
 end Diaz.Consequences
