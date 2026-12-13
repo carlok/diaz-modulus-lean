@@ -4,7 +4,8 @@
 > OpenAI published a Lean proof of [Schanuel's conjecture](https://github.com/openai/math/tree/main/preprints/Schanuels-conjecture-December-11-2026)
 > on 12 December. We compiled all 5,984 of its files from their commit, and with our `diaz_of_schanuel` Lean derives
 > Diaz's conjecture from it using only the three standard axioms. Mathematicians have not yet reviewed it, as far as
-> we know. See [After Schanuel](docs/after-schanuel.md).
+> we know. See [After Schanuel](docs/after-schanuel.md), and the build logs in
+> [openai-schanuel-build-check](https://github.com/carlok/openai-schanuel-build-check).
 
 This library proves classical theorems of transcendental number theory in Lean 4 with Mathlib, and
 applies them to one problem, open until December 2026: Diaz's conjecture that a non-zero logarithm of an

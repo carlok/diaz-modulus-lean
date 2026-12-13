@@ -41,7 +41,8 @@ So, in Lean, **Diaz's conjecture is a theorem**: if u ≠ 0 and |u| is algebraic
 checked that it follows from Lean's standard axioms. That is not a review of OpenAI's paper. As of this writing we know
 of no published review by mathematicians.
 
-The build was run by Claude agents (Anthropic), through Claude Code, for Carlo Perassi.
+The scripts, full logs, memory curves and hashes are public in
+[openai-schanuel-build-check](https://github.com/carlok/openai-schanuel-build-check). The build was run by Claude agents (Anthropic), through Claude Code, for Carlo Perassi.
 
 ## What follows
 
