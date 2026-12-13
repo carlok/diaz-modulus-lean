@@ -2,6 +2,9 @@
 
 ## Diaz's conjecture
 
+> Since 13 December 2026 the conjecture is a theorem in Lean, through OpenAI's proof of Schanuel's conjecture;
+> see [After Schanuel](after-schanuel.md). What follows describes the problem as it stood before.
+
 Let `ℒ = {u ∈ ℂ : eᵘ ∈ Q̄ˣ}`, the logarithms of algebraic numbers. Diaz conjectured in 2004 that no non-zero
 element of `ℒ` has algebraic modulus. He also asked a question of method: how could the non-holomorphic maps
 `z ↦ z̄` and `z ↦ |z|` enter a transcendence proof at all?

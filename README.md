@@ -1,8 +1,14 @@
 # Transcendence theory in Lean 4
 
+> **13 December 2026: Diaz's conjecture is now a theorem in Lean, through OpenAI's proof of Schanuel's conjecture.**
+> OpenAI published a Lean proof of [Schanuel's conjecture](https://github.com/openai/math/tree/main/preprints/Schanuels-conjecture-December-11-2026)
+> on 12 December. We compiled all 5,984 of its files from their commit, and with our `diaz_of_schanuel` Lean derives
+> Diaz's conjecture from it using only the three standard axioms. Mathematicians have not yet reviewed it, as far as
+> we know. See [After Schanuel](docs/after-schanuel.md).
+
 This library proves classical theorems of transcendental number theory in Lean 4 with Mathlib, and
-applies them to one open problem: Diaz's conjecture that a non-zero logarithm of an algebraic number never
-has algebraic modulus.
+applies them to one problem, open until December 2026: Diaz's conjecture that a non-zero logarithm of an
+algebraic number never has algebraic modulus.
 
 It began as a study of that conjecture. Most of it is now the theory itself: the auxiliary-function
 method of Gel'fond and Schneider, Siegel's lemma and Liouville's inequality, a Schwarz lemma for Cartesian products, zero counts for
@@ -33,6 +39,7 @@ The documentation is in [`docs/`](docs/); it was split from this README on 18 No
   - [classical developments](docs/results-classical.md): four exponentials in transcendence degree one, Waldschmidt 1973, Baker, Roy's theorem, five exponentials;
   - [Roy's rank bounds and DALAG §11–12](docs/results-roy-rank.md): *Variations*, *Further variations*, the linear algebra of DALAG §12.1, Fischler 2001;
   - [results on Diaz's conjecture](docs/results-diaz.md): configurations, hulls, barriers and dichotomies, and Theorem D of the solo rounds on spaces of polynomials with a small square.
+- [After Schanuel](docs/after-schanuel.md): what we checked of OpenAI's proof, and what it settles here.
 - [If Schanuel's conjecture holds](docs/schanuel-consequences.md): short Lean proofs, each with the conjecture as an explicit hypothesis, that Gel'fond's conjecture on powers holds (log α, α^β, α^(β²), …), that π and e^(π²) are algebraically independent, that e, π, log π, e^π, π^e are too, that e, e^e, e^(e^e), … are, that every finite union of cycles of the exponential map is, and more. Diaz's conjecture itself is [`diaz_of_schanuel`](Diaz/Mirror/diaz_of_schanuel.lean). OpenAI published a [proof of Schanuel's conjecture](https://github.com/openai/math/tree/main/preprints/Schanuels-conjecture-December-11-2026) on 12 December 2026; we are compiling its Lean version and don't rely on it here.
 - [The companion note](docs/companion-note.md) and [the backup of the Prove2Me nodes](docs/prove2me-backup.md).
 - [Design notes](docs/design-notes.md): why this model, and how it is realised in `ℂ`.
