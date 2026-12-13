@@ -28,5 +28,6 @@ public import Diaz.Multiplicity
 public import Diaz.RoyUnconditional
 public import Diaz.FourExponentialsSingular
 public import Diaz.SchanuelConsequences
+public import Diaz.ExpDynamics
 
 public section
