@@ -6,8 +6,9 @@ it, and none uses OpenAI's claimed proof of 12 December 2026: we are compiling t
 locally, and this page will say so when the compile has finished. Each theorem depends only on the
 axioms `propext`, `Classical.choice` and `Quot.sound`.
 
-All of these are routine once Schanuel is granted. Claude agents wrote the Lean proofs, and every
-statement was read and the build checked before it went in (see [Method](method.md)).
+All of these are routine once Schanuel is granted. Anthropic's Claude agents, through Claude Code, wrote
+the statements and the Lean proofs; Lean checks the proofs; whether a statement says what this page says is
+not something Lean checks (see [Method](method.md)).
 
 ## Classical consequences
 
