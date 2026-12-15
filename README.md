@@ -6,6 +6,11 @@
 > Diaz's conjecture from it using only the three standard axioms. Mathematicians have not yet reviewed it, as far as
 > we know. See [After Schanuel](docs/after-schanuel.md), and the build logs in
 > [openai-schanuel-build-check](https://github.com/carlok/openai-schanuel-build-check).
+>
+> **15 December 2026: a second proof, without Schanuel.** OpenAI's proof also contains the strong four exponentials
+> theorem. Ported to Lean v4.36, its 4,806 modules plug into our `diaz_of_sfe`, and Diaz's conjecture follows with the
+> same three axioms. See [After four exponentials](docs/after-four-exponentials.md) and
+> [openai-math-v436-four-exp](https://github.com/carlok/openai-math-v436-four-exp).
 
 This library proves classical theorems of transcendental number theory in Lean 4 with Mathlib, and
 applies them to one problem, open until December 2026: Diaz's conjecture that a non-zero logarithm of an
@@ -41,6 +46,7 @@ The documentation is in [`docs/`](docs/); it was split from this README on 18 No
   - [Roy's rank bounds and DALAG §11–12](docs/results-roy-rank.md): *Variations*, *Further variations*, the linear algebra of DALAG §12.1, Fischler 2001;
   - [results on Diaz's conjecture](docs/results-diaz.md): configurations, hulls, barriers and dichotomies, and Theorem D of the solo rounds on spaces of polynomials with a small square.
 - [After Schanuel](docs/after-schanuel.md): what we checked of OpenAI's proof, and what it settles here.
+- [After four exponentials](docs/after-four-exponentials.md): the second proof of Diaz's conjecture, through OpenAI's four exponentials theorem ported to v4.36.
 - [If Schanuel's conjecture holds](docs/schanuel-consequences.md): short Lean proofs, each with the conjecture as an explicit hypothesis, that Gel'fond's conjecture on powers holds (log α, α^β, α^(β²), …), that π and e^(π²) are algebraically independent, that e, π, log π, e^π, π^e are too, that e, e^e, e^(e^e), … are, that every finite union of cycles of the exponential map is, and more. Diaz's conjecture itself is [`diaz_of_schanuel`](Diaz/Mirror/diaz_of_schanuel.lean). OpenAI published a [proof of Schanuel's conjecture](https://github.com/openai/math/tree/main/preprints/Schanuels-conjecture-December-11-2026) on 12 December 2026; we are compiling its Lean version and don't rely on it here.
 - [The companion note](docs/companion-note.md) and [the backup of the Prove2Me nodes](docs/prove2me-backup.md).
 - [Design notes](docs/design-notes.md): why this model, and how it is realised in `ℂ`.
