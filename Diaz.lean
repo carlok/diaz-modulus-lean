@@ -30,5 +30,6 @@ public import Diaz.FourExponentialsSingular
 public import Diaz.SchanuelConsequences
 public import Diaz.ExpDynamics
 public import Diaz.ExpDynamicsMod
+public import Diaz.ExpIterEquation
 
 public section

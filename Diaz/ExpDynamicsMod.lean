@@ -10,6 +10,9 @@ public import Diaz.ExpDynamics
   `exp` and finite unions of cycles, and adds `π`.
 * `ModTwoPiI.periodicPoints_pi_algebraicIndependent`: all periodic points of `exp`, together with `π`, are
   algebraically independent.
+* `ModTwoPiI.fixedPoint_im_div_pi_transcendental`, `ModTwoPiI.fixedPoint_re_mul_pi_transcendental`: for every fixed
+  point `z` of `exp`, `Im z / π` and `Re z · π` are transcendental (from `z`, `z̄`, `π` algebraically independent);
+  this answers Bickford's Questions 1–2 (arXiv:2606.01668, §14) under Schanuel's conjecture.
 
 Every theorem carries `hS : SchanuelConjecture` as a hypothesis. Written by Claude (Anthropic). -/
 
@@ -283,5 +286,99 @@ theorem periodicPoints_pi_algebraicIndependent (hS : SchanuelConjecture) :
   convert this using 1
   funext i
   rcases i with ⟨_ | p, hp⟩ <;> rfl
+
+/-- A fixed point of `exp` has imaginary part outside `πℤ` (in particular, it is not real). -/
+private theorem fixedPoint_im_ne_int_mul_pi {z : ℂ} (hz : exp z = z) (k : ℤ) :
+    z.im ≠ k * Real.pi := by
+  intro h
+  have h1 := congrArg Complex.re hz
+  have h2 := congrArg Complex.im hz
+  rw [Complex.exp_re] at h1
+  rw [Complex.exp_im, h, Real.sin_int_mul_pi, mul_zero] at h2
+  rw [h, ← h2, Real.cos_zero, mul_one] at h1
+  linarith [Real.add_one_le_exp z.re]
+
+/-- A fixed point of `exp` is not purely imaginary. -/
+private theorem fixedPoint_re_ne_zero {z : ℂ} (hz : exp z = z) : z.re ≠ 0 := by
+  intro h
+  have h1 := congrArg Complex.re hz
+  have h2 := congrArg Complex.im hz
+  rw [Complex.exp_re, h, Real.exp_zero, one_mul] at h1
+  rw [Complex.exp_im, h, Real.exp_zero, one_mul] at h2
+  have hsq := Real.sin_sq_add_cos_sq z.im
+  rw [h1, h2] at hsq
+  have hcos : 0 < Real.cos 1 :=
+    Real.cos_pos_of_mem_Ioo ⟨by linarith [Real.pi_gt_three], by linarith [Real.pi_gt_three]⟩
+  have : (z.im - 1) * (z.im + 1) = 0 := by nlinarith
+  rcases mul_eq_zero.mp this with h3 | h3
+  · rw [show z.im = 1 by linarith] at h1; linarith
+  · rw [show z.im = -1 by linarith, Real.cos_neg] at h1; linarith
+
+/-- For a fixed point `z` of `exp`, `π` is transcendental over `ℚ[z, z̄]`. -/
+private theorem fixedPoint_pi_transcendental (hS : SchanuelConjecture) {z : ℂ} (hz : exp z = z) :
+    Transcendental (Algebra.adjoin ℚ (range ![z, (starRingEnd ℂ) z])) (Real.pi : ℂ) := by
+  have key : ∀ k : ℤ, z - (starRingEnd ℂ) z ≠ k * (2 * Real.pi * I) := by
+    intro k hk
+    have := congrArg Complex.im hk
+    simp at this
+    exact fixedPoint_im_ne_int_mul_pi hz k (by linarith)
+  have h := invariant_algebraicIndependent hS ![z, (starRingEnd ℂ) z] ?_ id ?_
+  · exact (AlgebraicIndependent.option_iff.mp h).2
+  · rintro i j ⟨k, hk⟩
+    fin_cases i <;> fin_cases j
+    · rfl
+    · exact absurd hk (key k)
+    · refine absurd ?_ (key (-k))
+      have hk' : (starRingEnd ℂ) z - z = k * (2 * Real.pi * I) := hk
+      push_cast; rw [neg_mul, ← hk']; ring
+    · rfl
+  · intro i
+    refine ⟨0, ?_⟩
+    fin_cases i
+    · simpa using hz
+    · simp [hz]
+
+/-- If `π = a · b⁻¹` with `a`, `b` algebraic over `ℚ[z, z̄]`, contradiction. -/
+private theorem fixedPoint_pi_ne_div (hS : SchanuelConjecture) {z : ℂ} (hz : exp z = z) {a b : ℂ}
+    (ha : IsAlgebraic (Algebra.adjoin ℚ (range ![z, (starRingEnd ℂ) z])) a)
+    (hb : IsAlgebraic (Algebra.adjoin ℚ (range ![z, (starRingEnd ℂ) z])) b) :
+    (Real.pi : ℂ) ≠ a * b⁻¹ := by
+  intro h
+  exact fixedPoint_pi_transcendental hS hz (h ▸ ha.mul hb.inv)
+
+/-- **Fixed points of `exp`: `Im z / π` is transcendental.** For every `z` with `exp z = z` (e.g. Bickford's `ϱ`, the
+fixed point in the strip `0 < Im z < π`, arXiv:2606.01668, §14, Question 2), under Schanuel's conjecture. -/
+theorem fixedPoint_im_div_pi_transcendental (hS : SchanuelConjecture) {z : ℂ} (hz : exp z = z) :
+    Transcendental ℚ (z.im / Real.pi) := by
+  intro hq
+  have hy : z.im ≠ 0 := by simpa using fixedPoint_im_ne_int_mul_pi hz 0
+  have hpi : (Real.pi : ℂ) ≠ 0 := Complex.ofReal_ne_zero.mpr Real.pi_ne_zero
+  have hqC : IsAlgebraic ℚ ((z.im / Real.pi : ℝ) : ℂ) := hq.algebraMap
+  refine fixedPoint_pi_ne_div hS hz (a := z - (starRingEnd ℂ) z)
+    (b := 2 * ((z.im / Real.pi : ℝ) : ℂ) * I)
+    (Cycles.alg_of_mem_adjoin (Subalgebra.sub_mem _ (Algebra.subset_adjoin ⟨0, rfl⟩)
+      (Algebra.subset_adjoin ⟨1, rfl⟩)))
+    (IsAlgebraic.mul (IsAlgebraic.mul (Fork.alg_ofQ (by exact_mod_cast isAlgebraic_natCast (R := ℚ) (A := ℂ) 2)) (Fork.alg_ofQ hqC))
+      (Fork.alg_ofQ algI)) ?_
+  rw [Complex.sub_conj]
+  have hyC : (z.im : ℂ) ≠ 0 := Complex.ofReal_ne_zero.mpr hy
+  push_cast
+  field_simp
+
+/-- **Fixed points of `exp`: `Re z · π` is transcendental** (Bickford, §14, Question 1: `Re ϱ · π = 0.99944…` is not
+explained by any algebraic relation between `ϱ` and `π`), under Schanuel's conjecture. -/
+theorem fixedPoint_re_mul_pi_transcendental (hS : SchanuelConjecture) {z : ℂ} (hz : exp z = z) :
+    Transcendental ℚ (z.re * Real.pi) := by
+  intro hq
+  have hx : (z.re : ℂ) ≠ 0 := Complex.ofReal_ne_zero.mpr (fixedPoint_re_ne_zero hz)
+  have hqC : IsAlgebraic ℚ ((z.re * Real.pi : ℝ) : ℂ) := hq.algebraMap
+  refine fixedPoint_pi_ne_div hS hz (a := 2 * ((z.re * Real.pi : ℝ) : ℂ))
+    (b := z + (starRingEnd ℂ) z)
+    (IsAlgebraic.mul (Fork.alg_ofQ (by exact_mod_cast isAlgebraic_natCast (R := ℚ) (A := ℂ) 2)) (Fork.alg_ofQ hqC))
+    (Cycles.alg_of_mem_adjoin (Subalgebra.add_mem _ (Algebra.subset_adjoin ⟨0, rfl⟩)
+      (Algebra.subset_adjoin ⟨1, rfl⟩))) ?_
+  rw [Complex.add_conj]
+  push_cast
+  field_simp
 
 end Diaz.Consequences.ModTwoPiI
