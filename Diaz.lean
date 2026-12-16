@@ -29,5 +29,6 @@ public import Diaz.RoyUnconditional
 public import Diaz.FourExponentialsSingular
 public import Diaz.SchanuelConsequences
 public import Diaz.ExpDynamics
+public import Diaz.ExpDynamicsMod
 
 public section
