@@ -629,12 +629,12 @@ theorem sin_cycles_pi_algebraicIndependent (hS : SchanuelConjecture) {ι : Type*
       (one_mem _) one_ne_zero ?_)
     linear_combination (e ^ 2 - 1 + 2 * I * x * e) * h' + 4 * x ^ 2 * e ^ 2 * I_sq
 
-/-- **Mixed cycles of `sin` and `cos`, with `π`.** For a finite union of cycles of `sin` avoiding `0` and a finite
-union of cycles of `cos`, any `±`-free subfamily of the `sin` points together with all the `cos` points and `π` is
+/-- **Mixed cycles of `sin` and `cos`, with `π`.** For a finite union of cycles of `sin` and a finite union of
+cycles of `cos`, any `±`-free subfamily of the `sin` points together with all the `cos` points and `π` is
 algebraically independent over `ℚ`. -/
 theorem sin_cos_cycles_pi_algebraicIndependent (hS : SchanuelConjecture) {ι₁ ι₂ : Type*} [Fintype ι₁]
     [Fintype ι₂] (z₁ : ι₁ → ℂ) (hinj₁ : Function.Injective z₁) (σ₁ : ι₁ ≃ ι₁)
-    (hcyc₁ : ∀ i, sin (z₁ i) = z₁ (σ₁ i)) (h0 : ∀ i, z₁ i ≠ 0)
+    (hcyc₁ : ∀ i, sin (z₁ i) = z₁ (σ₁ i))
     (z₂ : ι₂ → ℂ) (hinj₂ : Function.Injective z₂) (σ₂ : ι₂ ≃ ι₂) (hcyc₂ : ∀ i, cos (z₂ i) = z₂ (σ₂ i))
     {κ : Type*} (p : κ → ι₁) (hp : Function.Injective p) (hpm : ∀ j j', z₁ (p j) + z₁ (p j') ≠ 0) :
     AlgebraicIndependent ℚ (withPi (Sum.elim (z₁ ∘ p) z₂)) := by
@@ -740,7 +740,7 @@ theorem sin_cos_cycles_disjoint (hS : SchanuelConjecture) {ι₁ ι₂ : Type*} 
     (z₂ : ι₂ → ℂ) (hinj₂ : Function.Injective z₂) (σ₂ : ι₂ ≃ ι₂) (hcyc₂ : ∀ i, cos (z₂ i) = z₂ (σ₂ i))
     (i : ι₁) (j : ι₂) : z₂ j ≠ z₁ i ∧ z₂ j ≠ -z₁ i := by
   classical
-  have h := (sin_cos_cycles_pi_algebraicIndependent hS z₁ hinj₁ σ₁ hcyc₁ h0 z₂ hinj₂ σ₂ hcyc₂
+  have h := (sin_cos_cycles_pi_algebraicIndependent hS z₁ hinj₁ σ₁ hcyc₁ z₂ hinj₂ σ₂ hcyc₂
     (fun _ : Unit => i) (fun _ _ _ => rfl) (fun _ _ h => h0 i (by linear_combination h / 2))).linearIndependent
   constructor
   · intro he
