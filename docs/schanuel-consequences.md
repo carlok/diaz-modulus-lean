@@ -53,10 +53,10 @@ In [`Diaz/SchanuelConsequences.lean`](../Diaz/SchanuelConsequences.lean) and
 | Theorem | Statement (under Schanuel) | In the literature |
 |---|---|---|
 | `tower_algebraicIndependent`, `e_tower` | for algebraic x ≠ 0, the numbers e^x, e^{e^x}, e^{e^{e^x}}, … are algebraically independent; at x = 1, e, e^e, e^{e^e}, … | stated for every algebraic x ≠ 0: Gel'fond 1934, quoted as a consequence of Schanuel in W04 §3.1 (second (⋆)) and W08 Question 5.4; x = 1 also in CDH Cor. 4 and MS §3 |
-| `orbit_trdeg`, `orbit_trdeg_infinite` | for any complex x whose orbit under exp has no ℚ-linear relation, the first n + 1 points have transcendence degree at least n, so the orbit has infinite transcendence degree | the general form was not found in the sources read; D'Aquino–Fornasiero–Terzo, [arXiv:1602.02016](https://arxiv.org/abs/1602.02016), use the same orbit notation |
-| `Fork.fork_algebraicIndependent` | the tree above an algebraic x ≠ 0 in which each node v has the two children e^v and e^{iv}: all nodes other than the root are algebraically independent | not seen in the sources read (not searched for separately) |
-| `Fork.forkG_algebraicIndependent` | the same with children e^{c_j v} for algebraic, ℚ-linearly independent c_1, …, c_k (the hypothesis cannot be weakened: c = (1, 2) fails) | not seen in the sources read (not searched for separately) |
-| `Cycles.cycles_algebraicIndependent` | the points of any finite union of cycles of exp are algebraically independent, with no hypothesis of linear independence | fixed points: Pellarin, [arXiv:1610.04048](https://arxiv.org/abs/1610.04048), p. 2, from Marker (J. Symbolic Logic 71, 2006), Th. 1.6; cycles of length ≥ 2: not found in the sources read |
+| `orbit_trdeg`, `orbit_trdeg_infinite` | for any complex x whose orbit under exp has no ℚ-linear relation, the first n + 1 points have transcendence degree at least n, so the orbit has infinite transcendence degree | x = 1 is the tower above; the general form was not found in the sources read; D'Aquino–Fornasiero–Terzo, [arXiv:1602.02016](https://arxiv.org/abs/1602.02016), use the same orbit notation |
+| `Fork.fork_algebraicIndependent` | the tree above an algebraic x ≠ 0 in which each node v has the two children e^v and e^{iv}: all nodes other than the root are algebraically independent | not found in the sources read. Gel'fond's 1934 statement (W04 §3.1) says there is "no nontrivial algebraic relation" between towers e^{β₁e^{β₂…}}; read literally that fails (e^{2v} = (e^v)²), and the tree results say which towers are independent |
+| `Fork.forkG_algebraicIndependent` | the same with children e^{c_j v} for algebraic, ℚ-linearly independent c_1, …, c_k (the hypothesis cannot be weakened: c = (1, 2) fails) | not found in the sources read |
+| `Cycles.cycles_algebraicIndependent` | the points of any finite union of cycles of exp are algebraically independent, with no hypothesis of linear independence | fixed points: Pellarin, [arXiv:1610.04048](https://arxiv.org/abs/1610.04048), p. 2, from Marker (J. Symbolic Logic 71, 2006), Th. 1.6; cycles of length ≥ 2: not found in the sources read; D'Aquino–Fornasiero–Terzo, Trans. AMS (2018), Th. 4.1, show under Schanuel that some 2- and 3-cycles have algebraically independent points |
 | `Cycles.fixedPoints_algebraicIndependent` | distinct fixed points of exp are algebraically independent | Pellarin, as above |
 | `cycle_algebraicIndependent`, `fixed_point_transcendental` | earlier, weaker forms (with a linear-independence hypothesis) | |
 
@@ -65,7 +65,9 @@ of cycles" be weakened to "closed under exp": for a fixed point z, the set {z, z
 closed under exp and satisfies z − 2(z + 2πi) + (z + 4πi) = 0.
 
 "Not found in the sources read" refers to two sweeps of papers, notes and slides on Schanuel's conjecture and on
-exponential fields, the second on 16 December 2026; it is not a claim that nobody has stated these before. Books
+exponential fields, the second on 16 December 2026; it is not a claim that nobody has stated these before. On the same day two blind referees, who did not see these
+notes, searched again for every item marked "not found" and found none of them stated (reports kept with the
+port's research notes). Books
 we could not open (Lang 1966, Ribenboim, DALAG, Marker 2006) are among the likeliest places to look.
 
 ## Sources
