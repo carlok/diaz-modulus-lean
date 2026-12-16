@@ -31,5 +31,6 @@ public import Diaz.SchanuelConsequences
 public import Diaz.ExpDynamics
 public import Diaz.ExpDynamicsMod
 public import Diaz.ExpIterEquation
+public import Diaz.SinCosCycles
 
 public section
