@@ -2,8 +2,9 @@
 
 Every theorem on this page takes Schanuel's conjecture as an explicit hypothesis,
 `hS : SchanuelConjecture` (stated in [`Diaz/Platform.lean`](../Diaz/Platform.lean)). None of them proves
-it, and none uses OpenAI's claimed proof of 12 December 2026: we are compiling that Lean development
-locally, and this page will say so when the compile has finished. Each theorem depends only on the
+it. On 16 December 2026 all 45 were restated without the hypothesis and proved from OpenAI's `schanuel`
+(openai/math `0a7d702`, ported to Lean v4.36) in [`SchanuelUnconditional.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/main/OAIDiazBridge/SchanuelUnconditional.lean); see
+[After Schanuel](after-schanuel.md). Each theorem depends only on the
 axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 All of these are routine once Schanuel is granted. Anthropic's Claude agents, through Claude Code, wrote

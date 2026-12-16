@@ -11,6 +11,11 @@
 > theorem. Ported to Lean v4.36, its 4,806 modules plug into our `diaz_of_sfe`, and Diaz's conjecture follows with the
 > same three axioms. See [After four exponentials](docs/after-four-exponentials.md) and
 > [openai-math-v436-four-exp](https://github.com/carlok/openai-math-v436-four-exp).
+>
+> **16 December 2026: the Schanuel consequences, without the hypothesis.** The rest of OpenAI's tree, all 5,984
+> modules, now builds on v4.36 too. The 45 theorems here that assumed Schanuel's conjecture (e and π algebraically
+> independent, e + π transcendental, and the rest) are proved from OpenAI's `schanuel` in
+> [`SchanuelUnconditional.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/main/OAIDiazBridge/SchanuelUnconditional.lean), with the same three axioms.
 
 This library proves classical theorems of transcendental number theory in Lean 4 with Mathlib, and
 applies them to one problem, open until December 2026: Diaz's conjecture that a non-zero logarithm of an

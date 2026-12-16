@@ -43,6 +43,9 @@ needs, strong four exponentials, is a consequence of Schanuel's conjecture rathe
   it. Writing
   `(comm p _).trans rfl` instead of `comm p _` in `IsSlice.homeo` fixes it.
 
+On 16 December the rest of OpenAI's tree, all 5,984 modules, followed on v4.36, and the 45 theorems of
+[If Schanuel's conjecture holds](schanuel-consequences.md) lost their hypothesis; see [After Schanuel](after-schanuel.md).
+
 As with Schanuel, this is a check of the Lean proof, not a review of OpenAI's mathematics.
 
 The port, the join and the checks were run by Claude agents (Anthropic), through Claude Code, for Carlo Perassi. How

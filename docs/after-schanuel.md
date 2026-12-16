@@ -48,7 +48,9 @@ The scripts, full logs, memory curves and hashes are public in
 
 Every result below is in [`Diaz/SchanuelConsequences.lean`](../Diaz/SchanuelConsequences.lean) or
 [`Diaz/ExpDynamics.lean`](../Diaz/ExpDynamics.lean), with Schanuel's conjecture as an explicit hypothesis. With
-OpenAI's theorem that hypothesis is discharged. The full list, with the literature found for each item, is on
+OpenAI's theorem that hypothesis is discharged, and since 16 December 2026 the discharge is itself a Lean file:
+[`SchanuelUnconditional.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/main/OAIDiazBridge/SchanuelUnconditional.lean) states all 45 without the hypothesis and proves them from OpenAI's
+`schanuel`, ported with the rest of their tree to Lean v4.36. Every one prints the three standard axioms. The full list, with the literature found for each item, is on
 [If Schanuel's conjecture holds](schanuel-consequences.md). In the third column, "paper" and "Lean" say where
 OpenAI states the result; a dash means we did not find it in their twelve papers or their Lean statements.
 
