@@ -106,11 +106,13 @@ theorem mem_mapDomainFixed_iff {x : R[K]} :
   -- `simp?`/`says` is not used here: CI verifies the recorded `simp only` list, and this
   -- Mathlib revision unfolds the structure differently from the one the list was recorded on.
   simp [MulAction.mem_orbit_iff, mapDomainFixed]
-  refine ⟨fun h i j f hi => ?_, fun h f => ?_⟩
-  · simp [← hi, ← congr($(h f).coeff (f j))]
+  refine ⟨fun h j f => ?_, fun h f => ?_⟩
+  · simp [← congr($(h f).coeff (f j))]
   · ext i
     rw [AddMonoidAlgebra.coeff_domCongr]
-    exact (h i (f.symm i) f (by simp)).symm
+    have := (h (f.symm i) f).symm
+    simp only [AlgEquiv.apply_symm_apply] at this
+    exact this
 
 variable (F R K) in
 /-- The equivalence between `mapDomainFixed F R K` and the `f : R[X]` with
@@ -211,7 +213,7 @@ theorem toFinsupp_single (x : ConjRootClass F K) (a : R) :
   simp only [single]
   rw [Finsupp.single_apply, Finsupp.indicator_apply, dite_eq_ite]
   congr 1
-  rw [Set.mem_toFinset, ConjRootClass.mem_carrier, eq_comm (a := x)]
+  rw [Set.mem_toFinset, ConjRootClass.mem_carrier]
 
 theorem toFinsupp_sum_single (x : mapDomainFixed F R K) :
     (toFinsupp x).sum (mapDomainFixed.single (F := F) (K := K)) = x := by
@@ -722,12 +724,12 @@ theorem transcendental_exp {a : ℂ} (a0 : a ≠ 0) (ha : IsAlgebraic ℤ a) :
   · simp
 
 theorem transcendental_e : Transcendental ℤ (exp 1) :=
-  transcendental_exp one_ne_zero isAlgebraic_one
+  _root_.transcendental_exp one_ne_zero isAlgebraic_one
 
 theorem transcendental_log {u : ℂ} (hu0 : Complex.log u ≠ 0) (hu : IsAlgebraic ℤ u) :
     Transcendental ℤ (Complex.log u) := by
   intro h
-  have := transcendental_exp hu0 h
+  have := _root_.transcendental_exp hu0 h
   rw [Complex.exp_log (by aesop)] at this
   contradiction
 

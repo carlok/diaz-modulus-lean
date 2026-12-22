@@ -153,7 +153,7 @@ theorem torus_coeff_poly {K A₀ A₁ : Type*} [Field K] [Fintype A₀] [Fintype
     · simpa using this
     · intro l _ hl
       rw [MvPolynomial.coeff_smul, MvPolynomial.coeff_monomial,
-        ite_eq_right fun h => hl (expo_injective D₀ D₁ h), smul_zero]
+        ite_eq_right fun h => hl (expo_injective D₀ D₁ h.symm), smul_zero]
     · intro h; exact absurd (Finset.mem_univ l₀) h
   · -- evaluation
     intro x y

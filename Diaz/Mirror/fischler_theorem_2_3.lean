@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `DiazModulus.fischler_theorem_2_3`.
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.fischler_theorem_2_3__295cda53.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 module
 
@@ -34,7 +37,7 @@ theorem rank_one_factor {d l : ℕ} (M : Matrix (Fin d) (Fin l) ℂ) (hrank : M.
   have hcol : ∀ j, (fun i => M i j) ∈ LinearMap.range M.mulVecLin := fun j =>
     LinearMap.mem_range.2 ⟨Pi.single j 1, by
       rw [Matrix.mulVecLin_apply, Matrix.mulVec_single_one]; rfl⟩
-  rw [Matrix.rank, finrank_eq_one_iff'] at hrank
+  rw [← Matrix.finrank_range_mulVecLin, finrank_eq_one_iff'] at hrank
   obtain ⟨w, -, hw⟩ := hrank
   choose c hc using fun j => hw ⟨_, hcol j⟩
   refine ⟨w, c, fun i j => ?_⟩

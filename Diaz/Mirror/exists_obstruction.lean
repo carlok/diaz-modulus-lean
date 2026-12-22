@@ -172,7 +172,7 @@ theorem exists_obstruction {A₀ A₁ B₁ : Type*} [Fintype A₀] [Fintype A₁
           exact hγ' v hv P hP𝔭
         have h2 := eval_torusIdeal γ hgJ
         rwa [map_sub, h1, zero_sub, neg_eq_zero] at h2
-    rw [hg0, sub_zero, ← heJ, Ideal.mem_map_of_equiv] at hgJ
+    rw [hg0, sub_zero, ← heJ, Ideal.mem_map_iff_of_surjective (RingHomClass.toRingHom e) e.surjective] at hgJ
     obtain ⟨x, hx, hxe⟩ := hgJ
     exact hP0 (e.injective hxe ▸ hx)
   refine ⟨r, 𝔭, Γ, H, J, ℓ, ψ, _, L, hcop, hHsec, fun φ h1 h2 => hJΦ φ h2 h1, hV, hL, hΓstd, hVH, hLJ, hprop,

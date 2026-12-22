@@ -47,7 +47,7 @@ theorem exists_ne_zero_mulVec_eq_zero_of_minors {K ρ γ : Type*} [Field K] [Fin
     by_contra hne
     exact hcon c hne hc
   have hrank : M.rank = Fintype.card γ := by
-    rw [Matrix.rank, LinearMap.finrank_range_of_inj hinj, Module.finrank_fintype_fun_eq_card]
+    rw [← Matrix.finrank_range_mulVecLin, LinearMap.finrank_range_of_inj hinj, Module.finrank_fintype_fun_eq_card]
   rw [Matrix.rank_eq_finrank_span_row] at hrank
   obtain ⟨κ, a, ha, hspan, hli⟩ := exists_linearIndependent' K M.row
   have : Finite κ := Finite.of_injective a ha

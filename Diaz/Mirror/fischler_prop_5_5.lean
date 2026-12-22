@@ -159,7 +159,7 @@ theorem fischler_prop_5_5 {n : ℕ} (M : Matrix (Fin n) (Fin n) ℂ) (hM : ∀ i
         · exact Qbar.zero_mem) _ _
   have hrank : A.rank + c ≤ N := by
     have h1 : A.rank = Module.finrank ℂ (LinearMap.range L) := by
-      rw [Matrix.rank, ← Matrix.toLin'_apply', Matrix.toLin'_toMatrix']
+      rw [← Matrix.finrank_range_mulVecLin, ← Matrix.toLin'_apply', Matrix.toLin'_toMatrix']
     have h2 : Module.finrank ℂ (LinearMap.range L) ≤ Module.finrank ℂ (LinearMap.range (adL M)) := by
       calc Module.finrank ℂ (LinearMap.range L)
           = Module.finrank ℂ ((LinearMap.range (adL M ∘ₗ unvecL n)).map (coordL _)) := by

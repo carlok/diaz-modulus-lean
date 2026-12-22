@@ -63,7 +63,7 @@ The documentation is in [`docs/`](docs/); it was split from this README on 18 No
 lake exe cache get && lake build Diaz
 ```
 
-Lean 4.36.0, Mathlib v4.36.0.
+Lean 4.37.1, Mathlib v4.37.1.
 
 ## Where everything is
 

@@ -168,7 +168,7 @@ theorem linearIndependent_on_subgroup {A₀ A₁ : Type*} [Fintype A₀] [Fintyp
   · intro m' hm' hne'
     rw [ite_eq_right]
     intro hx
-    exact hne' (eq_of_reduced (hred m' (Finset.mem_filter.mp hm').1) (hred m hm) hx
+    exact hne' (eq_of_reduced (hred m' (Finset.mem_filter.mp hm').1) (hred m hm) hx.symm
       (Finset.mem_filter.mp hm').2)
   · intro h; exact (h (Finset.mem_filter.mpr ⟨hm, rfl⟩)).elim
 

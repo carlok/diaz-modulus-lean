@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `DiazModulus.boxHilb_map_algEquiv`.
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.boxHilb_map_algEquiv__d4fbb033.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 module
 
@@ -35,8 +38,8 @@ theorem boxHilb_map_algEquiv {K S B : Type*} [Field K] [CommRing S] [Algebra K S
     (hσ : (F T).map σ.toLinearMap = F T) :
     boxHilb F (I.map σ) T = boxHilb F I T := by
   unfold boxHilb
-  let φ : (S ⧸ I) ≃ₐ[K] (S ⧸ I.map σ) := Ideal.quotientEquivAlg I (I.map σ) σ rfl
-  have hcomp : (Ideal.Quotient.mkₐ K (I.map σ)).toLinearMap ∘ₗ σ.toLinearMap =
+  let φ : (S ⧸ I) ≃ₐ[K] (S ⧸ I.map (σ : S →+* S)) := Ideal.quotientEquivAlg I (I.map (σ : S →+* S)) σ rfl
+  have hcomp : (Ideal.Quotient.mkₐ K (I.map (σ : S →+* S))).toLinearMap ∘ₗ σ.toLinearMap =
       φ.toLinearEquiv.toLinearMap ∘ₗ (Ideal.Quotient.mkₐ K I).toLinearMap := by
     ext x
     rfl

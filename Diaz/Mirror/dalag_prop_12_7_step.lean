@@ -73,7 +73,7 @@ theorem dalag_prop_12_7_step {k K : Type*} [Field k] [Field K] [Algebra k K] (E 
     rw [this]; exact hQ.map _
   -- 3–4. ranks
   have hMV : M.rank ≤ Module.finrank K ↥V := by
-    rw [Matrix.rank_eq_finrank_span_cols]
+    rw [← Matrix.finrank_span_range_col]
     exact Submodule.finrank_mono (Submodule.span_le.mpr (by rintro _ ⟨j, rfl⟩; exact hvV j))
   have hNM : N.rank = M.rank := by
     rw [hNdef, Matrix.rank_mul_eq_left_of_isUnit_det Q' (P' * M) hQ',

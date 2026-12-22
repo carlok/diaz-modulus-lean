@@ -40,7 +40,7 @@ open MvPolynomial
 theorem mapDomain_apply_eq_sum {σ ι : Type*} [Fintype σ] [DecidableEq ι] (β : σ → ι) (m : σ →₀ ℕ) (b : ι) :
     m.mapDomain β b = ∑ v, if β v = b then m v else 0 := by
   rw [Finsupp.mapDomain, Finsupp.sum_fintype _ _ (fun _ => Finsupp.single_zero _), Finsupp.finsetSum_apply]
-  simp [Finsupp.single_apply]
+  simp [Finsupp.single_apply, eq_comm]
 
 /-- (C1.1, T1) An exponent is bounded by its block degree. -/
 theorem le_boxHilb_torusVanishing_subgroup_le_mapDomain {σ ι : Type*} (β : σ → ι) (m : σ →₀ ℕ) (s : σ) :

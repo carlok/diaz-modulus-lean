@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `Transcendence.singular_matrix_subspace_annihilating_pai
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/Transcendence.singular_matrix_subspace_annihilating_pair__d72dec22.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 module
 
@@ -79,7 +82,7 @@ theorem mulVec_mem_range [Infinite F] {n : ℕ} (E : Submodule F (Matrix (Fin n)
   by_contra hu
   set W := LinearMap.range A₀.mulVecLin
   -- a basis `A₀ x₁, …, A₀ x_r` of the range of `A₀`
-  let b := Module.finBasisOfFinrankEq F W (rfl : Module.finrank F W = A₀.rank)
+  let b := Module.finBasisOfFinrankEq F W (A₀.finrank_range_mulVecLin : Module.finrank F W = A₀.rank)
   choose x hx using fun j => LinearMap.mem_range.1 (b j).2
   -- the vectors `B v, A₀ x₁, …, A₀ x_r` are independent, since `B v ∉ range A₀`
   let f : Fin (A₀.rank + 1) → Fin n → F := Fin.cons (B *ᵥ v) fun j => (b j : Fin n → F)
@@ -106,7 +109,8 @@ theorem mulVec_mem_range [Infinite F] {n : ℕ} (E : Submodule F (Matrix (Fin n)
       simp [f, g, hx j]
   have hle := Submodule.finrank_mono hspan
   rw [finrank_span_eq_card hli, Fintype.card_fin] at hle
-  exact absurd (hle.trans (hmax _ (E.add_mem hA₀ (E.smul_mem a hB)))) (Nat.not_succ_le_self _)
+  exact absurd (hle.trans ((Matrix.finrank_range_mulVecLin _).trans_le (hmax _ (E.add_mem hA₀ (E.smul_mem a hB)))))
+    (Nat.not_succ_le_self _)
 
 end RoyLemma
 

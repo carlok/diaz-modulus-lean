@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `DiazModulus.generic_indistinguishable_over_pi`.
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.generic_indistinguishable_over_pi__5f024a50.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 module
 
@@ -31,7 +34,7 @@ theorem countable_Qpi :
 theorem conj_eq_of_mem_Qpi {x : ℂ}
     (hx : x ∈ IntermediateField.adjoin ℚ ({((Real.pi : ℝ) : ℂ)} : Set ℂ)) : conj x = x := by
   have hx' : x ∈ Subfield.closure
-      (Set.range (algebraMap ℚ ℂ) ∪ ({((Real.pi : ℝ) : ℂ)} : Set ℂ)) := hx
+      (Set.range (algebraMap ℚ ℂ) ∪ ({((Real.pi : ℝ) : ℂ)} : Set ℂ)) := by rw [← IntermediateField.adjoin_toSubfield]; exact hx
   have h : Set.EqOn (starRingEnd ℂ) (RingHom.id ℂ)
       (Set.range (algebraMap ℚ ℂ) ∪ ({((Real.pi : ℝ) : ℂ)} : Set ℂ)) := by
     rintro y (⟨q, rfl⟩ | hy)

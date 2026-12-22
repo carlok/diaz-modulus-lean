@@ -626,7 +626,7 @@ theorem diaz_numbers (hS : SchanuelConjecture) {t : ℝ} (ht : t ≠ 0) (he : Is
   simp only [Matrix.cons_val] at h1 h2
   refine ⟨?_, ?_, ?_⟩
   · have e : I * (t : ℂ) ^ 2 / (Real.pi : ℂ) = -((t : ℂ) ^ 2 / ((Real.pi : ℂ) * I)) := by
-      field_simp; rw [show I ^ 2 = -1 from I_sq]; ring
+      field_simp; rw [show I ^ 2 = -1 from I_sq]
     rw [e]; exact transcendental_exp_neg h1
   · have e : (Real.pi : ℂ) ^ 2 / (t : ℂ) = -(((Real.pi : ℂ) * I) ^ 2 / (t : ℂ)) := by
       rw [mul_pow, I_sq]; ring

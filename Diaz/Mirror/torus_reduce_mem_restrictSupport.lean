@@ -63,7 +63,7 @@ theorem red_add_pair (m : A₀ ⊕ (A₁ × Bool) →₀ ℕ) (i : A₁) :
   · by_cases hj : j = i
     · subst hj
       cases b <;> simp [red_apply, partner, Finsupp.single_apply]
-    · simp [red_apply, partner, Finsupp.single_apply, Ne.symm hj]
+    · simp [red_apply, partner, Finsupp.single_apply, hj]
 
 theorem red_mem (m : A₀ ⊕ (A₁ × Bool) →₀ ℕ) : torus_reduce_mem_restrictSupport_red m ∈ torusReduced A₀ A₁ := by
   intro i

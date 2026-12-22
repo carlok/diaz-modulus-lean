@@ -45,18 +45,18 @@ theorem map_le_ker {A₀ A₁ : Type*} {S : Set (TorusGroup ℂ A₀ A₁)}
   intro f hf
   have := h𝔞 hf
   simp only [torusVanishing, Submodule.mem_iInf, RingHom.mem_ker] at this
-  simp only [Ideal.mem_comap, RingHom.mem_ker, eval_torusTransl]
+  simp only [Ideal.mem_comap, RingHom.coe_coe, RingHom.mem_ker, RingHom.coe_coe, eval_torusTransl]
   exact this _ hz
 
 /-- Equal pulled-back primes differ by an element of the stabiliser. -/
 theorem mem_torusStab_of_comap_eq {A₀ A₁ : Type*} (𝔭 : Ideal (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ))
-    (z z' : TorusGroup ℂ A₀ A₁) (h : 𝔭.comap (torusTransl z') = 𝔭.comap (torusTransl z)) :
+    (z z' : TorusGroup ℂ A₀ A₁) (h : 𝔭.comap (RingHomClass.toRingHom (torusTransl z')) = 𝔭.comap (RingHomClass.toRingHom (torusTransl z))) :
     z * z'⁻¹ ∈ torusStab 𝔭 := by
   intro v hv f hf
-  have h1 : torusTransl z'⁻¹ f ∈ 𝔭.comap (torusTransl z') := by
-    rw [Ideal.mem_comap, (torusTransl_algEquiv z').2.1, mul_inv_cancel, (torusTransl_algEquiv z').2.2]
+  have h1 : torusTransl z'⁻¹ f ∈ 𝔭.comap (RingHomClass.toRingHom (torusTransl z')) := by
+    rw [Ideal.mem_comap, RingHom.coe_coe, (torusTransl_algEquiv z').2.1, mul_inv_cancel, (torusTransl_algEquiv z').2.2]
     exact hf
-  rw [h, Ideal.mem_comap] at h1
+  rw [h, Ideal.mem_comap, RingHom.coe_coe] at h1
   have := hv _ h1
   rwa [eval_torusTransl, eval_torusTransl, mul_assoc] at this
 
@@ -68,20 +68,20 @@ theorem le_comap_of_mem_torusZero {A₀ A₁ B₁ : Type*} [Fintype A₀] [Finty
     (hz : z ∈ torusZero (torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a m n (torusZero 𝔭) :
       Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)))) :
     torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a m n {1} :
-      Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)) ≤ 𝔭.comap (torusTransl z) := by
+      Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)) ≤ 𝔭.comap (RingHomClass.toRingHom (torusTransl z)) := by
   obtain ⟨⟨e, he, -, hJ, -, -⟩, -, -⟩ := torusTransl_algEquiv z
   have hrad : torusVanishing (torusZero 𝔭) = 𝔭 := by
     rw [(torusVanishing_torusZero 𝔭 hJ𝔭).1, h𝔭.radical]
   refine sup_le ?_ ?_
   · intro f hf
-    rw [Ideal.mem_comap, ← he]
-    exact hJ𝔭 (hJ ▸ Ideal.mem_map_of_mem e hf)
-  · have hle : obstructionSpan P W u a m n {1} ≤ (𝔭.comap (torusTransl z)).restrictScalars ℂ := by
+    rw [Ideal.mem_comap, RingHom.coe_coe, ← he]
+    exact hJ𝔭 (hJ ▸ Ideal.mem_map_of_mem (RingHomClass.toRingHom e) hf)
+  · have hle : obstructionSpan P W u a m n {1} ≤ (𝔭.comap (RingHomClass.toRingHom (torusTransl z))).restrictScalars ℂ := by
       refine Submodule.span_le.mpr ?_
       rintro _ ⟨s, hs, v, hv, l, hl, hW, rfl⟩
       rw [Set.mem_singleton_iff] at hv
       subst hv
-      simp only [SetLike.mem_coe, Submodule.restrictScalars_mem, Ideal.mem_comap]
+      simp only [SetLike.mem_coe, Submodule.restrictScalars_mem, Ideal.mem_comap, RingHom.coe_coe]
       rw [← hrad]
       simp only [torusVanishing, Submodule.mem_iInf, RingHom.mem_ker]
       intro y hy
@@ -102,11 +102,11 @@ open C13_Z3 in
 theorem exists_le_translate_of_le_torusVanishing {A₀ A₁ B₁ : Type*} [Fintype A₀] [Fintype A₁] [Fintype B₁] (P : MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ) (W : Submodule ℂ ((A₀ → ℂ) × (A₁ → ℂ)))
     (u : B₁ → A₀ → ℂ) (a : B₁ → A₁ → ℂˣ) (M₀ M₁ r : ℕ) (𝔭 : Ideal (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)) (h𝔭 : 𝔭.IsPrime)
     (hJ𝔭 : torusIdeal ℂ A₀ A₁ ≤ 𝔭)
-    (hc : ∀ z : TorusGroup ℂ A₀ A₁, torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a (r * M₁) (r * M₀) {1} : Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)) ≤ 𝔭.comap (torusTransl z) →
-        𝔭.comap (torusTransl z) ∈ (torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a (r * M₁) (r * M₀) {1} : Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ))).minimalPrimes)
+    (hc : ∀ z : TorusGroup ℂ A₀ A₁, torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a (r * M₁) (r * M₀) {1} : Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)) ≤ 𝔭.comap (RingHomClass.toRingHom (torusTransl z)) →
+        𝔭.comap (RingHomClass.toRingHom (torusTransl z)) ∈ (torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a (r * M₁) (r * M₀) {1} : Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ))).minimalPrimes)
     (𝔞 : Ideal (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)) (h𝔞 : 𝔞 ≤ torusVanishing (torusStab 𝔭)) (𝔮 : Ideal (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)) (h𝔮 : 𝔮.IsPrime)
     (hA𝔮 : torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a (r * M₁) (r * M₀) (torusZero 𝔭) : Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)) ≤ 𝔮) :
-    ∃ g : TorusGroup ℂ A₀ A₁, 𝔞 ≤ 𝔮.comap (torusTransl g) := by
+    ∃ g : TorusGroup ℂ A₀ A₁, 𝔞 ≤ 𝔮.comap (RingHomClass.toRingHom (torusTransl g)) := by
   classical
   set I := torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a (r * M₁) (r * M₀) {1} :
     Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)) with hI
@@ -114,7 +114,7 @@ theorem exists_le_translate_of_le_torusVanishing {A₀ A₁ B₁ : Type*} [Finty
     Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)) with hA
   have hfin := Ideal.finite_minimalPrimes_of_isNoetherianRing _ I
   let reach : Ideal (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ) → Prop := fun Q =>
-    ∃ z ∈ torusZero A, 𝔭.comap (torusTransl z) = Q
+    ∃ z ∈ torusZero A, 𝔭.comap (RingHomClass.toRingHom (torusTransl z)) = Q
   let wit : Ideal (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ) → TorusGroup ℂ A₀ A₁ := fun Q =>
     if h : reach Q then h.choose else 1
   let s := hfin.toFinset.filter reach
@@ -124,12 +124,12 @@ theorem exists_le_translate_of_le_torusVanishing {A₀ A₁ B₁ : Type*} [Finty
     intro x hx
     simp only [torusVanishing, Submodule.mem_iInf, RingHom.mem_ker]
     intro z hz
-    have hQ : 𝔭.comap (torusTransl z) ∈ I.minimalPrimes :=
+    have hQ : 𝔭.comap (RingHomClass.toRingHom (torusTransl z)) ∈ I.minimalPrimes :=
       hc z (le_comap_of_mem_torusZero P W u a _ _ 𝔭 h𝔭 hJ𝔭 z hz)
-    have hex : reach (𝔭.comap (torusTransl z)) := ⟨z, hz, rfl⟩
-    have hmem : 𝔭.comap (torusTransl z) ∈ s := Finset.mem_filter.mpr ⟨hfin.mem_toFinset.mpr hQ, hex⟩
+    have hex : reach (𝔭.comap (RingHomClass.toRingHom (torusTransl z))) := ⟨z, hz, rfl⟩
+    have hmem : 𝔭.comap (RingHomClass.toRingHom (torusTransl z)) ∈ s := Finset.mem_filter.mpr ⟨hfin.mem_toFinset.mpr hQ, hex⟩
     have hx' := Finset.inf_le (f := f) hmem hx
-    have hw : 𝔭.comap (torusTransl (wit (𝔭.comap (torusTransl z)))) = 𝔭.comap (torusTransl z) := by
+    have hw : 𝔭.comap (RingHomClass.toRingHom (torusTransl (wit (𝔭.comap (torusTransl z))))) = 𝔭.comap (RingHomClass.toRingHom (torusTransl z)) := by
       simp only [wit, dite_eq_left hex]
       exact hex.choose_spec.2
     exact map_le_ker h𝔞 _ z (mem_torusStab_of_comap_eq 𝔭 z _ hw) hx'

@@ -108,14 +108,14 @@ private theorem pm_comb {B κ : Type*} [Fintype κ] (A : κ → B → ℤ) (ε :
   rw [Finset.sum_eq_single j0] at this
   · by_cases hz : -A j0 = A j0
     · obtain ⟨-, hε⟩ := h2 j0 j0 hz.symm
-      rw [ite_eq_left rfl, ite_eq_left hz, hε] at this
+      rw [ite_eq_left rfl, ite_eq_left hz.symm, hε] at this
       simp only [smul_eq_mul, mul_one] at this
       simp only [Pi.zero_apply]
       linarith
-    · rw [ite_eq_left rfl, ite_eq_right hz] at this
+    · rw [ite_eq_left rfl, ite_eq_right fun h => hz h.symm] at this
       simpa using this
   · intro j _ hj
-    rw [ite_eq_right (fun e => hj (h1 _ _ e)), ite_eq_right (fun e => hj (h2 j0 j e.symm).1.symm)]
+    rw [ite_eq_right (fun e => hj (h1 _ _ e.symm)), ite_eq_right (fun e => hj (h2 j0 j e).1.symm)]
     simp
   · simp
 

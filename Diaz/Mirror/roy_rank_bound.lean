@@ -271,7 +271,7 @@ theorem roy_rank_bound {d l : ℕ} (M : Matrix (Fin d) (Fin l) ℂ) (hM : ∀ i 
     simp only [LinearEquiv.coe_coe, LinearEquiv.trans_apply, LinearEquiv.funCongrLeft_apply,
       LinearMap.funLeft_apply]
     exact (hgS _).mp (hKCS _ hmem) _ (by rw [rot_lt d _ hs.le i hi]; omega)
-  · rw [Matrix.rank]
-    exact arith_final hs (Matrix.rank_le_height M) hl hA hB
+  · rw [← Matrix.finrank_range_mulVecLin]
+    exact arith_final hs ((Matrix.finrank_range_mulVecLin M).trans_le (Matrix.rank_le_height M)) hl hA hB
 
 end Diaz

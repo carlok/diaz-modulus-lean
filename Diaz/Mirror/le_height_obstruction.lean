@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `DiazModulus.le_height_obstruction`.
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.le_height_obstruction__df29e4e3.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 module
 
@@ -46,8 +49,8 @@ open C13_Z4 in
 theorem le_height_obstruction {A₀ A₁ B₁ : Type*} [Fintype A₀] [Fintype A₁] [Fintype B₁] (P : MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ) (W : Submodule ℂ ((A₀ → ℂ) × (A₁ → ℂ)))
     (u : B₁ → A₀ → ℂ) (a : B₁ → A₁ → ℂˣ) (M₀ M₁ r : ℕ) (𝔭 : Ideal (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)) (h𝔭 : 𝔭.IsPrime)
     (hJ𝔭 : torusIdeal ℂ A₀ A₁ ≤ 𝔭)
-    (hc : ∀ z : TorusGroup ℂ A₀ A₁, torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a (r * M₁) (r * M₀) {1} : Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)) ≤ 𝔭.comap (torusTransl z) →
-        𝔭.comap (torusTransl z) ∈ (torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a (r * M₁) (r * M₀) {1} : Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ))).minimalPrimes)
+    (hc : ∀ z : TorusGroup ℂ A₀ A₁, torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a (r * M₁) (r * M₀) {1} : Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)) ≤ 𝔭.comap (RingHomClass.toRingHom (torusTransl z)) →
+        𝔭.comap (RingHomClass.toRingHom (torusTransl z)) ∈ (torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a (r * M₁) (r * M₀) {1} : Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ))).minimalPrimes)
     (H : Finset A₀) (J : Finset A₁) (ℓ : A₀ → A₀ → ℂ) (ψ : A₁ → A₁ → ℤ)
     (hℓ : ∀ h ∉ H, ℓ h h = 1 ∧ ∀ h' ∉ H, h' ≠ h → ℓ h h' = 0) (hψ : ∀ i ∉ J, ψ i i ≠ 0 ∧ ∀ i' ∉ J, i' ≠ i → ψ i i' = 0)
     (h𝔞 : sectionIdeal ℓ ψ ≤ torusVanishing (torusStab 𝔭)) :
@@ -57,14 +60,14 @@ theorem le_height_obstruction {A₀ A₁ B₁ : Type*} [Fintype A₀] [Fintype A
   obtain ⟨g, hg⟩ := exists_le_translate_of_le_torusVanishing P W u a M₀ M₁ r 𝔭 h𝔭 hJ𝔭 hc
     (sectionIdeal ℓ ψ) h𝔞 p hp hAp
   obtain ⟨⟨e, he, -⟩, -⟩ := torusTransl_algEquiv g
-  have hqe : p.comap (torusTransl g) = p.comap e.toRingEquiv := by
+  have hqe : p.comap (RingHomClass.toRingHom (torusTransl g)) = p.comap (RingHomClass.toRingHom e.toRingEquiv) := by
     ext f
     simp [Ideal.mem_comap, he]
-  have hq : (p.comap (torusTransl g)).IsPrime := Ideal.comap_isPrime _ _
-  have hht : (p.comap (torusTransl g)).height = p.height := by
+  have hq : (p.comap (RingHomClass.toRingHom (torusTransl g))).IsPrime := Ideal.comap_isPrime _ _
+  have hht : (p.comap (RingHomClass.toRingHom (torusTransl g))).height = p.height := by
     rw [hqe]
     exact RingEquiv.height_comap _ _
-  have hdim : ringKrullDim (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ ⧸ p.comap (torusTransl g)) ≤
+  have hdim : ringKrullDim (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ ⧸ p.comap (RingHomClass.toRingHom (torusTransl g))) ≤
       ((H.card + J.card : ℕ) : WithBot ℕ∞) :=
     (ringKrullDim_le_of_surjective _ (Ideal.Quotient.factor_surjective hg)).trans
       (ringKrullDim_quotient_sectionIdeal_le H J ℓ ψ hℓ hψ)

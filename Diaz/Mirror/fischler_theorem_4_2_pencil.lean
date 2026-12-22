@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `DiazModulus.fischler_theorem_4_2_pencil`.
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.fischler_theorem_4_2_pencil__22e5e6aa.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 module
 
@@ -56,7 +59,7 @@ theorem finrank_add_rank_le {d l : ℕ} (M : Matrix (Fin d) (Fin l) ℂ)
   have h2 := Submodule.finrank_map_le M.mulVecLin S'
   have h3 := Submodule.finrank_add_le_finrank_add_finrank (S.map M.mulVecLin) (S'.map M.mulVecLin)
   have hl : Module.finrank ℂ (Fin l → ℂ) = l := Module.finrank_fin_fun ℂ
-  rw [Matrix.rank, hrange]
+  rw [← Matrix.finrank_range_mulVecLin, hrange]
   omega
 
 end RC10_Th42P

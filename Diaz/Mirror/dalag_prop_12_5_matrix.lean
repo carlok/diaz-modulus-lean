@@ -42,7 +42,10 @@ theorem exists_mulVec_eq_of_mulVec_eq_zero {k : Type*} [Field k] {s t : ℕ}
     ∃ y, N *ᵥ y = M *ᵥ v := by
   have key := dalag_prop_12_5_card
     (T.map (Matrix.toLin' : Matrix (Fin s) (Fin t) k ≃ₗ[k] _).toLinearMap)
-    (Matrix.toLin' N) ⟨N, hN, rfl⟩ (by rintro _ ⟨A, hA, rfl⟩; exact hmax A hA) hk
+    (Matrix.toLin' N) ⟨N, hN, rfl⟩
+    (by rintro _ ⟨A, hA, rfl⟩; rw [LinearEquiv.coe_coe, Matrix.toLin'_apply', Matrix.toLin'_apply', Matrix.finrank_range_mulVecLin,
+      Matrix.finrank_range_mulVecLin]; exact hmax A hA)
+    (by rw [Matrix.toLin'_apply', Matrix.finrank_range_mulVecLin]; exact hk)
     (Matrix.toLin' M) ⟨M, hM, rfl⟩
   obtain ⟨y, hy⟩ : M *ᵥ v ∈ LinearMap.range (Matrix.toLin' N) :=
     key ⟨v, LinearMap.mem_ker.2 (by simpa [Matrix.toLin'_apply] using hv), rfl⟩

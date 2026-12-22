@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `DiazModulus.torusTransl_algEquiv`.
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.torusTransl_algEquiv__6ac9077e.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 module
 
@@ -75,11 +78,11 @@ theorem torusTransl_algEquiv {K A₀ A₁ : Type*} [Field K] (g : TorusGroup K A
     rw [he, eval_torusTransl]
   refine ⟨e, he, hbox, hJ, fun S => ?_, fun 𝔟 => ?_⟩
   · ext f
-    rw [Ideal.mem_map_of_equiv]
+    rw [Ideal.mem_map_iff_of_surjective (RingHomClass.toRingHom e) e.surjective]
     simp only [torusVanishing, Ideal.mem_iInf, RingHom.mem_ker, Set.mem_ofPred_eq]
     constructor
     · rintro ⟨q, hq, rfl⟩ z hz
-      rw [hev]
+      rw [RingHom.coe_coe, hev]
       exact hq _ hz
     · intro hf
       refine ⟨e.symm f, fun s hs => ?_, e.apply_symm_apply f⟩
@@ -91,10 +94,10 @@ theorem torusTransl_algEquiv {K A₀ A₁ : Type*} [Field K] (g : TorusGroup K A
     constructor
     · intro hz f hf
       rw [← hev]
-      exact hz _ (Ideal.mem_map_of_mem e hf)
+      exact hz _ (Ideal.mem_map_of_mem (RingHomClass.toRingHom e) hf)
     · intro hz f hf
-      obtain ⟨q, hq, rfl⟩ := (Ideal.mem_map_of_equiv e f).1 hf
-      rw [hev]
+      obtain ⟨q, hq, rfl⟩ := (Ideal.mem_map_iff_of_surjective (RingHomClass.toRingHom e) e.surjective).1 hf
+      rw [RingHom.coe_coe, hev]
       exact hz q hq
 
 end Diaz

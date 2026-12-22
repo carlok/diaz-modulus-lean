@@ -92,7 +92,7 @@ theorem generic_no_homogeneous_relation (u : ℂ) (hu : u ≠ 0)
     rw [hQdef, MvPolynomial.coeff_sum, Finset.sum_eq_single m]
     · rw [MvPolynomial.coeff_monomial, ite_eq_left rfl]
     · intro n hn hnm
-      rw [MvPolynomial.coeff_monomial, ite_eq_right fun he => hnm (expo_inj (hdeg n hn) (hdeg m hmS) he)]
+      rw [MvPolynomial.coeff_monomial, ite_eq_right fun he => hnm (expo_inj (hdeg n hn) (hdeg m hmS) he.symm)]
     · intro h'
       exact absurd hmS h'
   rw [hQ0] at hc

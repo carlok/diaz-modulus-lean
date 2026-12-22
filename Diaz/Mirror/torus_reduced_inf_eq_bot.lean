@@ -71,7 +71,7 @@ theorem torus_reduced_inf_eq_bot_red_add_pair (m : A₀ ⊕ (A₁ × Bool) →�
   · by_cases hj : j = i
     · subst hj
       cases b <;> simp [torus_reduced_inf_eq_bot_red_apply, torus_reduced_inf_eq_bot_partner, Finsupp.single_apply]
-    · simp [torus_reduced_inf_eq_bot_red_apply, torus_reduced_inf_eq_bot_partner, Finsupp.single_apply, Ne.symm hj]
+    · simp [torus_reduced_inf_eq_bot_red_apply, torus_reduced_inf_eq_bot_partner, Finsupp.single_apply, hj]
 
 /-- The reduction map `monomial m c ↦ monomial (torus_reduced_inf_eq_bot_red m) c`. -/
 noncomputable def rho (K : Type*) [Field K] :

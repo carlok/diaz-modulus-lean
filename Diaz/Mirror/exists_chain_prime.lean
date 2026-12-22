@@ -78,8 +78,8 @@ theorem exists_chain_prime {A₀ A₁ B₁ : Type*} [Fintype A₀] [Fintype A₁
     ∃ r < (Fintype.card A₀ + Fintype.card A₁), ∃ 𝔭 : Ideal (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ), 𝔭.IsPrime ∧ torusIdeal ℂ A₀ A₁ ≤ 𝔭 ∧ P ∈ 𝔭 ∧
       (∀ s : B₁ → ℤ, (∀ b, |s b| ≤ (((r + 1) * M₁ : ℕ) : ℤ)) → ∀ l : List ((A₀ → ℂ) × (A₁ → ℂ)), l.length ≤ (r + 1) * M₀ →
         (∀ w ∈ l, w ∈ W) → torusTransl (hmePoint u a s) (torusDerivList l P) ∈ 𝔭) ∧
-      ∀ z : TorusGroup ℂ A₀ A₁, torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a (r * M₁) (r * M₀) {1} : Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)) ≤ 𝔭.comap (torusTransl z) →
-        𝔭.comap (torusTransl z) ∈ (torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a (r * M₁) (r * M₀) {1} : Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ))).minimalPrimes := by
+      ∀ z : TorusGroup ℂ A₀ A₁, torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a (r * M₁) (r * M₀) {1} : Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ)) ≤ 𝔭.comap (RingHomClass.toRingHom (torusTransl z)) →
+        𝔭.comap (RingHomClass.toRingHom (torusTransl z)) ∈ (torusIdeal ℂ A₀ A₁ ⊔ Ideal.span (obstructionSpan P W u a (r * M₁) (r * M₀) {1} : Set (MvPolynomial (A₀ ⊕ (A₁ × Bool)) ℂ))).minimalPrimes := by
   obtain ⟨hJeq, hJprime, hJht⟩ := torusVanishing_univ (A₀ := A₀) (A₁ := A₁)
   have hP0mem : P ∈ descI P W u a M₀ M₁ 0 := by
     have := exists_chain_prime_gen_mem P W u a M₀ M₁ 0 0 (by simp) [] (by simp) (by simp)
@@ -159,15 +159,15 @@ theorem exists_chain_prime {A₀ A₁ B₁ : Type*} [Fintype A₀] [Fintype A₁
     hI𝔭 (descI_mono P W u a M₀ M₁ (Nat.zero_le _) hP0mem),
     fun s hs l hl hW => hI𝔭 (exists_chain_prime_gen_mem P W u a M₀ M₁ (r + 1) s hs l hl hW), fun z hz => ?_⟩
   obtain ⟨⟨e, he, -⟩, -⟩ := torusTransl_algEquiv z
-  have hqe : 𝔭.comap (torusTransl z) = 𝔭.comap e.toRingEquiv := by
+  have hqe : 𝔭.comap (RingHomClass.toRingHom (torusTransl z)) = 𝔭.comap (RingHomClass.toRingHom e.toRingEquiv) := by
     ext f
     simp [Ideal.mem_comap, he]
-  have hQht : (𝔭.comap (torusTransl z)).height = n := by
+  have hQht : (𝔭.comap (RingHomClass.toRingHom (torusTransl z))).height = n := by
     rw [hqe, RingEquiv.height_comap e.toRingEquiv 𝔭, h𝔭ht]
-  have : (𝔭.comap (torusTransl z)).IsPrime := Ideal.comap_isPrime _ _
+  have : (𝔭.comap (RingHomClass.toRingHom (torusTransl z))).IsPrime := Ideal.comap_isPrime _ _
   obtain ⟨Q', hQ', hQ'Q⟩ := Ideal.exists_minimalPrimes_le hz
   have := hQ'.isPrime
-  have hQ'ht : (𝔭.comap (torusTransl z)).height ≤ Q'.height := by
+  have hQ'ht : (𝔭.comap (RingHomClass.toRingHom (torusTransl z))).height ≤ Q'.height := by
     rw [hQht, hn]
     exact hrle.trans (Ideal.height_mono hQ'.1.2)
   have : Q'.FiniteHeight := Ideal.finiteHeight_iff_lt.mpr

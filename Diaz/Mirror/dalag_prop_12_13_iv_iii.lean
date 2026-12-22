@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `DiazModulus.dalag_prop_12_13_iv_iii`.
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.dalag_prop_12_13_iv_iii__fd7f8920.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 module
 
@@ -158,7 +161,7 @@ theorem dalag_prop_12_13_iv_iii {k K : Type*} [Field k] [Field K] [Algebra k K] 
     Module.finrank_pos_iff_exists_ne_zero.mpr ⟨⟨v, hker⟩, fun h => hv0 (congrArg Subtype.val h)⟩
   have hrn := LinearMap.finrank_range_add_finrank_ker M.mulVecLin
   rw [Module.finrank_fin_fun] at hrn
-  have : M.rank = Module.finrank K (LinearMap.range M.mulVecLin) := rfl
+  have : M.rank = Module.finrank K (LinearMap.range M.mulVecLin) := (Matrix.finrank_range_mulVecLin M).symm
   omega
 
 end Diaz

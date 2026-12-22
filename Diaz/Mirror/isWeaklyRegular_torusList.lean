@@ -74,24 +74,24 @@ theorem isWeaklyRegular_torusList_key [DecidableEq A₁] (j : A₁) (s : Set A�
     have h2 : ¬ p (Sum.inr (i, false)) := by simpa [p] using hij
     exact ⟨X ⟨_, h1⟩ * X ⟨_, h2⟩ - 1, by simp [tg, map_sub, map_mul, eX_neg _ h1, eX_neg _ h2]⟩
   set I := Ideal.span (tg K A₀ '' s)
-  set J := I.map e
+  set J := I.map e.toRingHom
   set I₀ := J.comap (C : MvPolynomial {v // ¬ p v} K →+* _)
   have hJ : J = I₀.map C := by
     apply le_antisymm _ Ideal.map_comap_le
-    show Ideal.map e (Ideal.span _) ≤ _
+    show Ideal.map e.toRingHom (Ideal.span _) ≤ _
     rw [Ideal.map_span, Ideal.span_le]
     rintro _ ⟨_, ⟨i, hi, rfl⟩, rfl⟩
     obtain ⟨t, ht⟩ := hC i hi
-    rw [ht]
+    rw [RingEquiv.coe_toRingHom, ht]
     refine Ideal.mem_map_of_mem C ?_
     show C t ∈ J
     rw [← ht]
-    exact Ideal.mem_map_of_mem e (Ideal.subset_span ⟨i, hi, rfl⟩)
+    exact Ideal.mem_map_of_mem e.toRingHom (Ideal.subset_span ⟨i, hi, rfl⟩)
   have hker : J = RingHom.ker (map (Ideal.Quotient.mk I₀) :
       MvPolynomial {v // p v} (MvPolynomial {v // ¬ p v} K) →+* _) := by
     rw [MvPolynomial.ker_map, Ideal.mk_ker, hJ]
   have hmem : e (tg K A₀ j) * e g ∈ J := by
-    rw [← map_mul]; exact Ideal.mem_map_of_mem e h
+    rw [← map_mul]; exact Ideal.mem_map_of_mem e.toRingHom h
   rw [hker, RingHom.mem_ker, map_mul] at hmem
   have hy : p (Sum.inr (j, true)) := by simp [p]
   have hz : p (Sum.inr (j, false)) := by simp [p]
@@ -100,7 +100,7 @@ theorem isWeaklyRegular_torusList_key [DecidableEq A₁] (j : A₁) (s : Set A�
     exact isUnit_neg_one (α := MvPolynomial {v // ¬ p v} K ⧸ I₀)
   have hg := eq_zero_of_mul _ _ hunit hmem
   rw [← RingHom.mem_ker, ← hker] at hg
-  obtain ⟨x, hx, hxg⟩ := (Ideal.mem_map_iff_of_surjective e e.surjective).1 hg
+  obtain ⟨x, hx, hxg⟩ := (Ideal.mem_map_iff_of_surjective e.toRingHom e.surjective).1 hg
   rwa [← e.injective hxg]
 
 end C11_T5

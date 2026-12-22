@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `DiazModulus.exists_card_mul_boxHilb_le_translates`.
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.exists_card_mul_boxHilb_le_translates__5e058417.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 module
 
@@ -58,22 +61,22 @@ theorem exists_card_mul_boxHilb_le_translates {K S B : Type*} [Field K] [CommRin
     (hFfin : ∀ Tₑ, FiniteDimensional K ↥(F Tₑ))
     (hFex : ∀ sₑ : S, ∃ Tₑ, sₑ ∈ F Tₑ) {ι : Type*} [Fintype ι] (H : Ideal S)
     (σ : ι → S ≃ₐ[K] S) (hσ : ∀ i T, (F T).map (σ i).toLinearMap = F T)
-    (hcop : Pairwise fun i j => H.map (σ i) ⊔ H.map (σ j) = ⊤) :
-    ∃ C : B → ℕ, ∀ T, Fintype.card ι * boxHilb F H T ≤ boxHilb F (⨅ i, H.map (σ i)) (T + C) := by
+    (hcop : Pairwise fun i j => H.map (σ i : S →+* S) ⊔ H.map (σ j : S →+* S) = ⊤) :
+    ∃ C : B → ℕ, ∀ T, Fintype.card ι * boxHilb F H T ≤ boxHilb F (⨅ i, H.map (σ i : S →+* S)) (T + C) := by
   classical
-  obtain ⟨P, hP1, hPI⟩ := exists_separators (fun i => H.map (σ i)) hcop
+  obtain ⟨P, hP1, hPI⟩ := exists_separators (fun i => H.map (σ i : S →+* S)) hcop
   choose Tₚ hTₚ using fun i => hFex (P i)
   refine ⟨∑ i, Tₚ i, fun T => ?_⟩
   have hPC : ∀ i, P i ∈ F (∑ i, Tₚ i) := fun i =>
     hFmono (Finset.single_le_sum (fun j _ b => Nat.zero_le (Tₚ j b)) (Finset.mem_univ i)) (hTₚ i)
-  have hPreg : ∀ i (a : S), a * P i ∈ H.map (σ i) → a ∈ H.map (σ i) := by
+  have hPreg : ∀ i (a : S), a * P i ∈ H.map (σ i : S →+* S) → a ∈ H.map (σ i : S →+* S) := by
     intro i a ha
     rw [← Ideal.Quotient.eq_zero_iff_mem] at ha ⊢
     rw [map_mul, hP1 i, mul_one] at ha
     exact ha
-  have hC1 := sum_boxHilb_le_boxHilb_iInf F hFmul hFfin (fun i => H.map (σ i)) P
+  have hC1 := sum_boxHilb_le_boxHilb_iInf F hFmul hFfin (fun i => H.map (σ i : S →+* S)) P
     (∑ i, Tₚ i) T hPC hPI hPreg
-  have hF5 : ∀ i, boxHilb F (H.map (σ i)) T = boxHilb F H T := fun i =>
+  have hF5 : ∀ i, boxHilb F (H.map (σ i : S →+* S)) T = boxHilb F H T := fun i =>
     boxHilb_map_algEquiv F (σ i) H T (hσ i T)
   simp only [hF5, Finset.sum_const, Finset.card_univ, smul_eq_mul] at hC1
   exact hC1

@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `DiazModulus.fischler_theorem_2_1`.
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.fischler_theorem_2_1__275662eb.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 module
 
@@ -65,7 +68,7 @@ theorem fischler_theorem_2_1 {d l : ℕ} (M : Matrix (Fin d) (Fin l) ℂ)
   classical
   have hd : 0 < d := Nat.pos_of_ne_zero (by rintro rfl; simp at hr)
   set U : Submodule ℂ (Fin d → ℂ) := LinearMap.range M.mulVecLin with hU
-  have hrank : M.rank = Module.finrank ℂ U := rfl
+  have hrank : M.rank = Module.finrank ℂ U := (Matrix.finrank_range_mulVecLin M).symm
   rw [hrank] at hr ⊢
   -- the columns lie in `U`, have entries in `ℒ̃`, and are `Q̄`-free
   have hzU : ∀ j, (fun i => M i j) ∈ U := fun j => ⟨Pi.single j 1, by ext i; simp⟩

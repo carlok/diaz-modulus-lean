@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `DiazModulus.fischler_theorem_5_1`.
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.fischler_theorem_5_1__c7df332a.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 module
 
@@ -92,7 +95,7 @@ theorem fischler_theorem_5_1 {m k : ℕ} (hm : 2 ≤ m) (hk : 2 ≤ k) (hkm : (k
   -- `Ψ := Σᵢ cᵢ X^{ι i}`
   set Ψ : MvPolynomial (Fin m) ℂ := ∑ i, monomial (ι i) (c i) with hΨ
   have hcoeff : ∀ s, Ψ.coeff s = ∑ i, if ι i = s then c i else 0 := by
-    intro s; simp only [hΨ, coeff_sum, coeff_monomial]
+    intro s; simp only [hΨ, coeff_sum, coeff_monomial, @eq_comm _ s]
   have hcoeffι : ∀ i, Ψ.coeff (ι i) = c i := by
     intro i; rw [hcoeff]; simp [hinj.eq_iff]
   refine ⟨Ψ, fun s => ?_, fun h => ?_, ?_, ?_⟩

@@ -4,6 +4,9 @@ Mirrored from Prove2Me: `DiazModulus.dalag_prop_12_6`.
 Ported mechanically from the accepted submission archived as
 `archive/prove2me/DiazModulus.dalag_prop_12_6__607a3c3c.lean.txt`. Statement and proof are the platform's; only
 imports, namespaces and the theorem's name were rewritten.
+Names and spellings that changed between the platform's Mathlib revision and the one
+pinned here were updated to match, and proof steps that became no-ops there were
+dropped; the mathematics is unchanged.
 -/
 module
 
@@ -77,7 +80,7 @@ theorem dalag_prop_12_6 {k K : Type*} [Field k] [Field K] [Algebra k K] (E : Sub
   -- 3. r ≤ rank N = rank M ≤ dim V
   have hrV : r ≤ Module.finrank K ↥V := by
     have hMV : M.rank ≤ Module.finrank K ↥V := by
-      rw [Matrix.rank_eq_finrank_span_cols]
+      rw [← Matrix.finrank_span_range_col]
       exact Submodule.finrank_mono (Submodule.span_le.mpr (by rintro _ ⟨j, rfl⟩; exact hηV j))
     have hNM : N.rank = M.rank := by
       rw [hNdef, Matrix.rank_mul_eq_left_of_isUnit_det Q' (P' * M) hQ',
